@@ -3,10 +3,10 @@
   "solutions": {
    "c": {
     "file": "solution.c",
-    "timestamp": 1707756978,
-    "submissionId": 1173358149,
-    "runtime": "4 ms",
-    "runtimePercentile": 27.40989999999999,
+    "timestamp": 1707757321,
+    "submissionId": 1173363906,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
     "memory": "5.4 MB",
     "memoryPercentile": 100
    }
