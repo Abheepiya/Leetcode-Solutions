@@ -4,7 +4,7 @@
 
 | Solution | Runtime | Memory | Solved |
 |---|---|---|---|
-| [c](./solution.c) | 8 ms (beats 8.4%) | 5.3 MB (beats 100.0%) | 2024-02-12 |
+| [c](./solution.c) | 4 ms (beats 27.4%) | 5.4 MB (beats 100.0%) | 2024-02-12 |
 
 ## Problem
 
