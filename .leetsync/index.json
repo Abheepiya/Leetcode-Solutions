@@ -1,0 +1,24 @@
+{
+ "fibonacci-number": {
+  "solutions": {
+   "c": {
+    "file": "solution.c",
+    "timestamp": 1707756124,
+    "submissionId": 1173343872,
+    "runtime": "8 ms",
+    "runtimePercentile": 8.35769999999999,
+    "memory": "5.3 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "509",
+  "title": "Fibonacci Number",
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "Dynamic Programming",
+   "Recursion",
+   "Memoization"
+  ]
+ }
+}
