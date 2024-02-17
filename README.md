@@ -6,7 +6,7 @@
 
 | # | Title | Languages |
 |---|---|---|
-| 1 | [Two Sum](./0001-two-sum/) | java |
+| 1 | [Two Sum](./0001-two-sum/) | java, c |
 | 9 | [Palindrome Number](./0009-palindrome-number/) | c |
 | 509 | [Fibonacci Number](./0509-fibonacci-number/) | c |
 
