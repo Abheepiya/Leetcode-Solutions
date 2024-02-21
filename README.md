@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**3 solved**: 3 easy, 0 medium, 0 hard
+**4 solved**: 4 easy, 0 medium, 0 hard
 
 ## Easy
 
@@ -8,13 +8,15 @@
 |---|---|---|
 | 1 | [Two Sum](./0001-two-sum/) | java, c |
 | 9 | [Palindrome Number](./0009-palindrome-number/) | c |
+| 217 | [Contains Duplicate](./0217-contains-duplicate/) | java |
 | 509 | [Fibonacci Number](./0509-fibonacci-number/) | c |
 
 ## By topic
 
-- **Array**: [Two Sum](./0001-two-sum/)
+- **Array**: [Two Sum](./0001-two-sum/), [Contains Duplicate](./0217-contains-duplicate/)
 - **Dynamic Programming**: [Fibonacci Number](./0509-fibonacci-number/)
-- **Hash Table**: [Two Sum](./0001-two-sum/)
+- **Hash Table**: [Two Sum](./0001-two-sum/), [Contains Duplicate](./0217-contains-duplicate/)
 - **Math**: [Palindrome Number](./0009-palindrome-number/), [Fibonacci Number](./0509-fibonacci-number/)
 - **Memoization**: [Fibonacci Number](./0509-fibonacci-number/)
 - **Recursion**: [Fibonacci Number](./0509-fibonacci-number/)
+- **Sorting**: [Contains Duplicate](./0217-contains-duplicate/)

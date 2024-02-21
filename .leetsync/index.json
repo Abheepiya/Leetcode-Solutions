@@ -68,5 +68,26 @@
    "Array",
    "Hash Table"
   ]
+ },
+ "contains-duplicate": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1708528981,
+    "submissionId": 1182098742,
+    "runtime": "11 ms",
+    "runtimePercentile": 99.5346,
+    "memory": "58.1 MB",
+    "memoryPercentile": 99.95929999999997
+   }
+  },
+  "number": "217",
+  "title": "Contains Duplicate",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sorting"
+  ]
  }
 }
