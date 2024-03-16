@@ -44,12 +44,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1708180146,
-    "submissionId": 1177852759,
-    "runtime": "33 ms",
-    "runtimePercentile": 42.26000000000001,
-    "memory": "45.1 MB",
-    "memoryPercentile": 99.94819999999996
+    "timestamp": 1710589116,
+    "submissionId": 1205197674,
+    "runtime": "34 ms",
+    "runtimePercentile": 42.080700000000014,
+    "memory": "44.8 MB",
+    "memoryPercentile": 99.96129999999995
    },
    "c": {
     "file": "solution.c",
