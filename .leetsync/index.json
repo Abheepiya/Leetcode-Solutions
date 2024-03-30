@@ -89,5 +89,24 @@
    "Hash Table",
    "Sorting"
   ]
+ },
+ "reverse-integer": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1711796049,
+    "submissionId": 1218077237,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "40.8 MB",
+    "memoryPercentile": 99.98729999999999
+   }
+  },
+  "number": "7",
+  "title": "Reverse Integer",
+  "difficulty": "Medium",
+  "tags": [
+   "Math"
+  ]
  }
 }
