@@ -15,7 +15,7 @@
 
 | # | Title | Languages |
 |---|---|---|
-| 7 | [Reverse Integer](./0007-reverse-integer/) | java |
+| 7 | [Reverse Integer](./0007-reverse-integer/) | java, cpp |
 
 ## By topic
 
