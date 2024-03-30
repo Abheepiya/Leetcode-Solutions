@@ -25,11 +25,11 @@
   "solutions": {
    "c": {
     "file": "solution.c",
-    "timestamp": 1711786135,
-    "submissionId": 1217982643,
-    "runtime": "7 ms",
-    "runtimePercentile": 55.037499999999994,
-    "memory": "5.7 MB",
+    "timestamp": 1711786158,
+    "submissionId": 1217982851,
+    "runtime": "10 ms",
+    "runtimePercentile": 17.710399999999996,
+    "memory": "5.6 MB",
     "memoryPercentile": 100
    }
   },
