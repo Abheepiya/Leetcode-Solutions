@@ -117,5 +117,26 @@
   "tags": [
    "Math"
   ]
+ },
+ "roman-to-integer": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1713633167,
+    "submissionId": 1237497519,
+    "runtime": "3 ms",
+    "runtimePercentile": 99.9718,
+    "memory": "44.3 MB",
+    "memoryPercentile": 99.9965
+   }
+  },
+  "number": "13",
+  "title": "Roman to Integer",
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "Math",
+   "String"
+  ]
  }
 }
