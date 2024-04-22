@@ -138,5 +138,26 @@
    "Math",
    "String"
   ]
+ },
+ "valid-parentheses": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1713794477,
+    "submissionId": 1239066739,
+    "runtime": "2 ms",
+    "runtimePercentile": 97.4852,
+    "memory": "41.2 MB",
+    "memoryPercentile": 99.998
+   }
+  },
+  "number": "20",
+  "title": "Valid Parentheses",
+  "difficulty": "Easy",
+  "tags": [
+   "String",
+   "Stack",
+   "Bracket Sequences"
+  ]
  }
 }
