@@ -159,5 +159,27 @@
    "Stack",
    "Bracket Sequences"
   ]
+ },
+ "minimum-number-game": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1713877910,
+    "submissionId": 1239885411,
+    "runtime": "3 ms",
+    "runtimePercentile": 96.7742,
+    "memory": "44.5 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "2974",
+  "title": "Minimum Number Game",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Sorting",
+   "Heap (Priority Queue)",
+   "Simulation"
+  ]
  }
 }
