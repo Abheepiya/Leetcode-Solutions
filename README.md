@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**8 solved**: 7 easy, 1 medium, 0 hard
+**9 solved**: 8 easy, 1 medium, 0 hard
 
 ## Easy
 
@@ -10,6 +10,7 @@
 | 9 | [Palindrome Number](./0009-palindrome-number/) | c |
 | 13 | [Roman to Integer](./0013-roman-to-integer/) | java |
 | 20 | [Valid Parentheses](./0020-valid-parentheses/) | java |
+| 21 | [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/) | java |
 | 217 | [Contains Duplicate](./0217-contains-duplicate/) | java |
 | 509 | [Fibonacci Number](./0509-fibonacci-number/) | c |
 | 2974 | [Minimum Number Game](./2974-minimum-number-game/) | java |
@@ -27,9 +28,10 @@
 - **Dynamic Programming**: [Fibonacci Number](./0509-fibonacci-number/)
 - **Hash Table**: [Two Sum](./0001-two-sum/), [Roman to Integer](./0013-roman-to-integer/), [Contains Duplicate](./0217-contains-duplicate/)
 - **Heap (Priority Queue)**: [Minimum Number Game](./2974-minimum-number-game/)
+- **Linked List**: [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/)
 - **Math**: [Reverse Integer](./0007-reverse-integer/), [Palindrome Number](./0009-palindrome-number/), [Roman to Integer](./0013-roman-to-integer/), [Fibonacci Number](./0509-fibonacci-number/)
 - **Memoization**: [Fibonacci Number](./0509-fibonacci-number/)
-- **Recursion**: [Fibonacci Number](./0509-fibonacci-number/)
+- **Recursion**: [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/), [Fibonacci Number](./0509-fibonacci-number/)
 - **Simulation**: [Minimum Number Game](./2974-minimum-number-game/)
 - **Sorting**: [Contains Duplicate](./0217-contains-duplicate/), [Minimum Number Game](./2974-minimum-number-game/)
 - **Stack**: [Valid Parentheses](./0020-valid-parentheses/)

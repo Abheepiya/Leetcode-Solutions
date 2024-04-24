@@ -181,5 +181,25 @@
    "Heap (Priority Queue)",
    "Simulation"
   ]
+ },
+ "merge-two-sorted-lists": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1713978017,
+    "submissionId": 1240970556,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "42.1 MB",
+    "memoryPercentile": 99.994
+   }
+  },
+  "number": "21",
+  "title": "Merge Two Sorted Lists",
+  "difficulty": "Easy",
+  "tags": [
+   "Linked List",
+   "Recursion"
+  ]
  }
 }
