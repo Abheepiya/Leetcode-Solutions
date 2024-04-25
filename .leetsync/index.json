@@ -201,5 +201,25 @@
    "Linked List",
    "Recursion"
   ]
+ },
+ "valid-palindrome": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1714064696,
+    "submissionId": 1241834582,
+    "runtime": "5 ms",
+    "runtimePercentile": 38.89750000000001,
+    "memory": "44.8 MB",
+    "memoryPercentile": 33.79020000000003
+   }
+  },
+  "number": "125",
+  "title": "Valid Palindrome",
+  "difficulty": "Easy",
+  "tags": [
+   "Two Pointers",
+   "String"
+  ]
  }
 }
