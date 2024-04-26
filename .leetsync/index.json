@@ -221,5 +221,25 @@
    "Two Pointers",
    "String"
   ]
+ },
+ "remove-duplicates-from-sorted-array": {
+  "solutions": {
+   "cpp": {
+    "file": "solution.cpp",
+    "timestamp": 1714142863,
+    "submissionId": 1242554231,
+    "runtime": "16 ms",
+    "runtimePercentile": 5.281600000000007,
+    "memory": "21.2 MB",
+    "memoryPercentile": 99.9752
+   }
+  },
+  "number": "26",
+  "title": "Remove Duplicates from Sorted Array",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Two Pointers"
+  ]
  }
 }

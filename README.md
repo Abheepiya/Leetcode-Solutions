@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**10 solved**: 9 easy, 1 medium, 0 hard
+**11 solved**: 10 easy, 1 medium, 0 hard
 
 ## Easy
 
@@ -11,6 +11,7 @@
 | 13 | [Roman to Integer](./0013-roman-to-integer/) | java |
 | 20 | [Valid Parentheses](./0020-valid-parentheses/) | java |
 | 21 | [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/) | java |
+| 26 | [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/) | cpp |
 | 125 | [Valid Palindrome](./0125-valid-palindrome/) | java |
 | 217 | [Contains Duplicate](./0217-contains-duplicate/) | java |
 | 509 | [Fibonacci Number](./0509-fibonacci-number/) | c |
@@ -24,7 +25,7 @@
 
 ## By topic
 
-- **Array**: [Two Sum](./0001-two-sum/), [Contains Duplicate](./0217-contains-duplicate/), [Minimum Number Game](./2974-minimum-number-game/)
+- **Array**: [Two Sum](./0001-two-sum/), [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Contains Duplicate](./0217-contains-duplicate/), [Minimum Number Game](./2974-minimum-number-game/)
 - **Bracket Sequences**: [Valid Parentheses](./0020-valid-parentheses/)
 - **Dynamic Programming**: [Fibonacci Number](./0509-fibonacci-number/)
 - **Hash Table**: [Two Sum](./0001-two-sum/), [Roman to Integer](./0013-roman-to-integer/), [Contains Duplicate](./0217-contains-duplicate/)
@@ -37,4 +38,4 @@
 - **Sorting**: [Contains Duplicate](./0217-contains-duplicate/), [Minimum Number Game](./2974-minimum-number-game/)
 - **Stack**: [Valid Parentheses](./0020-valid-parentheses/)
 - **String**: [Roman to Integer](./0013-roman-to-integer/), [Valid Parentheses](./0020-valid-parentheses/), [Valid Palindrome](./0125-valid-palindrome/)
-- **Two Pointers**: [Valid Palindrome](./0125-valid-palindrome/)
+- **Two Pointers**: [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Valid Palindrome](./0125-valid-palindrome/)
