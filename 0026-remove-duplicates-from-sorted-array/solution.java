@@ -19,15 +19,13 @@
 // }
 class Solution {
     public int removeDuplicates(int[] nums) {
-        int unique = 1; // Account for the first unique element
-        int index = 1; // Start comparing from the second element
+        int unique = 1; 
+        int index = 1; 
         for (int i = 1; i < nums.length; i++) {
-            // If the current element is different from the previous unique element
             if (nums[i] != nums[i - 1]) {
-                // Copy the current unique element to the next position after the last unique element
                 nums[index] = nums[i];
-                unique++; // Increment unique count
-                index++; // Move to the next position
+                unique++; 
+                index++; 
             }
         }
         return unique;
