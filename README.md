@@ -11,7 +11,7 @@
 | 13 | [Roman to Integer](./0013-roman-to-integer/) | java |
 | 20 | [Valid Parentheses](./0020-valid-parentheses/) | java |
 | 21 | [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/) | java |
-| 26 | [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/) | cpp |
+| 26 | [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/) | cpp, java |
 | 125 | [Valid Palindrome](./0125-valid-palindrome/) | java |
 | 217 | [Contains Duplicate](./0217-contains-duplicate/) | java |
 | 509 | [Fibonacci Number](./0509-fibonacci-number/) | c |

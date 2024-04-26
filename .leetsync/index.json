@@ -232,6 +232,15 @@
     "runtimePercentile": 5.281600000000007,
     "memory": "21.2 MB",
     "memoryPercentile": 99.9752
+   },
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1714150114,
+    "submissionId": 1242637892,
+    "runtime": "1 ms",
+    "runtimePercentile": 99.6977,
+    "memory": "44.7 MB",
+    "memoryPercentile": 99.9982
    }
   },
   "number": "26",
