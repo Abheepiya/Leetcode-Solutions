@@ -274,5 +274,25 @@
    "Knuth–Morris–Pratt Algorithm",
    "Boyer–Moore String-Search Algorithm"
   ]
+ },
+ "remove-element": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1714487233,
+    "submissionId": 1245764680,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "41.7 MB",
+    "memoryPercentile": 99.97559999999999
+   }
+  },
+  "number": "27",
+  "title": "Remove Element",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Two Pointers"
+  ]
  }
 }
