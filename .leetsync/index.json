@@ -250,5 +250,29 @@
    "Array",
    "Two Pointers"
   ]
+ },
+ "find-the-index-of-the-first-occurrence-in-a-string": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1714482263,
+    "submissionId": 1245714934,
+    "runtime": "1 ms",
+    "runtimePercentile": 63.9439,
+    "memory": "41.1 MB",
+    "memoryPercentile": 99.97940000000001
+   }
+  },
+  "number": "28",
+  "title": "Find the Index of the First Occurrence in a String",
+  "difficulty": "Easy",
+  "tags": [
+   "Two Pointers",
+   "String",
+   "String Matching",
+   "Z Algorithm",
+   "Knuth–Morris–Pratt Algorithm",
+   "Boyer–Moore String-Search Algorithm"
+  ]
  }
 }
