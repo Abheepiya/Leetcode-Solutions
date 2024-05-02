@@ -294,5 +294,26 @@
    "Array",
    "Two Pointers"
   ]
+ },
+ "power-of-two": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1714655080,
+    "submissionId": 1247400418,
+    "runtime": "1 ms",
+    "runtimePercentile": 100,
+    "memory": "40.9 MB",
+    "memoryPercentile": 99.9877
+   }
+  },
+  "number": "231",
+  "title": "Power of Two",
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "Bit Manipulation",
+   "Recursion"
+  ]
  }
 }

@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**13 solved**: 12 easy, 1 medium, 0 hard
+**14 solved**: 13 easy, 1 medium, 0 hard
 
 ## Easy
 
@@ -16,6 +16,7 @@
 | 28 | [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/) | java |
 | 125 | [Valid Palindrome](./0125-valid-palindrome/) | java |
 | 217 | [Contains Duplicate](./0217-contains-duplicate/) | java |
+| 231 | [Power of Two](./0231-power-of-two/) | java |
 | 509 | [Fibonacci Number](./0509-fibonacci-number/) | c |
 | 2974 | [Minimum Number Game](./2974-minimum-number-game/) | java |
 
@@ -28,6 +29,7 @@
 ## By topic
 
 - **Array**: [Two Sum](./0001-two-sum/), [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Contains Duplicate](./0217-contains-duplicate/), [Minimum Number Game](./2974-minimum-number-game/)
+- **Bit Manipulation**: [Power of Two](./0231-power-of-two/)
 - **Boyer–Moore String-Search Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
 - **Bracket Sequences**: [Valid Parentheses](./0020-valid-parentheses/)
 - **Dynamic Programming**: [Fibonacci Number](./0509-fibonacci-number/)
@@ -35,9 +37,9 @@
 - **Heap (Priority Queue)**: [Minimum Number Game](./2974-minimum-number-game/)
 - **Knuth–Morris–Pratt Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
 - **Linked List**: [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/)
-- **Math**: [Reverse Integer](./0007-reverse-integer/), [Palindrome Number](./0009-palindrome-number/), [Roman to Integer](./0013-roman-to-integer/), [Fibonacci Number](./0509-fibonacci-number/)
+- **Math**: [Reverse Integer](./0007-reverse-integer/), [Palindrome Number](./0009-palindrome-number/), [Roman to Integer](./0013-roman-to-integer/), [Power of Two](./0231-power-of-two/), [Fibonacci Number](./0509-fibonacci-number/)
 - **Memoization**: [Fibonacci Number](./0509-fibonacci-number/)
-- **Recursion**: [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/), [Fibonacci Number](./0509-fibonacci-number/)
+- **Recursion**: [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/), [Power of Two](./0231-power-of-two/), [Fibonacci Number](./0509-fibonacci-number/)
 - **Simulation**: [Minimum Number Game](./2974-minimum-number-game/)
 - **Sorting**: [Contains Duplicate](./0217-contains-duplicate/), [Minimum Number Game](./2974-minimum-number-game/)
 - **Stack**: [Valid Parentheses](./0020-valid-parentheses/)
