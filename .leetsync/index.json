@@ -315,5 +315,24 @@
    "Bit Manipulation",
    "Recursion"
   ]
+ },
+ "length-of-last-word": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1714831916,
+    "submissionId": 1249105780,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "41.5 MB",
+    "memoryPercentile": 99.90029999999999
+   }
+  },
+  "number": "58",
+  "title": "Length of Last Word",
+  "difficulty": "Easy",
+  "tags": [
+   "String"
+  ]
  }
 }
