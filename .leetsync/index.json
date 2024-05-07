@@ -215,11 +215,11 @@
    },
    "cpp": {
     "file": "solution.cpp",
-    "timestamp": 1715096146,
-    "submissionId": 1251876104,
-    "runtime": "10 ms",
+    "timestamp": 1715097018,
+    "submissionId": 1251887675,
+    "runtime": "5 ms",
     "runtimePercentile": 3.3399000000000085,
-    "memory": "9.2 MB",
+    "memory": "9.1 MB",
     "memoryPercentile": 99.95660000000001
    }
   },
