@@ -15,7 +15,7 @@
 | 27 | [Remove Element](./0027-remove-element/) | java |
 | 28 | [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/) | java |
 | 58 | [Length of Last Word](./0058-length-of-last-word/) | java |
-| 125 | [Valid Palindrome](./0125-valid-palindrome/) | java |
+| 125 | [Valid Palindrome](./0125-valid-palindrome/) | java, cpp |
 | 217 | [Contains Duplicate](./0217-contains-duplicate/) | java |
 | 231 | [Power of Two](./0231-power-of-two/) | java |
 | 509 | [Fibonacci Number](./0509-fibonacci-number/) | c |
