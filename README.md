@@ -14,7 +14,7 @@
 | 26 | [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/) | cpp, java |
 | 27 | [Remove Element](./0027-remove-element/) | java |
 | 28 | [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/) | java |
-| 35 | [Search Insert Position](./0035-search-insert-position/) | java |
+| 35 | [Search Insert Position](./0035-search-insert-position/) | java, cpp |
 | 58 | [Length of Last Word](./0058-length-of-last-word/) | java |
 | 125 | [Valid Palindrome](./0125-valid-palindrome/) | java, cpp |
 | 217 | [Contains Duplicate](./0217-contains-duplicate/) | java |
