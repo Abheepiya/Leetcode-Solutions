@@ -343,5 +343,25 @@
   "tags": [
    "String"
   ]
+ },
+ "search-insert-position": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1715521306,
+    "submissionId": 1256139616,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "43.3 MB",
+    "memoryPercentile": 99.79860000000001
+   }
+  },
+  "number": "35",
+  "title": "Search Insert Position",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
  }
 }
