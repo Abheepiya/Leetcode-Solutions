@@ -381,5 +381,31 @@
    "Array",
    "Binary Search"
   ]
+ },
+ "sort-an-array": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1716219214,
+    "submissionId": 1263194299,
+    "runtime": "71 ms",
+    "runtimePercentile": 8.37299999999998,
+    "memory": "55.9 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "912",
+  "title": "Sort an Array",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Divide and Conquer",
+   "Sorting",
+   "Heap (Priority Queue)",
+   "Merge Sort",
+   "Bucket Sort",
+   "Radix Sort",
+   "Counting Sort"
+  ]
  }
 }
