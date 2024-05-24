@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**17 solved**: 15 easy, 2 medium, 0 hard
+**18 solved**: 16 easy, 2 medium, 0 hard
 
 ## Easy
 
@@ -19,6 +19,7 @@
 | 125 | [Valid Palindrome](./0125-valid-palindrome/) | java, cpp |
 | 217 | [Contains Duplicate](./0217-contains-duplicate/) | java |
 | 231 | [Power of Two](./0231-power-of-two/) | java |
+| 283 | [Move Zeroes](./0283-move-zeroes/) | java |
 | 509 | [Fibonacci Number](./0509-fibonacci-number/) | c, java |
 | 2974 | [Minimum Number Game](./2974-minimum-number-game/) | java |
 
@@ -31,7 +32,7 @@
 
 ## By topic
 
-- **Array**: [Two Sum](./0001-two-sum/), [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Search Insert Position](./0035-search-insert-position/), [Contains Duplicate](./0217-contains-duplicate/), [Sort an Array](./0912-sort-an-array/), [Minimum Number Game](./2974-minimum-number-game/)
+- **Array**: [Two Sum](./0001-two-sum/), [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Search Insert Position](./0035-search-insert-position/), [Contains Duplicate](./0217-contains-duplicate/), [Move Zeroes](./0283-move-zeroes/), [Sort an Array](./0912-sort-an-array/), [Minimum Number Game](./2974-minimum-number-game/)
 - **Binary Search**: [Search Insert Position](./0035-search-insert-position/)
 - **Bit Manipulation**: [Power of Two](./0231-power-of-two/)
 - **Boyer–Moore String-Search Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
@@ -54,5 +55,5 @@
 - **Stack**: [Valid Parentheses](./0020-valid-parentheses/)
 - **String**: [Roman to Integer](./0013-roman-to-integer/), [Valid Parentheses](./0020-valid-parentheses/), [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/), [Length of Last Word](./0058-length-of-last-word/), [Valid Palindrome](./0125-valid-palindrome/)
 - **String Matching**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
-- **Two Pointers**: [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/), [Valid Palindrome](./0125-valid-palindrome/)
+- **Two Pointers**: [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/), [Valid Palindrome](./0125-valid-palindrome/), [Move Zeroes](./0283-move-zeroes/)
 - **Z Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)

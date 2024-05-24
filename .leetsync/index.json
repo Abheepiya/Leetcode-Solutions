@@ -407,5 +407,25 @@
    "Radix Sort",
    "Counting Sort"
   ]
+ },
+ "move-zeroes": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1716569404,
+    "submissionId": 1266815115,
+    "runtime": "2 ms",
+    "runtimePercentile": 97.78,
+    "memory": "46.3 MB",
+    "memoryPercentile": 99.80339999999998
+   }
+  },
+  "number": "283",
+  "title": "Move Zeroes",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Two Pointers"
+  ]
  }
 }
