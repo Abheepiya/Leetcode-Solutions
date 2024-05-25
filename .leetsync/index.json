@@ -253,11 +253,11 @@
    },
    "java": {
     "file": "solution.java",
-    "timestamp": 1714150202,
-    "submissionId": 1242639079,
+    "timestamp": 1716651661,
+    "submissionId": 1267645588,
     "runtime": "1 ms",
     "runtimePercentile": 99.6977,
-    "memory": "44.3 MB",
+    "memory": "44.4 MB",
     "memoryPercentile": 100
    }
   },
