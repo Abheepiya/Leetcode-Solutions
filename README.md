@@ -19,7 +19,7 @@
 | 125 | [Valid Palindrome](./0125-valid-palindrome/) | java, cpp |
 | 217 | [Contains Duplicate](./0217-contains-duplicate/) | java |
 | 231 | [Power of Two](./0231-power-of-two/) | java |
-| 283 | [Move Zeroes](./0283-move-zeroes/) | java |
+| 283 | [Move Zeroes](./0283-move-zeroes/) | java, cpp |
 | 509 | [Fibonacci Number](./0509-fibonacci-number/) | c, java |
 | 2974 | [Minimum Number Game](./2974-minimum-number-game/) | java |
 

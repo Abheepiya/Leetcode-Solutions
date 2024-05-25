@@ -418,6 +418,15 @@
     "runtimePercentile": 97.78,
     "memory": "46.3 MB",
     "memoryPercentile": 99.80339999999998
+   },
+   "cpp": {
+    "file": "solution.cpp",
+    "timestamp": 1716650553,
+    "submissionId": 1267618578,
+    "runtime": "16 ms",
+    "runtimePercentile": 7.331699999999996,
+    "memory": "21.6 MB",
+    "memoryPercentile": 100
    }
   },
   "number": "283",
