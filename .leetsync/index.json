@@ -441,11 +441,11 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1716821246,
-    "submissionId": 1269494897,
-    "runtime": "6 ms",
-    "runtimePercentile": 18.4704,
-    "memory": "45.1 MB",
+    "timestamp": 1716822520,
+    "submissionId": 1269512874,
+    "runtime": "172 ms",
+    "runtimePercentile": 8.2832,
+    "memory": "44.9 MB",
     "memoryPercentile": 99.96489999999999
    }
   },
