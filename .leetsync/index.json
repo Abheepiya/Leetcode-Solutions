@@ -436,5 +436,29 @@
    "Array",
    "Two Pointers"
   ]
+ },
+ "missing-number": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1716821246,
+    "submissionId": 1269494897,
+    "runtime": "6 ms",
+    "runtimePercentile": 18.4704,
+    "memory": "45.1 MB",
+    "memoryPercentile": 99.96489999999999
+   }
+  },
+  "number": "268",
+  "title": "Missing Number",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Math",
+   "Binary Search",
+   "Bit Manipulation",
+   "Sorting"
+  ]
  }
 }
