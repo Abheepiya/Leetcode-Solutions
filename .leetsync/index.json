@@ -460,5 +460,24 @@
    "Bit Manipulation",
    "Sorting"
   ]
+ },
+ "max-consecutive-ones": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1717002270,
+    "submissionId": 1271619401,
+    "runtime": "2 ms",
+    "runtimePercentile": 99.4745,
+    "memory": "45.3 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "485",
+  "title": "Max Consecutive Ones",
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
  }
 }
