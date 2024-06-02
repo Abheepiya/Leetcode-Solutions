@@ -479,5 +479,24 @@
   "tags": [
    "Array"
   ]
+ },
+ "check-if-array-is-sorted-and-rotated": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1717348410,
+    "submissionId": 1275526866,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "40.9 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1752",
+  "title": "Check if Array Is Sorted and Rotated",
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
  }
 }
