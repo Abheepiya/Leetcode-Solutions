@@ -520,5 +520,26 @@
    "Dynamic Programming",
    "Enumeration"
   ]
+ },
+ "longest-consecutive-sequence": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1717690355,
+    "submissionId": 1279701159,
+    "runtime": "1124 ms",
+    "runtimePercentile": 5.296599999999961,
+    "memory": "62 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "128",
+  "title": "Longest Consecutive Sequence",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Union-Find"
+  ]
  }
 }
