@@ -498,5 +498,27 @@
   "tags": [
    "Array"
   ]
+ },
+ "longest-mountain-in-array": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1717680500,
+    "submissionId": 1279552136,
+    "runtime": "3 ms",
+    "runtimePercentile": 88.4848,
+    "memory": "44.7 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "845",
+  "title": "Longest Mountain in Array",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Dynamic Programming",
+   "Enumeration"
+  ]
  }
 }

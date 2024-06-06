@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**21 solved**: 19 easy, 2 medium, 0 hard
+**22 solved**: 19 easy, 3 medium, 0 hard
 
 ## Easy
 
@@ -31,11 +31,12 @@
 | # | Title | Languages |
 |---|---|---|
 | 7 | [Reverse Integer](./0007-reverse-integer/) | java, cpp |
+| 845 | [Longest Mountain in Array](./0845-longest-mountain-in-array/) | java |
 | 912 | [Sort an Array](./0912-sort-an-array/) | java |
 
 ## By topic
 
-- **Array**: [Two Sum](./0001-two-sum/), [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Search Insert Position](./0035-search-insert-position/), [Contains Duplicate](./0217-contains-duplicate/), [Missing Number](./0268-missing-number/), [Move Zeroes](./0283-move-zeroes/), [Max Consecutive Ones](./0485-max-consecutive-ones/), [Sort an Array](./0912-sort-an-array/), [Check if Array Is Sorted and Rotated](./1752-check-if-array-is-sorted-and-rotated/), [Minimum Number Game](./2974-minimum-number-game/)
+- **Array**: [Two Sum](./0001-two-sum/), [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Search Insert Position](./0035-search-insert-position/), [Contains Duplicate](./0217-contains-duplicate/), [Missing Number](./0268-missing-number/), [Move Zeroes](./0283-move-zeroes/), [Max Consecutive Ones](./0485-max-consecutive-ones/), [Longest Mountain in Array](./0845-longest-mountain-in-array/), [Sort an Array](./0912-sort-an-array/), [Check if Array Is Sorted and Rotated](./1752-check-if-array-is-sorted-and-rotated/), [Minimum Number Game](./2974-minimum-number-game/)
 - **Binary Search**: [Search Insert Position](./0035-search-insert-position/), [Missing Number](./0268-missing-number/)
 - **Bit Manipulation**: [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/)
 - **Boyer–Moore String-Search Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
@@ -43,7 +44,8 @@
 - **Bucket Sort**: [Sort an Array](./0912-sort-an-array/)
 - **Counting Sort**: [Sort an Array](./0912-sort-an-array/)
 - **Divide and Conquer**: [Sort an Array](./0912-sort-an-array/)
-- **Dynamic Programming**: [Fibonacci Number](./0509-fibonacci-number/)
+- **Dynamic Programming**: [Fibonacci Number](./0509-fibonacci-number/), [Longest Mountain in Array](./0845-longest-mountain-in-array/)
+- **Enumeration**: [Longest Mountain in Array](./0845-longest-mountain-in-array/)
 - **Hash Table**: [Two Sum](./0001-two-sum/), [Roman to Integer](./0013-roman-to-integer/), [Contains Duplicate](./0217-contains-duplicate/), [Missing Number](./0268-missing-number/)
 - **Heap (Priority Queue)**: [Sort an Array](./0912-sort-an-array/), [Minimum Number Game](./2974-minimum-number-game/)
 - **Knuth–Morris–Pratt Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
@@ -58,5 +60,5 @@
 - **Stack**: [Valid Parentheses](./0020-valid-parentheses/)
 - **String**: [Roman to Integer](./0013-roman-to-integer/), [Valid Parentheses](./0020-valid-parentheses/), [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/), [Length of Last Word](./0058-length-of-last-word/), [Valid Palindrome](./0125-valid-palindrome/)
 - **String Matching**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
-- **Two Pointers**: [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/), [Valid Palindrome](./0125-valid-palindrome/), [Move Zeroes](./0283-move-zeroes/)
+- **Two Pointers**: [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/), [Valid Palindrome](./0125-valid-palindrome/), [Move Zeroes](./0283-move-zeroes/), [Longest Mountain in Array](./0845-longest-mountain-in-array/)
 - **Z Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
