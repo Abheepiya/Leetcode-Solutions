@@ -541,5 +541,29 @@
    "Hash Table",
    "Union-Find"
   ]
+ },
+ "frequency-of-the-most-frequent-element": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1717863717,
+    "submissionId": 1281847495,
+    "runtime": "85 ms",
+    "runtimePercentile": 5.2971000000000235,
+    "memory": "58.6 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1838",
+  "title": "Frequency of the Most Frequent Element",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Greedy",
+   "Sliding Window",
+   "Sorting",
+   "Prefix Sum"
+  ]
  }
 }
