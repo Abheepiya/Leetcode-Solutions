@@ -565,5 +565,27 @@
    "Sorting",
    "Prefix Sum"
   ]
+ },
+ "hand-of-straights": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1718114810,
+    "submissionId": 1284957822,
+    "runtime": "27 ms",
+    "runtimePercentile": 90.7668,
+    "memory": "44.9 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "846",
+  "title": "Hand of Straights",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Greedy",
+   "Sorting"
+  ]
  }
 }
