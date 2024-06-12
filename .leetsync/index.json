@@ -587,5 +587,25 @@
    "Greedy",
    "Sorting"
   ]
+ },
+ "single-number": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1718208798,
+    "submissionId": 1286163185,
+    "runtime": "1 ms",
+    "runtimePercentile": 99.902,
+    "memory": "46.1 MB",
+    "memoryPercentile": 87.5838
+   }
+  },
+  "number": "136",
+  "title": "Single Number",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Bit Manipulation"
+  ]
  }
 }
