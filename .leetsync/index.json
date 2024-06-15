@@ -612,11 +612,11 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1718426091,
-    "submissionId": 1288685361,
-    "runtime": "4 ms",
-    "runtimePercentile": 99.2505,
-    "memory": "55.4 MB",
+    "timestamp": 1718450695,
+    "submissionId": 1288995094,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "57 MB",
     "memoryPercentile": 100
    }
   },
