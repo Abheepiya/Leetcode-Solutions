@@ -607,5 +607,26 @@
    "Array",
    "Bit Manipulation"
   ]
+ },
+ "rotate-array": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1718426091,
+    "submissionId": 1288685361,
+    "runtime": "4 ms",
+    "runtimePercentile": 99.2505,
+    "memory": "55.4 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "189",
+  "title": "Rotate Array",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Two Pointers"
+  ]
  }
 }
