@@ -4,10 +4,10 @@ class Solution {
             int low =0,high=targetIndex,presentMid=0;
             while(low<=high){
             int mid=low+(high-low)/2;
-            //how many number in that box/window
+            //how many number in that box/window??
             //target index is fixed rather than high so use targetIndex
             int elements=targetIndex-mid+1;
-            // to get value of the target element in every element in box it takes operations
+            // what is the value we are trying to achieve
             int target=nums[targetIndex];
             //total sum if they are equal to window element
             int windowSum=elements*target;
