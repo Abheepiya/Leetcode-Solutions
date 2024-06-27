@@ -628,5 +628,28 @@
    "Math",
    "Two Pointers"
   ]
+ },
+ "sort-colors": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1719488613,
+    "submissionId": 1301914041,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "41.4 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "75",
+  "title": "Sort Colors",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Sorting",
+   "Quicksort",
+   "Bubble Sort"
+  ]
  }
 }

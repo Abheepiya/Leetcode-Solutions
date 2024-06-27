@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**27 solved**: 20 easy, 7 medium, 0 hard
+**28 solved**: 20 easy, 8 medium, 0 hard
 
 ## Easy
 
@@ -32,6 +32,7 @@
 | # | Title | Languages |
 |---|---|---|
 | 7 | [Reverse Integer](./0007-reverse-integer/) | java, cpp |
+| 75 | [Sort Colors](./0075-sort-colors/) | java |
 | 128 | [Longest Consecutive Sequence](./0128-longest-consecutive-sequence/) | java |
 | 189 | [Rotate Array](./0189-rotate-array/) | java |
 | 845 | [Longest Mountain in Array](./0845-longest-mountain-in-array/) | java |
@@ -41,11 +42,12 @@
 
 ## By topic
 
-- **Array**: [Two Sum](./0001-two-sum/), [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Search Insert Position](./0035-search-insert-position/), [Longest Consecutive Sequence](./0128-longest-consecutive-sequence/), [Single Number](./0136-single-number/), [Rotate Array](./0189-rotate-array/), [Contains Duplicate](./0217-contains-duplicate/), [Missing Number](./0268-missing-number/), [Move Zeroes](./0283-move-zeroes/), [Max Consecutive Ones](./0485-max-consecutive-ones/), [Longest Mountain in Array](./0845-longest-mountain-in-array/), [Hand of Straights](./0846-hand-of-straights/), [Sort an Array](./0912-sort-an-array/), [Check if Array Is Sorted and Rotated](./1752-check-if-array-is-sorted-and-rotated/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/), [Minimum Number Game](./2974-minimum-number-game/)
+- **Array**: [Two Sum](./0001-two-sum/), [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Search Insert Position](./0035-search-insert-position/), [Sort Colors](./0075-sort-colors/), [Longest Consecutive Sequence](./0128-longest-consecutive-sequence/), [Single Number](./0136-single-number/), [Rotate Array](./0189-rotate-array/), [Contains Duplicate](./0217-contains-duplicate/), [Missing Number](./0268-missing-number/), [Move Zeroes](./0283-move-zeroes/), [Max Consecutive Ones](./0485-max-consecutive-ones/), [Longest Mountain in Array](./0845-longest-mountain-in-array/), [Hand of Straights](./0846-hand-of-straights/), [Sort an Array](./0912-sort-an-array/), [Check if Array Is Sorted and Rotated](./1752-check-if-array-is-sorted-and-rotated/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/), [Minimum Number Game](./2974-minimum-number-game/)
 - **Binary Search**: [Search Insert Position](./0035-search-insert-position/), [Missing Number](./0268-missing-number/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/)
 - **Bit Manipulation**: [Single Number](./0136-single-number/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/)
 - **Boyer–Moore String-Search Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
 - **Bracket Sequences**: [Valid Parentheses](./0020-valid-parentheses/)
+- **Bubble Sort**: [Sort Colors](./0075-sort-colors/)
 - **Bucket Sort**: [Sort an Array](./0912-sort-an-array/)
 - **Counting Sort**: [Sort an Array](./0912-sort-an-array/)
 - **Divide and Conquer**: [Sort an Array](./0912-sort-an-array/)
@@ -60,14 +62,15 @@
 - **Memoization**: [Fibonacci Number](./0509-fibonacci-number/)
 - **Merge Sort**: [Sort an Array](./0912-sort-an-array/)
 - **Prefix Sum**: [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/)
+- **Quicksort**: [Sort Colors](./0075-sort-colors/)
 - **Radix Sort**: [Sort an Array](./0912-sort-an-array/)
 - **Recursion**: [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/), [Power of Two](./0231-power-of-two/), [Fibonacci Number](./0509-fibonacci-number/)
 - **Simulation**: [Minimum Number Game](./2974-minimum-number-game/)
 - **Sliding Window**: [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/)
-- **Sorting**: [Contains Duplicate](./0217-contains-duplicate/), [Missing Number](./0268-missing-number/), [Hand of Straights](./0846-hand-of-straights/), [Sort an Array](./0912-sort-an-array/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/), [Minimum Number Game](./2974-minimum-number-game/)
+- **Sorting**: [Sort Colors](./0075-sort-colors/), [Contains Duplicate](./0217-contains-duplicate/), [Missing Number](./0268-missing-number/), [Hand of Straights](./0846-hand-of-straights/), [Sort an Array](./0912-sort-an-array/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/), [Minimum Number Game](./2974-minimum-number-game/)
 - **Stack**: [Valid Parentheses](./0020-valid-parentheses/)
 - **String**: [Roman to Integer](./0013-roman-to-integer/), [Valid Parentheses](./0020-valid-parentheses/), [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/), [Length of Last Word](./0058-length-of-last-word/), [Valid Palindrome](./0125-valid-palindrome/)
 - **String Matching**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
-- **Two Pointers**: [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/), [Valid Palindrome](./0125-valid-palindrome/), [Rotate Array](./0189-rotate-array/), [Move Zeroes](./0283-move-zeroes/), [Longest Mountain in Array](./0845-longest-mountain-in-array/)
+- **Two Pointers**: [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/), [Sort Colors](./0075-sort-colors/), [Valid Palindrome](./0125-valid-palindrome/), [Rotate Array](./0189-rotate-array/), [Move Zeroes](./0283-move-zeroes/), [Longest Mountain in Array](./0845-longest-mountain-in-array/)
 - **Union-Find**: [Longest Consecutive Sequence](./0128-longest-consecutive-sequence/)
 - **Z Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
