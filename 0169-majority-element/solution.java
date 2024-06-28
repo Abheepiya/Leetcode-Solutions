@@ -16,16 +16,38 @@ class Solution {
         //     break;//considering fact that there is only one solution
         //  }
 
-        if(nums.length==1) return nums[0];
-        Arrays.sort(nums);
-        for(int i=0;i<n;i++){
-            int count=0;
-            while(i+1<n&&nums[i]==nums[i+1]){
-                count++;
-                i++;
+        //if its the only element present resturn it
+         if(nums.length==1) return nums[0];
+        // Arrays.sort(nums);
+        // for(int i=0;i<n;i++){
+        //     int count=0;
+        //     // Count the occurrences of nums[i]
+        //     while(i+1<n&&nums[i]==nums[i+1]){
+        //         count++;
+        //         i++;
+        //     }
+        //     // Check if the current element is the majority element
+        //     if(count>=check){
+        //           result=nums[i-1];
+        //           break;
+        //     }
+        // }
+
+         for (int i = 0; i < n; i++) {
+            //selected element is v[i]
+            int count = 0;
+            for (int j = 0; j < n; j++) {
+                // counting the frequency of v[i]
+                if (nums[j] == nums[i]) {
+                    count++;
+                }
             }
-            if(count>=check)
-            result=nums[i-1];
+
+            // check if frquency is greater than n/2:
+            if (count > check){
+                result= nums[i];
+                break;
+            }
         }
         return result;
     }
