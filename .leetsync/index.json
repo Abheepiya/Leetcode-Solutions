@@ -651,5 +651,29 @@
    "Quicksort",
    "Bubble Sort"
   ]
+ },
+ "majority-element": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1719588644,
+    "submissionId": 1303086608,
+    "runtime": "13 ms",
+    "runtimePercentile": 32.109500000000004,
+    "memory": "50 MB",
+    "memoryPercentile": 99.98139999999998
+   }
+  },
+  "number": "169",
+  "title": "Majority Element",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Divide and Conquer",
+   "Sorting",
+   "Counting",
+   "Boyer–Moore Majority Vote Algorithm"
+  ]
  }
 }
