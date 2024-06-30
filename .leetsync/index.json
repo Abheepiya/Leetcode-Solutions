@@ -695,5 +695,26 @@
    "Array",
    "Dynamic Programming"
   ]
+ },
+ "maximum-subarray": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1719740560,
+    "submissionId": 1304689508,
+    "runtime": "1 ms",
+    "runtimePercentile": 100,
+    "memory": "57 MB",
+    "memoryPercentile": 99.95679999999999
+   }
+  },
+  "number": "53",
+  "title": "Maximum Subarray",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Divide and Conquer",
+   "Dynamic Programming"
+  ]
  }
 }
