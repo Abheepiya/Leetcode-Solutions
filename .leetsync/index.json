@@ -680,12 +680,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1719723065,
-    "submissionId": 1304490487,
+    "timestamp": 1719724518,
+    "submissionId": 1304504883,
     "runtime": "0 ms",
     "runtimePercentile": 100,
-    "memory": "40.5 MB",
-    "memoryPercentile": 100
+    "memory": "40.8 MB",
+    "memoryPercentile": 99.9964
    }
   },
   "number": "198",
