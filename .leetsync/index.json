@@ -675,5 +675,25 @@
    "Counting",
    "Boyer–Moore Majority Vote Algorithm"
   ]
+ },
+ "house-robber": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1719723065,
+    "submissionId": 1304490487,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "40.5 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "198",
+  "title": "House Robber",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming"
+  ]
  }
 }
