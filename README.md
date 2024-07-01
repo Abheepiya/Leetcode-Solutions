@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**32 solved**: 21 easy, 11 medium, 0 hard
+**33 solved**: 22 easy, 11 medium, 0 hard
 
 ## Easy
 
@@ -25,6 +25,7 @@
 | 283 | [Move Zeroes](./0283-move-zeroes/) | java, cpp |
 | 485 | [Max Consecutive Ones](./0485-max-consecutive-ones/) | java |
 | 509 | [Fibonacci Number](./0509-fibonacci-number/) | c, java |
+| 1550 | [Three Consecutive Odds](./1550-three-consecutive-odds/) | java |
 | 1752 | [Check if Array Is Sorted and Rotated](./1752-check-if-array-is-sorted-and-rotated/) | java |
 | 2974 | [Minimum Number Game](./2974-minimum-number-game/) | java |
 
@@ -46,7 +47,7 @@
 
 ## By topic
 
-- **Array**: [Two Sum](./0001-two-sum/), [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Search Insert Position](./0035-search-insert-position/), [Maximum Subarray](./0053-maximum-subarray/), [Sort Colors](./0075-sort-colors/), [Longest Consecutive Sequence](./0128-longest-consecutive-sequence/), [Single Number](./0136-single-number/), [Majority Element](./0169-majority-element/), [Rotate Array](./0189-rotate-array/), [House Robber](./0198-house-robber/), [Contains Duplicate](./0217-contains-duplicate/), [Missing Number](./0268-missing-number/), [Move Zeroes](./0283-move-zeroes/), [Coin Change](./0322-coin-change/), [Max Consecutive Ones](./0485-max-consecutive-ones/), [Longest Mountain in Array](./0845-longest-mountain-in-array/), [Hand of Straights](./0846-hand-of-straights/), [Sort an Array](./0912-sort-an-array/), [Check if Array Is Sorted and Rotated](./1752-check-if-array-is-sorted-and-rotated/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/), [Minimum Number Game](./2974-minimum-number-game/)
+- **Array**: [Two Sum](./0001-two-sum/), [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Search Insert Position](./0035-search-insert-position/), [Maximum Subarray](./0053-maximum-subarray/), [Sort Colors](./0075-sort-colors/), [Longest Consecutive Sequence](./0128-longest-consecutive-sequence/), [Single Number](./0136-single-number/), [Majority Element](./0169-majority-element/), [Rotate Array](./0189-rotate-array/), [House Robber](./0198-house-robber/), [Contains Duplicate](./0217-contains-duplicate/), [Missing Number](./0268-missing-number/), [Move Zeroes](./0283-move-zeroes/), [Coin Change](./0322-coin-change/), [Max Consecutive Ones](./0485-max-consecutive-ones/), [Longest Mountain in Array](./0845-longest-mountain-in-array/), [Hand of Straights](./0846-hand-of-straights/), [Sort an Array](./0912-sort-an-array/), [Three Consecutive Odds](./1550-three-consecutive-odds/), [Check if Array Is Sorted and Rotated](./1752-check-if-array-is-sorted-and-rotated/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/), [Minimum Number Game](./2974-minimum-number-game/)
 - **Binary Search**: [Search Insert Position](./0035-search-insert-position/), [Missing Number](./0268-missing-number/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/)
 - **Bit Manipulation**: [Single Number](./0136-single-number/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/)
 - **Boyer–Moore Majority Vote Algorithm**: [Majority Element](./0169-majority-element/)

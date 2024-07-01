@@ -739,5 +739,24 @@
    "Knapsack Problem",
    "Complete Knapsack"
   ]
+ },
+ "three-consecutive-odds": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1719852867,
+    "submissionId": 1306104794,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "42 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1550",
+  "title": "Three Consecutive Odds",
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
  }
 }
