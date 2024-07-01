@@ -744,11 +744,11 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1719852867,
-    "submissionId": 1306104794,
+    "timestamp": 1719853560,
+    "submissionId": 1306117986,
     "runtime": "0 ms",
     "runtimePercentile": 100,
-    "memory": "42 MB",
+    "memory": "41.9 MB",
     "memoryPercentile": 100
    }
   },
