@@ -716,5 +716,28 @@
    "Divide and Conquer",
    "Dynamic Programming"
   ]
+ },
+ "coin-change": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1719842058,
+    "submissionId": 1305914498,
+    "runtime": "18 ms",
+    "runtimePercentile": 48.65909999999998,
+    "memory": "43.7 MB",
+    "memoryPercentile": 99.8773
+   }
+  },
+  "number": "322",
+  "title": "Coin Change",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Breadth-First Search",
+   "Knapsack Problem",
+   "Complete Knapsack"
+  ]
  }
 }
