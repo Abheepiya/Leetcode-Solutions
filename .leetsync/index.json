@@ -758,5 +758,28 @@
   "tags": [
    "Array"
   ]
+ },
+ "intersection-of-two-arrays-ii": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1719926820,
+    "submissionId": 1307093719,
+    "runtime": "12 ms",
+    "runtimePercentile": 5.012500000000006,
+    "memory": "43.1 MB",
+    "memoryPercentile": 99.9608
+   }
+  },
+  "number": "350",
+  "title": "Intersection of Two Arrays II",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Two Pointers",
+   "Binary Search",
+   "Sorting"
+  ]
  }
 }
