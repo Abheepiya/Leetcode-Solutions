@@ -781,5 +781,25 @@
    "Binary Search",
    "Sorting"
   ]
+ },
+ "best-time-to-buy-and-sell-stock": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1720025568,
+    "submissionId": 1308490092,
+    "runtime": "2 ms",
+    "runtimePercentile": 50.2207,
+    "memory": "61.3 MB",
+    "memoryPercentile": 99.95480000000002
+   }
+  },
+  "number": "121",
+  "title": "Best Time to Buy and Sell Stock",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Dynamic Programming"
+  ]
  }
 }
