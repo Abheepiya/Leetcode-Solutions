@@ -806,11 +806,11 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1720100578,
-    "submissionId": 1309430336,
-    "runtime": "11 ms",
-    "runtimePercentile": 5.077600000000007,
-    "memory": "78.7 MB",
+    "timestamp": 1720101181,
+    "submissionId": 1309439152,
+    "runtime": "3 ms",
+    "runtimePercentile": 100,
+    "memory": "76.6 MB",
     "memoryPercentile": 100
    }
   },
