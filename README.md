@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**35 solved**: 24 easy, 11 medium, 0 hard
+**36 solved**: 24 easy, 12 medium, 0 hard
 
 ## Easy
 
@@ -46,10 +46,11 @@
 | 846 | [Hand of Straights](./0846-hand-of-straights/) | java |
 | 912 | [Sort an Array](./0912-sort-an-array/) | java |
 | 1838 | [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/) | java |
+| 2149 | [Rearrange Array Elements by Sign](./2149-rearrange-array-elements-by-sign/) | java |
 
 ## By topic
 
-- **Array**: [Two Sum](./0001-two-sum/), [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Search Insert Position](./0035-search-insert-position/), [Maximum Subarray](./0053-maximum-subarray/), [Sort Colors](./0075-sort-colors/), [Best Time to Buy and Sell Stock](./0121-best-time-to-buy-and-sell-stock/), [Longest Consecutive Sequence](./0128-longest-consecutive-sequence/), [Single Number](./0136-single-number/), [Majority Element](./0169-majority-element/), [Rotate Array](./0189-rotate-array/), [House Robber](./0198-house-robber/), [Contains Duplicate](./0217-contains-duplicate/), [Missing Number](./0268-missing-number/), [Move Zeroes](./0283-move-zeroes/), [Coin Change](./0322-coin-change/), [Intersection of Two Arrays II](./0350-intersection-of-two-arrays-ii/), [Max Consecutive Ones](./0485-max-consecutive-ones/), [Longest Mountain in Array](./0845-longest-mountain-in-array/), [Hand of Straights](./0846-hand-of-straights/), [Sort an Array](./0912-sort-an-array/), [Three Consecutive Odds](./1550-three-consecutive-odds/), [Check if Array Is Sorted and Rotated](./1752-check-if-array-is-sorted-and-rotated/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/), [Minimum Number Game](./2974-minimum-number-game/)
+- **Array**: [Two Sum](./0001-two-sum/), [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Search Insert Position](./0035-search-insert-position/), [Maximum Subarray](./0053-maximum-subarray/), [Sort Colors](./0075-sort-colors/), [Best Time to Buy and Sell Stock](./0121-best-time-to-buy-and-sell-stock/), [Longest Consecutive Sequence](./0128-longest-consecutive-sequence/), [Single Number](./0136-single-number/), [Majority Element](./0169-majority-element/), [Rotate Array](./0189-rotate-array/), [House Robber](./0198-house-robber/), [Contains Duplicate](./0217-contains-duplicate/), [Missing Number](./0268-missing-number/), [Move Zeroes](./0283-move-zeroes/), [Coin Change](./0322-coin-change/), [Intersection of Two Arrays II](./0350-intersection-of-two-arrays-ii/), [Max Consecutive Ones](./0485-max-consecutive-ones/), [Longest Mountain in Array](./0845-longest-mountain-in-array/), [Hand of Straights](./0846-hand-of-straights/), [Sort an Array](./0912-sort-an-array/), [Three Consecutive Odds](./1550-three-consecutive-odds/), [Check if Array Is Sorted and Rotated](./1752-check-if-array-is-sorted-and-rotated/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/), [Rearrange Array Elements by Sign](./2149-rearrange-array-elements-by-sign/), [Minimum Number Game](./2974-minimum-number-game/)
 - **Binary Search**: [Search Insert Position](./0035-search-insert-position/), [Missing Number](./0268-missing-number/), [Intersection of Two Arrays II](./0350-intersection-of-two-arrays-ii/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/)
 - **Bit Manipulation**: [Single Number](./0136-single-number/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/)
 - **Boyer–Moore Majority Vote Algorithm**: [Majority Element](./0169-majority-element/)
@@ -77,12 +78,12 @@
 - **Quicksort**: [Sort Colors](./0075-sort-colors/)
 - **Radix Sort**: [Sort an Array](./0912-sort-an-array/)
 - **Recursion**: [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/), [Power of Two](./0231-power-of-two/), [Fibonacci Number](./0509-fibonacci-number/)
-- **Simulation**: [Minimum Number Game](./2974-minimum-number-game/)
+- **Simulation**: [Rearrange Array Elements by Sign](./2149-rearrange-array-elements-by-sign/), [Minimum Number Game](./2974-minimum-number-game/)
 - **Sliding Window**: [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/)
 - **Sorting**: [Sort Colors](./0075-sort-colors/), [Majority Element](./0169-majority-element/), [Contains Duplicate](./0217-contains-duplicate/), [Missing Number](./0268-missing-number/), [Intersection of Two Arrays II](./0350-intersection-of-two-arrays-ii/), [Hand of Straights](./0846-hand-of-straights/), [Sort an Array](./0912-sort-an-array/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/), [Minimum Number Game](./2974-minimum-number-game/)
 - **Stack**: [Valid Parentheses](./0020-valid-parentheses/)
 - **String**: [Roman to Integer](./0013-roman-to-integer/), [Valid Parentheses](./0020-valid-parentheses/), [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/), [Length of Last Word](./0058-length-of-last-word/), [Valid Palindrome](./0125-valid-palindrome/)
 - **String Matching**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
-- **Two Pointers**: [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/), [Sort Colors](./0075-sort-colors/), [Valid Palindrome](./0125-valid-palindrome/), [Rotate Array](./0189-rotate-array/), [Move Zeroes](./0283-move-zeroes/), [Intersection of Two Arrays II](./0350-intersection-of-two-arrays-ii/), [Longest Mountain in Array](./0845-longest-mountain-in-array/)
+- **Two Pointers**: [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/), [Sort Colors](./0075-sort-colors/), [Valid Palindrome](./0125-valid-palindrome/), [Rotate Array](./0189-rotate-array/), [Move Zeroes](./0283-move-zeroes/), [Intersection of Two Arrays II](./0350-intersection-of-two-arrays-ii/), [Longest Mountain in Array](./0845-longest-mountain-in-array/), [Rearrange Array Elements by Sign](./2149-rearrange-array-elements-by-sign/)
 - **Union-Find**: [Longest Consecutive Sequence](./0128-longest-consecutive-sequence/)
 - **Z Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
