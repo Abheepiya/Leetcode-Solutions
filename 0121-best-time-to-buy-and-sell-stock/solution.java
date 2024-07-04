@@ -9,8 +9,8 @@ class Solution {
     //    }
 
     //    return (max>0)?max:0;
-    int buy=prices[0],sel=0;
-    for(int i=1;i<prices.length;i++){
+  int buy=prices[0],sel=0,profit=0;
+  /*  for(int i=1;i<prices.length;i++){
         if(prices[i]<buy){
             buy=prices[i];//buy the item not yet sell
         }
@@ -19,8 +19,15 @@ class Solution {
         else{
             //then sel
             int profit=prices[i]-buy;
-        max=Math.max(profit,max);
+            max=Math.max(profit,max);
         }
+    }
+    */
+    int min=prices[0];
+    for(int i=1;i<prices.length;i++){
+       profit=prices[i]-min;
+        max=Math.max(profit,max);
+        min=Math.min(min,prices[i]);//find the min
     }
     return max;
     }
