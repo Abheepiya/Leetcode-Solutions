@@ -15,6 +15,7 @@ class Solution {
         // Step 1: Find the largest index `i` such that nums[i] < nums[i + 1]
         int index = -1;
         for (int i = n - 2; i >= 0; i--) {
+            //find sudden drop
             if (nums[i] < nums[i + 1]) {
                 index = i;
                 break;
@@ -22,12 +23,20 @@ class Solution {
         }
         
         // Step 2: If no such index exists, the array is in descending order
+         //edge case the last permutation so put it back to first permutation
+        // reverse the whole array:
         if (index == -1) {
-            reverse(nums, 0, n - 1);
+            for(int i=0;i<n;i++){
+                if(i<n-i-1){
+                    int temp=nums[i];
+                    nums[i]=nums[n-i-1];
+                    nums[n-i-1]=temp;
+                }
+            }
             return;
         }
         
-        // Step 3: Find the largest index `j` greater than `index` such that nums[j] > nums[index]
+        // Step 3: Find the largest index `j` greater than `index` such that nums[i] > nums[index]
         int next = -1;
         for (int i = n - 1; i > index; i--) {
             if (nums[i] > nums[index]) {
@@ -44,6 +53,7 @@ class Solution {
         }
         
         // Step 4: Reverse the subarray from index + 1 to the end
+        //fill left over by reversing
         reverse(nums, index + 1, n - 1);
     }
     

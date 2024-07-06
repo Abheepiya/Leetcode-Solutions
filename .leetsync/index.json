@@ -827,12 +827,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1720249927,
-    "submissionId": 1311235651,
+    "timestamp": 1720250182,
+    "submissionId": 1311239592,
     "runtime": "0 ms",
     "runtimePercentile": 100,
-    "memory": "43 MB",
-    "memoryPercentile": 99.95030000000001
+    "memory": "43.1 MB",
+    "memoryPercentile": 99.92190000000001
    }
   },
   "number": "31",
