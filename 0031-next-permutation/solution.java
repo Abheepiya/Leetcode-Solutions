@@ -26,13 +26,7 @@ class Solution {
          //edge case the last permutation so put it back to first permutation
         // reverse the whole array:
         if (index == -1) {
-            for(int i=0;i<n;i++){
-                if(i<n-i-1){
-                    int temp=nums[i];
-                    nums[i]=nums[n-i-1];
-                    nums[n-i-1]=temp;
-                }
-            }
+            reverse(nums, 0, n - 1);
             return;
         }
         
