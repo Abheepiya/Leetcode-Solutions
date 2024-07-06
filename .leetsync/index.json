@@ -822,5 +822,25 @@
    "Two Pointers",
    "Simulation"
   ]
+ },
+ "next-permutation": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1720249927,
+    "submissionId": 1311235651,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "43 MB",
+    "memoryPercentile": 99.95030000000001
+   }
+  },
+  "number": "31",
+  "title": "Next Permutation",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers"
+  ]
  }
 }
