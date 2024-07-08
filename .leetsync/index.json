@@ -863,5 +863,24 @@
    "Hash Table",
    "Matrix"
   ]
+ },
+ "recyclable-and-low-fat-products": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1720441283,
+    "submissionId": 1313928838,
+    "runtime": "464 ms",
+    "runtimePercentile": 75.39290000000007,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1757",
+  "title": "Recyclable and Low Fat Products",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
