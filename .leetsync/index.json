@@ -882,5 +882,26 @@
   "tags": [
    "Database"
   ]
+ },
+ "rotate-image": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1720458580,
+    "submissionId": 1314220514,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "42.1 MB",
+    "memoryPercentile": 99.96530000000001
+   }
+  },
+  "number": "48",
+  "title": "Rotate Image",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Matrix"
+  ]
  }
 }
