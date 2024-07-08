@@ -847,11 +847,11 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1720443304,
-    "submissionId": 1313958167,
+    "timestamp": 1720446001,
+    "submissionId": 1313998334,
     "runtime": "1 ms",
     "runtimePercentile": 99.9926,
-    "memory": "45.5 MB",
+    "memory": "45.3 MB",
     "memoryPercentile": 99.9926
    }
   },
