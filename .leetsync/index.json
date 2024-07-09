@@ -887,11 +887,11 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1720458580,
-    "submissionId": 1314220514,
+    "timestamp": 1720528190,
+    "submissionId": 1315147152,
     "runtime": "0 ms",
     "runtimePercentile": 100,
-    "memory": "42.1 MB",
+    "memory": "42 MB",
     "memoryPercentile": 99.96530000000001
    }
   },
