@@ -903,5 +903,26 @@
    "Math",
    "Matrix"
   ]
+ },
+ "spiral-matrix": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1720624390,
+    "submissionId": 1316545089,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "41.2 MB",
+    "memoryPercentile": 99.9885
+   }
+  },
+  "number": "54",
+  "title": "Spiral Matrix",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Matrix",
+   "Simulation"
+  ]
  }
 }

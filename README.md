@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**40 solved**: 25 easy, 15 medium, 0 hard
+**41 solved**: 25 easy, 16 medium, 0 hard
 
 ## Easy
 
@@ -40,6 +40,7 @@
 | 31 | [Next Permutation](./0031-next-permutation/) | java |
 | 48 | [Rotate Image](./0048-rotate-image/) | java |
 | 53 | [Maximum Subarray](./0053-maximum-subarray/) | java |
+| 54 | [Spiral Matrix](./0054-spiral-matrix/) | java |
 | 73 | [Set Matrix Zeroes](./0073-set-matrix-zeroes/) | java |
 | 75 | [Sort Colors](./0075-sort-colors/) | java |
 | 128 | [Longest Consecutive Sequence](./0128-longest-consecutive-sequence/) | java |
@@ -54,7 +55,7 @@
 
 ## By topic
 
-- **Array**: [Two Sum](./0001-two-sum/), [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Next Permutation](./0031-next-permutation/), [Search Insert Position](./0035-search-insert-position/), [Rotate Image](./0048-rotate-image/), [Maximum Subarray](./0053-maximum-subarray/), [Set Matrix Zeroes](./0073-set-matrix-zeroes/), [Sort Colors](./0075-sort-colors/), [Best Time to Buy and Sell Stock](./0121-best-time-to-buy-and-sell-stock/), [Longest Consecutive Sequence](./0128-longest-consecutive-sequence/), [Single Number](./0136-single-number/), [Majority Element](./0169-majority-element/), [Rotate Array](./0189-rotate-array/), [House Robber](./0198-house-robber/), [Contains Duplicate](./0217-contains-duplicate/), [Missing Number](./0268-missing-number/), [Move Zeroes](./0283-move-zeroes/), [Coin Change](./0322-coin-change/), [Intersection of Two Arrays II](./0350-intersection-of-two-arrays-ii/), [Max Consecutive Ones](./0485-max-consecutive-ones/), [Longest Mountain in Array](./0845-longest-mountain-in-array/), [Hand of Straights](./0846-hand-of-straights/), [Sort an Array](./0912-sort-an-array/), [Three Consecutive Odds](./1550-three-consecutive-odds/), [Check if Array Is Sorted and Rotated](./1752-check-if-array-is-sorted-and-rotated/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/), [Rearrange Array Elements by Sign](./2149-rearrange-array-elements-by-sign/), [Minimum Number Game](./2974-minimum-number-game/)
+- **Array**: [Two Sum](./0001-two-sum/), [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Next Permutation](./0031-next-permutation/), [Search Insert Position](./0035-search-insert-position/), [Rotate Image](./0048-rotate-image/), [Maximum Subarray](./0053-maximum-subarray/), [Spiral Matrix](./0054-spiral-matrix/), [Set Matrix Zeroes](./0073-set-matrix-zeroes/), [Sort Colors](./0075-sort-colors/), [Best Time to Buy and Sell Stock](./0121-best-time-to-buy-and-sell-stock/), [Longest Consecutive Sequence](./0128-longest-consecutive-sequence/), [Single Number](./0136-single-number/), [Majority Element](./0169-majority-element/), [Rotate Array](./0189-rotate-array/), [House Robber](./0198-house-robber/), [Contains Duplicate](./0217-contains-duplicate/), [Missing Number](./0268-missing-number/), [Move Zeroes](./0283-move-zeroes/), [Coin Change](./0322-coin-change/), [Intersection of Two Arrays II](./0350-intersection-of-two-arrays-ii/), [Max Consecutive Ones](./0485-max-consecutive-ones/), [Longest Mountain in Array](./0845-longest-mountain-in-array/), [Hand of Straights](./0846-hand-of-straights/), [Sort an Array](./0912-sort-an-array/), [Three Consecutive Odds](./1550-three-consecutive-odds/), [Check if Array Is Sorted and Rotated](./1752-check-if-array-is-sorted-and-rotated/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/), [Rearrange Array Elements by Sign](./2149-rearrange-array-elements-by-sign/), [Minimum Number Game](./2974-minimum-number-game/)
 - **Binary Search**: [Search Insert Position](./0035-search-insert-position/), [Missing Number](./0268-missing-number/), [Intersection of Two Arrays II](./0350-intersection-of-two-arrays-ii/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/)
 - **Bit Manipulation**: [Single Number](./0136-single-number/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/)
 - **Boyer–Moore Majority Vote Algorithm**: [Majority Element](./0169-majority-element/)
@@ -77,14 +78,14 @@
 - **Knuth–Morris–Pratt Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
 - **Linked List**: [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/)
 - **Math**: [Reverse Integer](./0007-reverse-integer/), [Palindrome Number](./0009-palindrome-number/), [Roman to Integer](./0013-roman-to-integer/), [Rotate Image](./0048-rotate-image/), [Rotate Array](./0189-rotate-array/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/), [Fibonacci Number](./0509-fibonacci-number/)
-- **Matrix**: [Rotate Image](./0048-rotate-image/), [Set Matrix Zeroes](./0073-set-matrix-zeroes/)
+- **Matrix**: [Rotate Image](./0048-rotate-image/), [Spiral Matrix](./0054-spiral-matrix/), [Set Matrix Zeroes](./0073-set-matrix-zeroes/)
 - **Memoization**: [Fibonacci Number](./0509-fibonacci-number/)
 - **Merge Sort**: [Sort an Array](./0912-sort-an-array/)
 - **Prefix Sum**: [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/)
 - **Quicksort**: [Sort Colors](./0075-sort-colors/)
 - **Radix Sort**: [Sort an Array](./0912-sort-an-array/)
 - **Recursion**: [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/), [Power of Two](./0231-power-of-two/), [Fibonacci Number](./0509-fibonacci-number/)
-- **Simulation**: [Rearrange Array Elements by Sign](./2149-rearrange-array-elements-by-sign/), [Minimum Number Game](./2974-minimum-number-game/)
+- **Simulation**: [Spiral Matrix](./0054-spiral-matrix/), [Rearrange Array Elements by Sign](./2149-rearrange-array-elements-by-sign/), [Minimum Number Game](./2974-minimum-number-game/)
 - **Sliding Window**: [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/)
 - **Sorting**: [Sort Colors](./0075-sort-colors/), [Majority Element](./0169-majority-element/), [Contains Duplicate](./0217-contains-duplicate/), [Missing Number](./0268-missing-number/), [Intersection of Two Arrays II](./0350-intersection-of-two-arrays-ii/), [Hand of Straights](./0846-hand-of-straights/), [Sort an Array](./0912-sort-an-array/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/), [Minimum Number Game](./2974-minimum-number-game/)
 - **Stack**: [Valid Parentheses](./0020-valid-parentheses/)
