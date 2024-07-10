@@ -924,5 +924,26 @@
    "Matrix",
    "Simulation"
   ]
+ },
+ "subarray-sum-equals-k": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1720630718,
+    "submissionId": 1316657034,
+    "runtime": "1078 ms",
+    "runtimePercentile": 22.619600000000037,
+    "memory": "46 MB",
+    "memoryPercentile": 99.9968
+   }
+  },
+  "number": "560",
+  "title": "Subarray Sum Equals K",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Prefix Sum"
+  ]
  }
 }
