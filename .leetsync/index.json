@@ -983,5 +983,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "article-views-i": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1720704542,
+    "submissionId": 1317600294,
+    "runtime": "474 ms",
+    "runtimePercentile": 34.993599999999965,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1148",
+  "title": "Article Views I",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
