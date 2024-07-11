@@ -1021,5 +1021,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "product-sales-analysis-i": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1720706744,
+    "submissionId": 1317634401,
+    "runtime": "1396 ms",
+    "runtimePercentile": 36.25659999999999,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1068",
+  "title": "Product Sales Analysis I",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
