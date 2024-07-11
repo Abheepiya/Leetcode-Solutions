@@ -1002,5 +1002,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "invalid-tweets": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1720705178,
+    "submissionId": 1317609907,
+    "runtime": "609 ms",
+    "runtimePercentile": 46.61409999999999,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1683",
+  "title": "Invalid Tweets",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
