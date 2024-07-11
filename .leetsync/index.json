@@ -1064,10 +1064,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1720708296,
-    "submissionId": 1317659836,
-    "runtime": "1395 ms",
-    "runtimePercentile": 49.12209999999979,
+    "timestamp": 1720709081,
+    "submissionId": 1317672145,
+    "runtime": "1697 ms",
+    "runtimePercentile": 28.100799999999772,
     "memory": "0B",
     "memoryPercentile": 100
    }
