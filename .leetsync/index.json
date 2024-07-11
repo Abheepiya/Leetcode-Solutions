@@ -964,5 +964,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "big-countries": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1720703441,
+    "submissionId": 1317583846,
+    "runtime": "275 ms",
+    "runtimePercentile": 65.24829999999993,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "595",
+  "title": "Big Countries",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
