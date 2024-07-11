@@ -868,10 +868,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1720441283,
-    "submissionId": 1313928838,
-    "runtime": "464 ms",
-    "runtimePercentile": 75.39290000000007,
+    "timestamp": 1720703669,
+    "submissionId": 1317587141,
+    "runtime": "854 ms",
+    "runtimePercentile": 9.058900000000072,
     "memory": "0B",
     "memoryPercentile": 100
    }
