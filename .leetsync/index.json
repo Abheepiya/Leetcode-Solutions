@@ -950,10 +950,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1720703064,
-    "submissionId": 1317578298,
-    "runtime": "412 ms",
-    "runtimePercentile": 85.88310000000003,
+    "timestamp": 1720703640,
+    "submissionId": 1317586662,
+    "runtime": "507 ms",
+    "runtimePercentile": 42.840899999999976,
     "memory": "0B",
     "memoryPercentile": 100
    }
