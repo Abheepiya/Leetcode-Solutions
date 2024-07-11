@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**47 solved**: 30 easy, 17 medium, 0 hard
+**48 solved**: 31 easy, 17 medium, 0 hard
 
 ## Easy
 
@@ -31,6 +31,7 @@
 | 595 | [Big Countries](./0595-big-countries/) | mysql |
 | 1068 | [Product Sales Analysis I](./1068-product-sales-analysis-i/) | mysql |
 | 1148 | [Article Views I](./1148-article-views-i/) | mysql |
+| 1378 | [Replace Employee ID With The Unique Identifier](./1378-replace-employee-id-with-the-unique-identifier/) | mysql |
 | 1550 | [Three Consecutive Odds](./1550-three-consecutive-odds/) | java |
 | 1683 | [Invalid Tweets](./1683-invalid-tweets/) | mysql |
 | 1752 | [Check if Array Is Sorted and Rotated](./1752-check-if-array-is-sorted-and-rotated/) | java |
@@ -73,7 +74,7 @@
 - **Complete Knapsack**: [Coin Change](./0322-coin-change/)
 - **Counting**: [Majority Element](./0169-majority-element/)
 - **Counting Sort**: [Sort an Array](./0912-sort-an-array/)
-- **Database**: [Find Customer Referee](./0584-find-customer-referee/), [Big Countries](./0595-big-countries/), [Product Sales Analysis I](./1068-product-sales-analysis-i/), [Article Views I](./1148-article-views-i/), [Invalid Tweets](./1683-invalid-tweets/), [Recyclable and Low Fat Products](./1757-recyclable-and-low-fat-products/)
+- **Database**: [Find Customer Referee](./0584-find-customer-referee/), [Big Countries](./0595-big-countries/), [Product Sales Analysis I](./1068-product-sales-analysis-i/), [Article Views I](./1148-article-views-i/), [Replace Employee ID With The Unique Identifier](./1378-replace-employee-id-with-the-unique-identifier/), [Invalid Tweets](./1683-invalid-tweets/), [Recyclable and Low Fat Products](./1757-recyclable-and-low-fat-products/)
 - **Divide and Conquer**: [Maximum Subarray](./0053-maximum-subarray/), [Majority Element](./0169-majority-element/), [Sort an Array](./0912-sort-an-array/)
 - **Dynamic Programming**: [Maximum Subarray](./0053-maximum-subarray/), [Best Time to Buy and Sell Stock](./0121-best-time-to-buy-and-sell-stock/), [House Robber](./0198-house-robber/), [Coin Change](./0322-coin-change/), [Fibonacci Number](./0509-fibonacci-number/), [Longest Mountain in Array](./0845-longest-mountain-in-array/)
 - **Enumeration**: [Longest Mountain in Array](./0845-longest-mountain-in-array/)

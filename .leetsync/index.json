@@ -1040,5 +1040,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "replace-employee-id-with-the-unique-identifier": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1720706791,
+    "submissionId": 1317635136,
+    "runtime": "2280 ms",
+    "runtimePercentile": 5.008099999999495,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1378",
+  "title": "Replace Employee ID With The Unique Identifier",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
