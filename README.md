@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**42 solved**: 25 easy, 17 medium, 0 hard
+**43 solved**: 26 easy, 17 medium, 0 hard
 
 ## Easy
 
@@ -27,6 +27,7 @@
 | 350 | [Intersection of Two Arrays II](./0350-intersection-of-two-arrays-ii/) | java |
 | 485 | [Max Consecutive Ones](./0485-max-consecutive-ones/) | java |
 | 509 | [Fibonacci Number](./0509-fibonacci-number/) | c, java |
+| 584 | [Find Customer Referee](./0584-find-customer-referee/) | mysql |
 | 1550 | [Three Consecutive Odds](./1550-three-consecutive-odds/) | java |
 | 1752 | [Check if Array Is Sorted and Rotated](./1752-check-if-array-is-sorted-and-rotated/) | java |
 | 1757 | [Recyclable and Low Fat Products](./1757-recyclable-and-low-fat-products/) | mysql |
@@ -68,7 +69,7 @@
 - **Complete Knapsack**: [Coin Change](./0322-coin-change/)
 - **Counting**: [Majority Element](./0169-majority-element/)
 - **Counting Sort**: [Sort an Array](./0912-sort-an-array/)
-- **Database**: [Recyclable and Low Fat Products](./1757-recyclable-and-low-fat-products/)
+- **Database**: [Find Customer Referee](./0584-find-customer-referee/), [Recyclable and Low Fat Products](./1757-recyclable-and-low-fat-products/)
 - **Divide and Conquer**: [Maximum Subarray](./0053-maximum-subarray/), [Majority Element](./0169-majority-element/), [Sort an Array](./0912-sort-an-array/)
 - **Dynamic Programming**: [Maximum Subarray](./0053-maximum-subarray/), [Best Time to Buy and Sell Stock](./0121-best-time-to-buy-and-sell-stock/), [House Robber](./0198-house-robber/), [Coin Change](./0322-coin-change/), [Fibonacci Number](./0509-fibonacci-number/), [Longest Mountain in Array](./0845-longest-mountain-in-array/)
 - **Enumeration**: [Longest Mountain in Array](./0845-longest-mountain-in-array/)
