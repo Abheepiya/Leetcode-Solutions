@@ -1059,5 +1059,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "customer-who-visited-but-did-not-make-any-transactions": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1720708296,
+    "submissionId": 1317659836,
+    "runtime": "1395 ms",
+    "runtimePercentile": 49.12209999999979,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1581",
+  "title": "Customer Who Visited but Did Not Make Any Transactions",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
