@@ -34,13 +34,25 @@ class Solution {
 // }
 //       return count; 
 int n=nums.length,count=0;
-    for(int i=0;i<n;i++){
-        int sum=0;
-        for(int j=i;j<n;j++){
-            sum+=nums[j];
-            if(sum==k) count++;
+    // for(int i=0;i<n;i++){
+    //     int sum=0;
+    //     for(int j=i;j<n;j++){
+    //         sum+=nums[j];
+    //         if(sum==k) count++;
+    //     }
+    // }
+    HashMap <Integer,Integer> prefixSumCount=new HashMap<>();
+    prefixSumCount.put(0,1);
+    int sum=0;
+    for(int i=0;i<nums.length;i++){
+        sum+=nums[i];
+        if(prefixSumCount.containsKey(sum-k)){
+            count+=prefixSumCount.get(sum-k);
         }
+     
+            prefixSumCount.put(sum,prefixSumCount.getOrDefault(sum,0)+1);
+        
     }
-    return count;
-    }
+     return count;
+     }
 }

@@ -929,12 +929,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1720630718,
-    "submissionId": 1316657034,
-    "runtime": "1078 ms",
-    "runtimePercentile": 22.619600000000037,
-    "memory": "46 MB",
-    "memoryPercentile": 99.9968
+    "timestamp": 1720788246,
+    "submissionId": 1318654818,
+    "runtime": "24 ms",
+    "runtimePercentile": 88.6081,
+    "memory": "46.4 MB",
+    "memoryPercentile": 99.9905
    }
   },
   "number": "560",
