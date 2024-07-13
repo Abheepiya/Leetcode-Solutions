@@ -1078,5 +1078,25 @@
   "tags": [
    "Database"
   ]
+ },
+ "pascals-triangle": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1720889218,
+    "submissionId": 1319868709,
+    "runtime": "1 ms",
+    "runtimePercentile": 97.81,
+    "memory": "42 MB",
+    "memoryPercentile": 99.8399
+   }
+  },
+  "number": "118",
+  "title": "Pascal's Triangle",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Dynamic Programming"
+  ]
  }
 }
