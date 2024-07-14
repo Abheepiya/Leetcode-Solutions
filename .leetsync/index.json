@@ -1098,5 +1098,28 @@
    "Array",
    "Dynamic Programming"
   ]
+ },
+ "majority-element-ii": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1720976227,
+    "submissionId": 1320981256,
+    "runtime": "11 ms",
+    "runtimePercentile": 42.382799999999996,
+    "memory": "47.7 MB",
+    "memoryPercentile": 99.9917
+   }
+  },
+  "number": "229",
+  "title": "Majority Element II",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sorting",
+   "Counting",
+   "Boyer–Moore Majority Vote Algorithm"
+  ]
  }
 }
