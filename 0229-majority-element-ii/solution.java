@@ -35,11 +35,11 @@ class Solution {
                 element1=nums[i];
                 count1++;
             }
-            else if(count2==0 && nums[i]!=element1){
-                element2=nums[i];
-                count2++;
-            }
             else if(nums[i]==element1) count1++;
+            else if(count2==0 && nums[i]!=element1){
+                count2++;
+                element2=nums[i];
+            }
             else if(nums[i]==element2) count2++;
             else{
                 count1--;
