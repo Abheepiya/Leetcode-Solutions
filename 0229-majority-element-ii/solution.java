@@ -23,6 +23,7 @@ class Solution {
             if(count>check){
                 result.add(maj);
             }
+            if(result.size()==2) break;
         }
         return result;
     }
