@@ -1103,12 +1103,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1720976227,
-    "submissionId": 1320981256,
-    "runtime": "11 ms",
-    "runtimePercentile": 42.382799999999996,
-    "memory": "47.7 MB",
-    "memoryPercentile": 99.9917
+    "timestamp": 1721047098,
+    "submissionId": 1321780843,
+    "runtime": "3 ms",
+    "runtimePercentile": 76.372,
+    "memory": "48.2 MB",
+    "memoryPercentile": 99.98339999999999
    }
   },
   "number": "229",
