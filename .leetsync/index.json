@@ -1121,5 +1121,26 @@
    "Counting",
    "Boyer–Moore Majority Vote Algorithm"
   ]
+ },
+ "3sum": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1721150509,
+    "submissionId": 1323206072,
+    "runtime": "1476 ms",
+    "runtimePercentile": 5.007399999999883,
+    "memory": "54.4 MB",
+    "memoryPercentile": 98.89519999999997
+   }
+  },
+  "number": "15",
+  "title": "3Sum",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Sorting"
+  ]
  }
 }
