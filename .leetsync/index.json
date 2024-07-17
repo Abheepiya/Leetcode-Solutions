@@ -1142,5 +1142,27 @@
    "Two Pointers",
    "Sorting"
   ]
+ },
+ "minimum-size-subarray-sum": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1721199900,
+    "submissionId": 1323793177,
+    "runtime": "1 ms",
+    "runtimePercentile": 99.8634,
+    "memory": "54.7 MB",
+    "memoryPercentile": 99.9658
+   }
+  },
+  "number": "209",
+  "title": "Minimum Size Subarray Sum",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Sliding Window",
+   "Prefix Sum"
+  ]
  }
 }
