@@ -1164,5 +1164,26 @@
    "Sliding Window",
    "Prefix Sum"
   ]
+ },
+ "4sum": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1721408578,
+    "submissionId": 1326485320,
+    "runtime": "470 ms",
+    "runtimePercentile": 5.107999999999977,
+    "memory": "45.5 MB",
+    "memoryPercentile": 30.875100000000018
+   }
+  },
+  "number": "18",
+  "title": "4Sum",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Sorting"
+  ]
  }
 }
