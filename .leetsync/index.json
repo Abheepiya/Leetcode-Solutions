@@ -1169,12 +1169,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1721408578,
-    "submissionId": 1326485320,
-    "runtime": "470 ms",
-    "runtimePercentile": 5.107999999999977,
-    "memory": "45.5 MB",
-    "memoryPercentile": 30.875100000000018
+    "timestamp": 1721463013,
+    "submissionId": 1327025456,
+    "runtime": "23 ms",
+    "runtimePercentile": 16.577299999999966,
+    "memory": "43.8 MB",
+    "memoryPercentile": 99.9745
    }
   },
   "number": "18",
