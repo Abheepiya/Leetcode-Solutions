@@ -1185,5 +1185,26 @@
    "Two Pointers",
    "Sorting"
   ]
+ },
+ "merge-intervals": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1721580397,
+    "submissionId": 1328649653,
+    "runtime": "9 ms",
+    "runtimePercentile": 43.762699999999995,
+    "memory": "46.7 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "56",
+  "title": "Merge Intervals",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Sorting",
+   "Quicksort"
+  ]
  }
 }
