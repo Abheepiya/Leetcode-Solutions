@@ -1211,12 +1211,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1721652122,
-    "submissionId": 1329489125,
+    "timestamp": 1721652154,
+    "submissionId": 1329489620,
     "runtime": "1 ms",
     "runtimePercentile": 79.61240000000001,
-    "memory": "41.2 MB",
-    "memoryPercentile": 99.9654
+    "memory": "41.1 MB",
+    "memoryPercentile": 99.9862
    }
   },
   "number": "1512",

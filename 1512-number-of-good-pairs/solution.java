@@ -11,7 +11,7 @@ class Solution {
             //intially zero ways i can combine it
             int ways=map.getOrDefault(nums[i],0);
             count+=ways;
-            map.put(nums[i],map.getOrDefault(nums[i],0)+1);
+            map.put(nums[i],ways+1);
         }
         return count;
     }
