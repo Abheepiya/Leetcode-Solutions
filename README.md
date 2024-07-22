@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**56 solved**: 34 easy, 22 medium, 0 hard
+**57 solved**: 35 easy, 22 medium, 0 hard
 
 ## Easy
 
@@ -39,6 +39,7 @@
 | 1683 | [Invalid Tweets](./1683-invalid-tweets/) | mysql |
 | 1752 | [Check if Array Is Sorted and Rotated](./1752-check-if-array-is-sorted-and-rotated/) | java |
 | 1757 | [Recyclable and Low Fat Products](./1757-recyclable-and-low-fat-products/) | mysql |
+| 2652 | [Sum Multiples](./2652-sum-multiples/) | java |
 | 2974 | [Minimum Number Game](./2974-minimum-number-game/) | java |
 
 ## Medium
@@ -92,7 +93,7 @@
 - **Knapsack Problem**: [Coin Change](./0322-coin-change/)
 - **Knuth–Morris–Pratt Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
 - **Linked List**: [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/)
-- **Math**: [Reverse Integer](./0007-reverse-integer/), [Palindrome Number](./0009-palindrome-number/), [Roman to Integer](./0013-roman-to-integer/), [Rotate Image](./0048-rotate-image/), [Rotate Array](./0189-rotate-array/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/), [Fibonacci Number](./0509-fibonacci-number/), [Number of Good Pairs](./1512-number-of-good-pairs/)
+- **Math**: [Reverse Integer](./0007-reverse-integer/), [Palindrome Number](./0009-palindrome-number/), [Roman to Integer](./0013-roman-to-integer/), [Rotate Image](./0048-rotate-image/), [Rotate Array](./0189-rotate-array/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/), [Fibonacci Number](./0509-fibonacci-number/), [Number of Good Pairs](./1512-number-of-good-pairs/), [Sum Multiples](./2652-sum-multiples/)
 - **Matrix**: [Rotate Image](./0048-rotate-image/), [Spiral Matrix](./0054-spiral-matrix/), [Set Matrix Zeroes](./0073-set-matrix-zeroes/)
 - **Memoization**: [Fibonacci Number](./0509-fibonacci-number/)
 - **Merge Sort**: [Sort an Array](./0912-sort-an-array/)

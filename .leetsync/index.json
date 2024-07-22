@@ -1228,5 +1228,24 @@
    "Math",
    "Counting"
   ]
+ },
+ "sum-multiples": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1721650071,
+    "submissionId": 1329461138,
+    "runtime": "2 ms",
+    "runtimePercentile": 98.7819,
+    "memory": "41.2 MB",
+    "memoryPercentile": 99.79209999999999
+   }
+  },
+  "number": "2652",
+  "title": "Sum Multiples",
+  "difficulty": "Easy",
+  "tags": [
+   "Math"
+  ]
  }
 }
