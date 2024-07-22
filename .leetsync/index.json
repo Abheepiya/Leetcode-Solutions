@@ -1206,5 +1206,27 @@
    "Sorting",
    "Quicksort"
   ]
+ },
+ "number-of-good-pairs": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1721648809,
+    "submissionId": 1329444134,
+    "runtime": "1 ms",
+    "runtimePercentile": 79.61240000000001,
+    "memory": "40.7 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1512",
+  "title": "Number of Good Pairs",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Math",
+   "Counting"
+  ]
  }
 }
