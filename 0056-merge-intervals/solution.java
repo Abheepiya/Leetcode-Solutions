@@ -41,30 +41,26 @@ class Solution {
         //     result[i][1] = r.get(i).get(1);
         // }
         // return result;
-        if (intervals.length <= 1)
-      return intervals;
 
-    // Sort by ascending starting point
-    Arrays.sort(intervals, Comparator.comparingInt(i -> i[0]));
+        if (intervals.length == 1) return intervals;
 
-    List<int[]> result = new ArrayList<>();
+        List<int[]> result = new ArrayList<>();
+        Arrays.sort(intervals, Comparator.comparingInt(i -> i[0]));
 
-    int[] newInterval = intervals[0];
-    result.add(newInterval);
+        int[] newInterval = intervals[0];  // Reference the first interval
+        result.add(newInterval);  // Add the first interval to the result list
 
-    for (int[] interval : intervals) {
-      if (interval[0] <= newInterval[1])
-        // Overlapping intervals,
-        // update the end if needed
-        newInterval[1] = Math.max(newInterval[1], interval[1]);
-      else {
-        // Disjoint intervals,
-        // add the new interval to the list
-        newInterval = interval;
-        result.add(newInterval);
-      }
-    }
+        for (int i = 1; i < intervals.length; i++) {
+            if (newInterval[1] >= intervals[i][0]) {
+                // Merge intervals
+                newInterval[1] = Math.max(newInterval[1], intervals[i][1]);
+            } else {
+                // New interval, so reassign newInterval and add to result
+                newInterval = intervals[i];  // Reference the next interval
+                result.add(newInterval);  // Add the new interval to the result list
+            }
+        }
 
-    return result.toArray(new int[result.size()][]);
+        return result.toArray(new int[result.size()][]);
     }
 }
