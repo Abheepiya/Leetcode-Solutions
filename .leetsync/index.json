@@ -1247,5 +1247,27 @@
   "tags": [
    "Math"
   ]
+ },
+ "sort-the-people": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1721654764,
+    "submissionId": 1329528808,
+    "runtime": "8 ms",
+    "runtimePercentile": 96.07849999999999,
+    "memory": "45.3 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "2418",
+  "title": "Sort the People",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "String",
+   "Sorting"
+  ]
  }
 }
