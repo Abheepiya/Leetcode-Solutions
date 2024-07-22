@@ -1269,5 +1269,26 @@
    "String",
    "Sorting"
   ]
+ },
+ "sum-of-unique-elements": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1721660066,
+    "submissionId": 1329616506,
+    "runtime": "1 ms",
+    "runtimePercentile": 67.5087,
+    "memory": "41.1 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1748",
+  "title": "Sum of Unique Elements",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Counting"
+  ]
  }
 }
