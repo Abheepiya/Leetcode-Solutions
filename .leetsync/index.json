@@ -1316,12 +1316,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1721744562,
-    "submissionId": 1330734911,
-    "runtime": "5 ms",
-    "runtimePercentile": 95.92099999999999,
-    "memory": "44.5 MB",
-    "memoryPercentile": 98.72540000000001
+    "timestamp": 1721750745,
+    "submissionId": 1330839809,
+    "runtime": "6 ms",
+    "runtimePercentile": 88.91019999999999,
+    "memory": "44.3 MB",
+    "memoryPercentile": 99.61760000000001
    }
   },
   "number": "1636",
