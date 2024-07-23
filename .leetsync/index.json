@@ -1311,5 +1311,26 @@
    "Two Pointers",
    "Sorting"
   ]
+ },
+ "sort-array-by-increasing-frequency": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1721744562,
+    "submissionId": 1330734911,
+    "runtime": "5 ms",
+    "runtimePercentile": 95.92099999999999,
+    "memory": "44.5 MB",
+    "memoryPercentile": 98.72540000000001
+   }
+  },
+  "number": "1636",
+  "title": "Sort Array by Increasing Frequency",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sorting"
+  ]
  }
 }
