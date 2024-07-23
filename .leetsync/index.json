@@ -1295,12 +1295,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1721735993,
-    "submissionId": 1330605213,
-    "runtime": "1 ms",
-    "runtimePercentile": 23.4897,
-    "memory": "42.1 MB",
-    "memoryPercentile": 99.9811
+    "timestamp": 1721738703,
+    "submissionId": 1330641813,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "42.4 MB",
+    "memoryPercentile": 99.5776
    }
   },
   "number": "88",
