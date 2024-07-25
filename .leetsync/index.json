@@ -1351,5 +1351,27 @@
   "tags": [
    "Math"
   ]
+ },
+ "minimum-number-of-moves-to-seat-everyone": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1721927108,
+    "submissionId": 1333257883,
+    "runtime": "3 ms",
+    "runtimePercentile": 93.47829999999999,
+    "memory": "44.4 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "2037",
+  "title": "Minimum Number of Moves to Seat Everyone",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Greedy",
+   "Sorting",
+   "Counting Sort"
+  ]
  }
 }
