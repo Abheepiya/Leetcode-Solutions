@@ -386,11 +386,11 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1716219214,
-    "submissionId": 1263194299,
-    "runtime": "71 ms",
-    "runtimePercentile": 8.37299999999998,
-    "memory": "55.9 MB",
+    "timestamp": 1721893965,
+    "submissionId": 1332737445,
+    "runtime": "66 ms",
+    "runtimePercentile": 10.81699999999998,
+    "memory": "55.4 MB",
     "memoryPercentile": 100
    }
   },
