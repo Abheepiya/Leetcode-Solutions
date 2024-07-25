@@ -1332,5 +1332,24 @@
    "Hash Table",
    "Sorting"
   ]
+ },
+ "subtract-the-product-and-sum-of-digits-of-an-integer": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1721902428,
+    "submissionId": 1332857577,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "40.6 MB",
+    "memoryPercentile": 99.8606
+   }
+  },
+  "number": "1281",
+  "title": "Subtract the Product and Sum of Digits of an Integer",
+  "difficulty": "Easy",
+  "tags": [
+   "Math"
+  ]
  }
 }

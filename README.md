@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**61 solved**: 39 easy, 22 medium, 0 hard
+**62 solved**: 40 easy, 22 medium, 0 hard
 
 ## Easy
 
@@ -33,6 +33,7 @@
 | 595 | [Big Countries](./0595-big-countries/) | mysql |
 | 1068 | [Product Sales Analysis I](./1068-product-sales-analysis-i/) | mysql |
 | 1148 | [Article Views I](./1148-article-views-i/) | mysql |
+| 1281 | [Subtract the Product and Sum of Digits of an Integer](./1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | java |
 | 1378 | [Replace Employee ID With The Unique Identifier](./1378-replace-employee-id-with-the-unique-identifier/) | mysql |
 | 1512 | [Number of Good Pairs](./1512-number-of-good-pairs/) | java |
 | 1550 | [Three Consecutive Odds](./1550-three-consecutive-odds/) | java |
@@ -97,7 +98,7 @@
 - **Knapsack Problem**: [Coin Change](./0322-coin-change/)
 - **Knuth–Morris–Pratt Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
 - **Linked List**: [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/)
-- **Math**: [Reverse Integer](./0007-reverse-integer/), [Palindrome Number](./0009-palindrome-number/), [Roman to Integer](./0013-roman-to-integer/), [Rotate Image](./0048-rotate-image/), [Rotate Array](./0189-rotate-array/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/), [Fibonacci Number](./0509-fibonacci-number/), [Number of Good Pairs](./1512-number-of-good-pairs/), [Sum Multiples](./2652-sum-multiples/)
+- **Math**: [Reverse Integer](./0007-reverse-integer/), [Palindrome Number](./0009-palindrome-number/), [Roman to Integer](./0013-roman-to-integer/), [Rotate Image](./0048-rotate-image/), [Rotate Array](./0189-rotate-array/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/), [Fibonacci Number](./0509-fibonacci-number/), [Subtract the Product and Sum of Digits of an Integer](./1281-subtract-the-product-and-sum-of-digits-of-an-integer/), [Number of Good Pairs](./1512-number-of-good-pairs/), [Sum Multiples](./2652-sum-multiples/)
 - **Matrix**: [Rotate Image](./0048-rotate-image/), [Spiral Matrix](./0054-spiral-matrix/), [Set Matrix Zeroes](./0073-set-matrix-zeroes/)
 - **Memoization**: [Fibonacci Number](./0509-fibonacci-number/)
 - **Merge Sort**: [Sort an Array](./0912-sort-an-array/)
