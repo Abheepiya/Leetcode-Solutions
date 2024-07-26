@@ -1393,5 +1393,25 @@
    "Math",
    "Binary Search"
   ]
+ },
+ "third-maximum-number": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1721996700,
+    "submissionId": 1334076656,
+    "runtime": "4 ms",
+    "runtimePercentile": 42.6798,
+    "memory": "44.4 MB",
+    "memoryPercentile": 51.08789999999997
+   }
+  },
+  "number": "414",
+  "title": "Third Maximum Number",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Sorting"
+  ]
  }
 }
