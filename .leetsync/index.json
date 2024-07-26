@@ -1373,5 +1373,25 @@
    "Sorting",
    "Counting Sort"
   ]
+ },
+ "valid-perfect-square": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1721980745,
+    "submissionId": 1333874288,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "40.1 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "367",
+  "title": "Valid Perfect Square",
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "Binary Search"
+  ]
  }
 }
