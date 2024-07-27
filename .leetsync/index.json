@@ -1418,12 +1418,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1722076960,
-    "submissionId": 1334994118,
+    "timestamp": 1722077149,
+    "submissionId": 1334996798,
     "runtime": "1 ms",
     "runtimePercentile": 100,
-    "memory": "40.9 MB",
-    "memoryPercentile": 99.95570000000001
+    "memory": "40.8 MB",
+    "memoryPercentile": 99.9919
    }
   },
   "number": "69",
