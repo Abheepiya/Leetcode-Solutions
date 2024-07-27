@@ -1413,5 +1413,26 @@
    "Array",
    "Sorting"
   ]
+ },
+ "sqrtx": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1722076032,
+    "submissionId": 1334981776,
+    "runtime": "58 ms",
+    "runtimePercentile": 5.012100000000002,
+    "memory": "41 MB",
+    "memoryPercentile": 99.95570000000001
+   }
+  },
+  "number": "69",
+  "title": "Sqrt(x)",
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "Binary Search",
+   "Newton's Method"
+  ]
  }
 }
