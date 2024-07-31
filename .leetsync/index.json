@@ -1434,5 +1434,24 @@
    "Binary Search",
    "Newton's Method"
   ]
+ },
+ "find-closest-number-to-zero": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1722440927,
+    "submissionId": 1339704674,
+    "runtime": "6 ms",
+    "runtimePercentile": 7.7613000000000065,
+    "memory": "45.6 MB",
+    "memoryPercentile": 99.10440000000001
+   }
+  },
+  "number": "2239",
+  "title": "Find Closest Number to Zero",
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
  }
 }
