@@ -1453,5 +1453,25 @@
   "tags": [
    "Array"
   ]
+ },
+ "number-of-senior-citizens": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1722529886,
+    "submissionId": 1340931986,
+    "runtime": "8 ms",
+    "runtimePercentile": 4.949099999999997,
+    "memory": "43.8 MB",
+    "memoryPercentile": 46.14259999999999
+   }
+  },
+  "number": "2678",
+  "title": "Number of Senior Citizens",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "String"
+  ]
  }
 }
