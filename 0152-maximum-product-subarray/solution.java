@@ -36,7 +36,7 @@ class Solution {
     //     }
     // return max;
     int max = Integer.MIN_VALUE;
-        long mul=1;
+        long mul=1;//nessasary long
 
         if (nums.length == 1) return nums[0];
 
