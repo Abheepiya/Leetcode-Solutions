@@ -1473,5 +1473,25 @@
    "Array",
    "String"
   ]
+ },
+ "maximum-product-subarray": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1722616206,
+    "submissionId": 1342051232,
+    "runtime": "379 ms",
+    "runtimePercentile": 5.289900000000019,
+    "memory": "45 MB",
+    "memoryPercentile": 99.98859999999999
+   }
+  },
+  "number": "152",
+  "title": "Maximum Product Subarray",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming"
+  ]
  }
 }
