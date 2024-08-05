@@ -1493,5 +1493,26 @@
    "Array",
    "Dynamic Programming"
   ]
+ },
+ "n-queens": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1722854709,
+    "submissionId": 1345246572,
+    "runtime": "7 ms",
+    "runtimePercentile": 10.4036,
+    "memory": "44.9 MB",
+    "memoryPercentile": 99.9558
+   }
+  },
+  "number": "51",
+  "title": "N-Queens",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Backtracking",
+   "Algorithm X"
+  ]
  }
 }
