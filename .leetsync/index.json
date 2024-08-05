@@ -1514,5 +1514,27 @@
    "Backtracking",
    "Algorithm X"
   ]
+ },
+ "kth-distinct-string-in-an-array": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1722856075,
+    "submissionId": 1345264532,
+    "runtime": "8 ms",
+    "runtimePercentile": 31.61079999999999,
+    "memory": "44.2 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "2053",
+  "title": "Kth Distinct String in an Array",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "String",
+   "Counting"
+  ]
  }
 }
