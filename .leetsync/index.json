@@ -1478,11 +1478,11 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1722616663,
-    "submissionId": 1342059336,
-    "runtime": "374 ms",
-    "runtimePercentile": 5.289900000000019,
-    "memory": "44.6 MB",
+    "timestamp": 1722963867,
+    "submissionId": 1346827560,
+    "runtime": "2 ms",
+    "runtimePercentile": 86.35749999999999,
+    "memory": "44.5 MB",
     "memoryPercentile": 99.98859999999999
    }
   },
