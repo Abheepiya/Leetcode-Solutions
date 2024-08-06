@@ -1519,12 +1519,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1722856075,
-    "submissionId": 1345264532,
-    "runtime": "8 ms",
-    "runtimePercentile": 31.61079999999999,
+    "timestamp": 1722937833,
+    "submissionId": 1346394573,
+    "runtime": "5 ms",
+    "runtimePercentile": 99.2401,
     "memory": "44.2 MB",
-    "memoryPercentile": 100
+    "memoryPercentile": 99.848
    }
   },
   "number": "2053",
