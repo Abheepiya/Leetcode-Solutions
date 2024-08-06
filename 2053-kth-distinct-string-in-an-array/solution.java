@@ -1,6 +1,6 @@
 class Solution {
     public String kthDistinct(String[] arr, int k) {
-        /*
+        
         ArrayList<String> distinct=new ArrayList<>();
         for(int i=0;i<arr.length;i++){
             int j=0;
@@ -19,9 +19,10 @@ class Solution {
         if(distinct.size()<k) return "";
         else
         return distinct.get(k-1);
-        */
+        
 
         //hash set
+        /*
         HashSet<String> distinct=new HashSet<>();
         HashSet<String> duplicate=new HashSet<>();
 
@@ -42,6 +43,9 @@ class Solution {
             return s;
         }
         return "";
+        */
+
+
         //to maintain ordering of elements
        /* HashMap<String,Integer> map=new LinkedHashMap<>();
         for(String s:arr){
