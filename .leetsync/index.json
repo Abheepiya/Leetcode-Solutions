@@ -1541,12 +1541,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1723045125,
-    "submissionId": 1347895879,
+    "timestamp": 1723050079,
+    "submissionId": 1347990391,
     "runtime": "2 ms",
     "runtimePercentile": 97.4985,
-    "memory": "45.9 MB",
-    "memoryPercentile": 99.8051
+    "memory": "45.3 MB",
+    "memoryPercentile": 99.91
    }
   },
   "number": "645",
