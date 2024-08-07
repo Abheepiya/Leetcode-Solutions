@@ -1536,5 +1536,27 @@
    "String",
    "Counting"
   ]
+ },
+ "set-mismatch": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1723044908,
+    "submissionId": 1347892020,
+    "runtime": "18 ms",
+    "runtimePercentile": 16.49179999999999,
+    "memory": "45.5 MB",
+    "memoryPercentile": 99.91
+   }
+  },
+  "number": "645",
+  "title": "Set Mismatch",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Bit Manipulation",
+   "Sorting"
+  ]
  }
 }
