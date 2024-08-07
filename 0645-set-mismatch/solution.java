@@ -1,5 +1,6 @@
 class Solution {
     public int[] findErrorNums(int[] arr) {
+        /*
         //rep miss
         int r[]=new int[2];
         HashMap <Integer,Integer> map=new HashMap<>();
@@ -18,5 +19,34 @@ class Solution {
             r[1]=i;
         }
         return r;
+        */
+         long n=(long)arr.length;
+         long  sumOfNatural=(long )((n*(n+1))/2);
+       long sumOfSquare=(long)((n*(n+1)*(2*n+1))/6);
+        
+       long  sumArrayNatural=0,sumArraySquare=0;
+        for(int i=0;i<n;i++){
+            sumArrayNatural+=arr[i];
+            sumArraySquare+=(long )arr[i]*arr[i];
+        }
+        long naturalDifference=sumOfNatural-sumArrayNatural;//x-y
+        long squareDifference=sumOfSquare-sumArraySquare;//x^2-y^2
+        
+       long  valueNaturalComplement=squareDifference/naturalDifference;//x+y
+        
+       long x=(naturalDifference+valueNaturalComplement)/2;
+       long  y=x-naturalDifference;
+        int flag=0;
+        for(int i=0;i<n;i++){
+            if(x==arr[i]){
+                flag=1;
+                break;
+            }
+        }
+        if (flag == 1) {
+            return new int[]{(int)x, (int)y};
+        } else {
+            return new int[]{(int)y, (int)x};
+        }
     }
 }
