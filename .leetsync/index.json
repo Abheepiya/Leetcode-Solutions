@@ -1563,12 +1563,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1723132589,
-    "submissionId": 1349039574,
+    "timestamp": 1723132914,
+    "submissionId": 1349045255,
     "runtime": "0 ms",
     "runtimePercentile": 100,
-    "memory": "40.8 MB",
-    "memoryPercentile": 99.39320000000001
+    "memory": "40.1 MB",
+    "memoryPercentile": 100
    }
   },
   "number": "1523",
