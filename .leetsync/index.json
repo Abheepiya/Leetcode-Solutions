@@ -1577,5 +1577,25 @@
   "tags": [
    "Math"
   ]
+ },
+ "find-if-digit-game-can-be-won": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1723133258,
+    "submissionId": 1349051420,
+    "runtime": "1 ms",
+    "runtimePercentile": 100,
+    "memory": "44 MB",
+    "memoryPercentile": 99.12430000000002
+   }
+  },
+  "number": "3232",
+  "title": "Find if Digit Game Can Be Won",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Math"
+  ]
  }
 }
