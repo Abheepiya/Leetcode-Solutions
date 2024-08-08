@@ -1558,5 +1558,24 @@
    "Bit Manipulation",
    "Sorting"
   ]
+ },
+ "count-odd-numbers-in-an-interval-range": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1723132589,
+    "submissionId": 1349039574,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "40.8 MB",
+    "memoryPercentile": 99.39320000000001
+   }
+  },
+  "number": "1523",
+  "title": "Count Odd Numbers in an Interval Range",
+  "difficulty": "Easy",
+  "tags": [
+   "Math"
+  ]
  }
 }

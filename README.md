@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**72 solved**: 48 easy, 23 medium, 1 hard
+**73 solved**: 49 easy, 23 medium, 1 hard
 
 ## Easy
 
@@ -40,6 +40,7 @@
 | 1281 | [Subtract the Product and Sum of Digits of an Integer](./1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | java |
 | 1378 | [Replace Employee ID With The Unique Identifier](./1378-replace-employee-id-with-the-unique-identifier/) | mysql |
 | 1512 | [Number of Good Pairs](./1512-number-of-good-pairs/) | java |
+| 1523 | [Count Odd Numbers in an Interval Range](./1523-count-odd-numbers-in-an-interval-range/) | java |
 | 1550 | [Three Consecutive Odds](./1550-three-consecutive-odds/) | java |
 | 1581 | [Customer Who Visited but Did Not Make Any Transactions](./1581-customer-who-visited-but-did-not-make-any-transactions/) | mysql |
 | 1636 | [Sort Array by Increasing Frequency](./1636-sort-array-by-increasing-frequency/) | java |
@@ -115,7 +116,7 @@
 - **Knapsack Problem**: [Coin Change](./0322-coin-change/)
 - **Knuth–Morris–Pratt Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
 - **Linked List**: [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/)
-- **Math**: [Reverse Integer](./0007-reverse-integer/), [Palindrome Number](./0009-palindrome-number/), [Roman to Integer](./0013-roman-to-integer/), [Rotate Image](./0048-rotate-image/), [Sqrt(x)](./0069-sqrtx/), [Rotate Array](./0189-rotate-array/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/), [Valid Perfect Square](./0367-valid-perfect-square/), [Fibonacci Number](./0509-fibonacci-number/), [Subtract the Product and Sum of Digits of an Integer](./1281-subtract-the-product-and-sum-of-digits-of-an-integer/), [Number of Good Pairs](./1512-number-of-good-pairs/), [Sum Multiples](./2652-sum-multiples/)
+- **Math**: [Reverse Integer](./0007-reverse-integer/), [Palindrome Number](./0009-palindrome-number/), [Roman to Integer](./0013-roman-to-integer/), [Rotate Image](./0048-rotate-image/), [Sqrt(x)](./0069-sqrtx/), [Rotate Array](./0189-rotate-array/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/), [Valid Perfect Square](./0367-valid-perfect-square/), [Fibonacci Number](./0509-fibonacci-number/), [Subtract the Product and Sum of Digits of an Integer](./1281-subtract-the-product-and-sum-of-digits-of-an-integer/), [Number of Good Pairs](./1512-number-of-good-pairs/), [Count Odd Numbers in an Interval Range](./1523-count-odd-numbers-in-an-interval-range/), [Sum Multiples](./2652-sum-multiples/)
 - **Matrix**: [Rotate Image](./0048-rotate-image/), [Spiral Matrix](./0054-spiral-matrix/), [Set Matrix Zeroes](./0073-set-matrix-zeroes/)
 - **Memoization**: [Fibonacci Number](./0509-fibonacci-number/)
 - **Merge Sort**: [Sort an Array](./0912-sort-an-array/)
