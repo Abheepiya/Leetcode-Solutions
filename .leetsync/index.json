@@ -1597,5 +1597,26 @@
    "Array",
    "Math"
   ]
+ },
+ "number-of-unequal-triplets-in-array": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1723136447,
+    "submissionId": 1349110429,
+    "runtime": "8 ms",
+    "runtimePercentile": 58.30120000000001,
+    "memory": "41.7 MB",
+    "memoryPercentile": 99.6139
+   }
+  },
+  "number": "2475",
+  "title": "Number of Unequal Triplets in Array",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sorting"
+  ]
  }
 }
