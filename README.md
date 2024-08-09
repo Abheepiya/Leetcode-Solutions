@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**76 solved**: 52 easy, 23 medium, 1 hard
+**77 solved**: 53 easy, 23 medium, 1 hard
 
 ## Easy
 
@@ -53,6 +53,7 @@
 | 2053 | [Kth Distinct String in an Array](./2053-kth-distinct-string-in-an-array/) | java |
 | 2239 | [Find Closest Number to Zero](./2239-find-closest-number-to-zero/) | java |
 | 2418 | [Sort the People](./2418-sort-the-people/) | java |
+| 2469 | [Convert the Temperature](./2469-convert-the-temperature/) | java |
 | 2475 | [Number of Unequal Triplets in Array](./2475-number-of-unequal-triplets-in-array/) | java |
 | 2652 | [Sum Multiples](./2652-sum-multiples/) | java |
 | 2678 | [Number of Senior Citizens](./2678-number-of-senior-citizens/) | java |
@@ -119,7 +120,7 @@
 - **Knapsack Problem**: [Coin Change](./0322-coin-change/)
 - **Knuth–Morris–Pratt Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
 - **Linked List**: [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/)
-- **Math**: [Reverse Integer](./0007-reverse-integer/), [Palindrome Number](./0009-palindrome-number/), [Roman to Integer](./0013-roman-to-integer/), [Rotate Image](./0048-rotate-image/), [Sqrt(x)](./0069-sqrtx/), [Rotate Array](./0189-rotate-array/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/), [Valid Perfect Square](./0367-valid-perfect-square/), [Fibonacci Number](./0509-fibonacci-number/), [Subtract the Product and Sum of Digits of an Integer](./1281-subtract-the-product-and-sum-of-digits-of-an-integer/), [Number of Steps to Reduce a Number to Zero](./1342-number-of-steps-to-reduce-a-number-to-zero/), [Number of Good Pairs](./1512-number-of-good-pairs/), [Count Odd Numbers in an Interval Range](./1523-count-odd-numbers-in-an-interval-range/), [Sum Multiples](./2652-sum-multiples/), [Find if Digit Game Can Be Won](./3232-find-if-digit-game-can-be-won/)
+- **Math**: [Reverse Integer](./0007-reverse-integer/), [Palindrome Number](./0009-palindrome-number/), [Roman to Integer](./0013-roman-to-integer/), [Rotate Image](./0048-rotate-image/), [Sqrt(x)](./0069-sqrtx/), [Rotate Array](./0189-rotate-array/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/), [Valid Perfect Square](./0367-valid-perfect-square/), [Fibonacci Number](./0509-fibonacci-number/), [Subtract the Product and Sum of Digits of an Integer](./1281-subtract-the-product-and-sum-of-digits-of-an-integer/), [Number of Steps to Reduce a Number to Zero](./1342-number-of-steps-to-reduce-a-number-to-zero/), [Number of Good Pairs](./1512-number-of-good-pairs/), [Count Odd Numbers in an Interval Range](./1523-count-odd-numbers-in-an-interval-range/), [Convert the Temperature](./2469-convert-the-temperature/), [Sum Multiples](./2652-sum-multiples/), [Find if Digit Game Can Be Won](./3232-find-if-digit-game-can-be-won/)
 - **Matrix**: [Rotate Image](./0048-rotate-image/), [Spiral Matrix](./0054-spiral-matrix/), [Set Matrix Zeroes](./0073-set-matrix-zeroes/)
 - **Memoization**: [Fibonacci Number](./0509-fibonacci-number/)
 - **Merge Sort**: [Sort an Array](./0912-sort-an-array/)

@@ -1638,5 +1638,24 @@
    "Math",
    "Bit Manipulation"
   ]
+ },
+ "convert-the-temperature": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1723219335,
+    "submissionId": 1350124990,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "41.8 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "2469",
+  "title": "Convert the Temperature",
+  "difficulty": "Easy",
+  "tags": [
+   "Math"
+  ]
  }
 }
