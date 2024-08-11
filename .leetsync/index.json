@@ -1602,12 +1602,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1723136447,
-    "submissionId": 1349110429,
-    "runtime": "8 ms",
-    "runtimePercentile": 58.30120000000001,
-    "memory": "41.7 MB",
-    "memoryPercentile": 99.6139
+    "timestamp": 1723366685,
+    "submissionId": 1351864819,
+    "runtime": "2 ms",
+    "runtimePercentile": 95.3668,
+    "memory": "41.2 MB",
+    "memoryPercentile": 100
    }
   },
   "number": "2475",
