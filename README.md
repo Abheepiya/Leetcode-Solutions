@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**78 solved**: 53 easy, 23 medium, 2 hard
+**79 solved**: 54 easy, 23 medium, 2 hard
 
 ## Easy
 
@@ -35,6 +35,7 @@
 | 584 | [Find Customer Referee](./0584-find-customer-referee/) | mysql |
 | 595 | [Big Countries](./0595-big-countries/) | mysql |
 | 645 | [Set Mismatch](./0645-set-mismatch/) | java |
+| 703 | [Kth Largest Element in a Stream](./0703-kth-largest-element-in-a-stream/) | java |
 | 1068 | [Product Sales Analysis I](./1068-product-sales-analysis-i/) | mysql |
 | 1148 | [Article Views I](./1148-article-views-i/) | mysql |
 | 1281 | [Subtract the Product and Sum of Digits of an Integer](./1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | java |
@@ -102,6 +103,8 @@
 - **Backtracking**: [N-Queens](./0051-n-queens/)
 - **Binary Indexed Tree**: [Reverse Pairs](./0493-reverse-pairs/)
 - **Binary Search**: [Search Insert Position](./0035-search-insert-position/), [Sqrt(x)](./0069-sqrtx/), [Minimum Size Subarray Sum](./0209-minimum-size-subarray-sum/), [Missing Number](./0268-missing-number/), [Intersection of Two Arrays II](./0350-intersection-of-two-arrays-ii/), [Valid Perfect Square](./0367-valid-perfect-square/), [Reverse Pairs](./0493-reverse-pairs/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/)
+- **Binary Search Tree**: [Kth Largest Element in a Stream](./0703-kth-largest-element-in-a-stream/)
+- **Binary Tree**: [Kth Largest Element in a Stream](./0703-kth-largest-element-in-a-stream/)
 - **Bit Manipulation**: [Single Number](./0136-single-number/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/), [Set Mismatch](./0645-set-mismatch/), [Number of Steps to Reduce a Number to Zero](./1342-number-of-steps-to-reduce-a-number-to-zero/)
 - **Boyer–Moore Majority Vote Algorithm**: [Majority Element](./0169-majority-element/), [Majority Element II](./0229-majority-element-ii/)
 - **Boyer–Moore String-Search Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
@@ -112,13 +115,15 @@
 - **Complete Knapsack**: [Coin Change](./0322-coin-change/)
 - **Counting**: [Majority Element](./0169-majority-element/), [Majority Element II](./0229-majority-element-ii/), [Number of Good Pairs](./1512-number-of-good-pairs/), [Sum of Unique Elements](./1748-sum-of-unique-elements/), [Kth Distinct String in an Array](./2053-kth-distinct-string-in-an-array/)
 - **Counting Sort**: [Sort an Array](./0912-sort-an-array/), [Minimum Number of Moves to Seat Everyone](./2037-minimum-number-of-moves-to-seat-everyone/)
+- **Data Stream**: [Kth Largest Element in a Stream](./0703-kth-largest-element-in-a-stream/)
 - **Database**: [Find Customer Referee](./0584-find-customer-referee/), [Big Countries](./0595-big-countries/), [Product Sales Analysis I](./1068-product-sales-analysis-i/), [Article Views I](./1148-article-views-i/), [Replace Employee ID With The Unique Identifier](./1378-replace-employee-id-with-the-unique-identifier/), [Customer Who Visited but Did Not Make Any Transactions](./1581-customer-who-visited-but-did-not-make-any-transactions/), [Invalid Tweets](./1683-invalid-tweets/), [Recyclable and Low Fat Products](./1757-recyclable-and-low-fat-products/)
+- **Design**: [Kth Largest Element in a Stream](./0703-kth-largest-element-in-a-stream/)
 - **Divide and Conquer**: [Maximum Subarray](./0053-maximum-subarray/), [Majority Element](./0169-majority-element/), [Reverse Pairs](./0493-reverse-pairs/), [Sort an Array](./0912-sort-an-array/)
 - **Dynamic Programming**: [Maximum Subarray](./0053-maximum-subarray/), [Pascal's Triangle](./0118-pascals-triangle/), [Best Time to Buy and Sell Stock](./0121-best-time-to-buy-and-sell-stock/), [Maximum Product Subarray](./0152-maximum-product-subarray/), [House Robber](./0198-house-robber/), [Coin Change](./0322-coin-change/), [Fibonacci Number](./0509-fibonacci-number/), [Longest Mountain in Array](./0845-longest-mountain-in-array/)
 - **Enumeration**: [Longest Mountain in Array](./0845-longest-mountain-in-array/)
 - **Greedy**: [Hand of Straights](./0846-hand-of-straights/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/), [Minimum Number of Moves to Seat Everyone](./2037-minimum-number-of-moves-to-seat-everyone/)
 - **Hash Table**: [Two Sum](./0001-two-sum/), [Roman to Integer](./0013-roman-to-integer/), [Set Matrix Zeroes](./0073-set-matrix-zeroes/), [Longest Consecutive Sequence](./0128-longest-consecutive-sequence/), [Majority Element](./0169-majority-element/), [Contains Duplicate](./0217-contains-duplicate/), [Majority Element II](./0229-majority-element-ii/), [Missing Number](./0268-missing-number/), [Intersection of Two Arrays II](./0350-intersection-of-two-arrays-ii/), [Subarray Sum Equals K](./0560-subarray-sum-equals-k/), [Set Mismatch](./0645-set-mismatch/), [Hand of Straights](./0846-hand-of-straights/), [Number of Good Pairs](./1512-number-of-good-pairs/), [Sort Array by Increasing Frequency](./1636-sort-array-by-increasing-frequency/), [Sum of Unique Elements](./1748-sum-of-unique-elements/), [Kth Distinct String in an Array](./2053-kth-distinct-string-in-an-array/), [Sort the People](./2418-sort-the-people/), [Number of Unequal Triplets in Array](./2475-number-of-unequal-triplets-in-array/)
-- **Heap (Priority Queue)**: [Sort an Array](./0912-sort-an-array/), [Minimum Number Game](./2974-minimum-number-game/)
+- **Heap (Priority Queue)**: [Kth Largest Element in a Stream](./0703-kth-largest-element-in-a-stream/), [Sort an Array](./0912-sort-an-array/), [Minimum Number Game](./2974-minimum-number-game/)
 - **Knapsack Problem**: [Coin Change](./0322-coin-change/)
 - **Knuth–Morris–Pratt Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
 - **Linked List**: [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/)
@@ -140,6 +145,7 @@
 - **String**: [Roman to Integer](./0013-roman-to-integer/), [Valid Parentheses](./0020-valid-parentheses/), [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/), [Length of Last Word](./0058-length-of-last-word/), [Valid Palindrome](./0125-valid-palindrome/), [Kth Distinct String in an Array](./2053-kth-distinct-string-in-an-array/), [Sort the People](./2418-sort-the-people/), [Number of Senior Citizens](./2678-number-of-senior-citizens/)
 - **String Matching**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
 - **Treap**: [Reverse Pairs](./0493-reverse-pairs/)
+- **Tree**: [Kth Largest Element in a Stream](./0703-kth-largest-element-in-a-stream/)
 - **Two Pointers**: [3Sum](./0015-3sum/), [4Sum](./0018-4sum/), [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/), [Next Permutation](./0031-next-permutation/), [Sort Colors](./0075-sort-colors/), [Merge Sorted Array](./0088-merge-sorted-array/), [Valid Palindrome](./0125-valid-palindrome/), [Rotate Array](./0189-rotate-array/), [Move Zeroes](./0283-move-zeroes/), [Intersection of Two Arrays II](./0350-intersection-of-two-arrays-ii/), [Longest Mountain in Array](./0845-longest-mountain-in-array/), [Rearrange Array Elements by Sign](./2149-rearrange-array-elements-by-sign/)
 - **Union-Find**: [Longest Consecutive Sequence](./0128-longest-consecutive-sequence/)
 - **Z Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)

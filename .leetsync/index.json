@@ -1683,5 +1683,29 @@
    "Ordered Set",
    "Treap"
   ]
+ },
+ "kth-largest-element-in-a-stream": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1723463896,
+    "submissionId": 1353075774,
+    "runtime": "1216 ms",
+    "runtimePercentile": 5.013200000000006,
+    "memory": "52.6 MB",
+    "memoryPercentile": 7.331800000000013
+   }
+  },
+  "number": "703",
+  "title": "Kth Largest Element in a Stream",
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Design",
+   "Binary Search Tree",
+   "Heap (Priority Queue)",
+   "Binary Tree",
+   "Data Stream"
+  ]
  }
 }
