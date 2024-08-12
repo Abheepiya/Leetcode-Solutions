@@ -1,18 +1,18 @@
 class Solution {
     public List<Integer> majorityElement(int[] nums) {
-        HashMap<Integer,Integer> map=new HashMap<>();
+        //HashMap<Integer,Integer> map=new HashMap<>();
         List<Integer> result=new ArrayList<>();
         int check=nums.length/3;
-        for(int i=0;i<nums.length;i++){
-            map.put(nums[i],map.getOrDefault(nums[i],0)+1);
-        }
-        for(int element:map.keySet()){
-            if(map.get(element)>check)
-            result.add(element);
+        // for(int i=0;i<nums.length;i++){
+        //     map.put(nums[i],map.getOrDefault(nums[i],0)+1);
+        // }
+        // for(int element:map.keySet()){
+        //     if(map.get(element)>check)
+        //     result.add(element);
 
-        }
+        // }
 
-        /*Arrays.sort(nums);
+        Arrays.sort(nums);
         for(int i=0;i<nums.length;i++){
             int count=1;
             int maj=nums[i];
@@ -25,7 +25,7 @@ class Solution {
             }
             if(result.size()==2) break;
         }
-        */
+        
         //n is divided into 3 parts if majority it appears more area than the divided portion
         //out of 3 parts 1 will be utilized with bit more of 2nd part then if there was another majority element it would utilized this left over area as well as the whole seperate part fully then there is no possible way by which an 3rd element can ocuupy the area
         // int element1=Integer.MIN_VALUE,element2=Integer.MIN_VALUE;
