@@ -1707,5 +1707,26 @@
    "Binary Tree",
    "Data Stream"
   ]
+ },
+ "power-of-four": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1723540067,
+    "submissionId": 1354103412,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "41.2 MB",
+    "memoryPercentile": 99.55449999999999
+   }
+  },
+  "number": "342",
+  "title": "Power of Four",
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "Bit Manipulation",
+   "Recursion"
+  ]
  }
 }

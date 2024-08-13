@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**79 solved**: 54 easy, 23 medium, 2 hard
+**80 solved**: 55 easy, 23 medium, 2 hard
 
 ## Easy
 
@@ -27,6 +27,7 @@
 | 231 | [Power of Two](./0231-power-of-two/) | java |
 | 268 | [Missing Number](./0268-missing-number/) | java |
 | 283 | [Move Zeroes](./0283-move-zeroes/) | java, cpp |
+| 342 | [Power of Four](./0342-power-of-four/) | java |
 | 350 | [Intersection of Two Arrays II](./0350-intersection-of-two-arrays-ii/) | java |
 | 367 | [Valid Perfect Square](./0367-valid-perfect-square/) | java |
 | 414 | [Third Maximum Number](./0414-third-maximum-number/) | java |
@@ -105,7 +106,7 @@
 - **Binary Search**: [Search Insert Position](./0035-search-insert-position/), [Sqrt(x)](./0069-sqrtx/), [Minimum Size Subarray Sum](./0209-minimum-size-subarray-sum/), [Missing Number](./0268-missing-number/), [Intersection of Two Arrays II](./0350-intersection-of-two-arrays-ii/), [Valid Perfect Square](./0367-valid-perfect-square/), [Reverse Pairs](./0493-reverse-pairs/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/)
 - **Binary Search Tree**: [Kth Largest Element in a Stream](./0703-kth-largest-element-in-a-stream/)
 - **Binary Tree**: [Kth Largest Element in a Stream](./0703-kth-largest-element-in-a-stream/)
-- **Bit Manipulation**: [Single Number](./0136-single-number/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/), [Set Mismatch](./0645-set-mismatch/), [Number of Steps to Reduce a Number to Zero](./1342-number-of-steps-to-reduce-a-number-to-zero/)
+- **Bit Manipulation**: [Single Number](./0136-single-number/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/), [Power of Four](./0342-power-of-four/), [Set Mismatch](./0645-set-mismatch/), [Number of Steps to Reduce a Number to Zero](./1342-number-of-steps-to-reduce-a-number-to-zero/)
 - **Boyer–Moore Majority Vote Algorithm**: [Majority Element](./0169-majority-element/), [Majority Element II](./0229-majority-element-ii/)
 - **Boyer–Moore String-Search Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
 - **Bracket Sequences**: [Valid Parentheses](./0020-valid-parentheses/)
@@ -127,7 +128,7 @@
 - **Knapsack Problem**: [Coin Change](./0322-coin-change/)
 - **Knuth–Morris–Pratt Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
 - **Linked List**: [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/)
-- **Math**: [Reverse Integer](./0007-reverse-integer/), [Palindrome Number](./0009-palindrome-number/), [Roman to Integer](./0013-roman-to-integer/), [Rotate Image](./0048-rotate-image/), [Sqrt(x)](./0069-sqrtx/), [Rotate Array](./0189-rotate-array/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/), [Valid Perfect Square](./0367-valid-perfect-square/), [Fibonacci Number](./0509-fibonacci-number/), [Subtract the Product and Sum of Digits of an Integer](./1281-subtract-the-product-and-sum-of-digits-of-an-integer/), [Number of Steps to Reduce a Number to Zero](./1342-number-of-steps-to-reduce-a-number-to-zero/), [Number of Good Pairs](./1512-number-of-good-pairs/), [Count Odd Numbers in an Interval Range](./1523-count-odd-numbers-in-an-interval-range/), [Convert the Temperature](./2469-convert-the-temperature/), [Sum Multiples](./2652-sum-multiples/), [Find if Digit Game Can Be Won](./3232-find-if-digit-game-can-be-won/)
+- **Math**: [Reverse Integer](./0007-reverse-integer/), [Palindrome Number](./0009-palindrome-number/), [Roman to Integer](./0013-roman-to-integer/), [Rotate Image](./0048-rotate-image/), [Sqrt(x)](./0069-sqrtx/), [Rotate Array](./0189-rotate-array/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/), [Power of Four](./0342-power-of-four/), [Valid Perfect Square](./0367-valid-perfect-square/), [Fibonacci Number](./0509-fibonacci-number/), [Subtract the Product and Sum of Digits of an Integer](./1281-subtract-the-product-and-sum-of-digits-of-an-integer/), [Number of Steps to Reduce a Number to Zero](./1342-number-of-steps-to-reduce-a-number-to-zero/), [Number of Good Pairs](./1512-number-of-good-pairs/), [Count Odd Numbers in an Interval Range](./1523-count-odd-numbers-in-an-interval-range/), [Convert the Temperature](./2469-convert-the-temperature/), [Sum Multiples](./2652-sum-multiples/), [Find if Digit Game Can Be Won](./3232-find-if-digit-game-can-be-won/)
 - **Matrix**: [Rotate Image](./0048-rotate-image/), [Spiral Matrix](./0054-spiral-matrix/), [Set Matrix Zeroes](./0073-set-matrix-zeroes/)
 - **Memoization**: [Fibonacci Number](./0509-fibonacci-number/)
 - **Merge Sort**: [Reverse Pairs](./0493-reverse-pairs/), [Sort an Array](./0912-sort-an-array/)
@@ -136,7 +137,7 @@
 - **Prefix Sum**: [Minimum Size Subarray Sum](./0209-minimum-size-subarray-sum/), [Subarray Sum Equals K](./0560-subarray-sum-equals-k/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/)
 - **Quicksort**: [Merge Intervals](./0056-merge-intervals/), [Sort Colors](./0075-sort-colors/)
 - **Radix Sort**: [Sort an Array](./0912-sort-an-array/)
-- **Recursion**: [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/), [Power of Two](./0231-power-of-two/), [Fibonacci Number](./0509-fibonacci-number/)
+- **Recursion**: [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/), [Power of Two](./0231-power-of-two/), [Power of Four](./0342-power-of-four/), [Fibonacci Number](./0509-fibonacci-number/)
 - **Segment Tree**: [Reverse Pairs](./0493-reverse-pairs/)
 - **Simulation**: [Spiral Matrix](./0054-spiral-matrix/), [Rearrange Array Elements by Sign](./2149-rearrange-array-elements-by-sign/), [Minimum Number Game](./2974-minimum-number-game/)
 - **Sliding Window**: [Minimum Size Subarray Sum](./0209-minimum-size-subarray-sum/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/)
