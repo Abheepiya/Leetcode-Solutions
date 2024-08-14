@@ -1728,5 +1728,25 @@
    "Bit Manipulation",
    "Recursion"
   ]
+ },
+ "binary-search": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1723653716,
+    "submissionId": 1355609341,
+    "runtime": "1 ms",
+    "runtimePercentile": 1.2419000000000011,
+    "memory": "45.6 MB",
+    "memoryPercentile": 99.96509999999998
+   }
+  },
+  "number": "704",
+  "title": "Binary Search",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
  }
 }
