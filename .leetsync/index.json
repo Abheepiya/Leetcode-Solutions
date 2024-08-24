@@ -1768,5 +1768,25 @@
    "Array",
    "Binary Search"
   ]
+ },
+ "first-bad-version": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1724516057,
+    "submissionId": 1366875610,
+    "runtime": "25 ms",
+    "runtimePercentile": 5.315399999999998,
+    "memory": "40.5 MB",
+    "memoryPercentile": 99.9307
+   }
+  },
+  "number": "278",
+  "title": "First Bad Version",
+  "difficulty": "Easy",
+  "tags": [
+   "Binary Search",
+   "Interactive"
+  ]
  }
 }
