@@ -1748,5 +1748,25 @@
    "Array",
    "Binary Search"
   ]
+ },
+ "find-first-and-last-position-of-element-in-sorted-array": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1724506730,
+    "submissionId": 1366734492,
+    "runtime": "1 ms",
+    "runtimePercentile": 1.0253000000000014,
+    "memory": "45.7 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "34",
+  "title": "Find First and Last Position of Element in Sorted Array",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
  }
 }
