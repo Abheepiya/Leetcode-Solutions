@@ -1,7 +1,43 @@
 class Solution {
     public int[] searchRange(int[] nums, int target) {
         int start=-1,end=-1;
-        // for(int i=0;i<nums.length;i++){
+        int low=0,high=nums.length-1;
+        //left portion
+        while(low<=high){
+            int mid=low+(high-low)/2;
+            if(nums[mid]==target){
+                 start=mid; 
+                high=mid-1;
+            }
+            else if(nums[mid]<target)
+            low=mid+1;
+            else
+            high=mid-1;
+        }
+       
+// right portion
+            low=start+1;
+            high=nums.length-1;
+             while(low<=high){
+            int mid=low+(high-low)/2;
+            if(nums[mid]==target){   
+                end=mid;
+                low=mid+1;
+            }
+            else if(nums[mid]<target)
+            low=mid+1;
+            else
+            high=mid-1;
+             }
+
+        if(end==-1&&start!=-1){
+            end=start;
+        }
+        
+        return new int[]{start,end};
+    }
+}
+ // for(int i=0;i<nums.length;i++){
         //     if(nums[i]==target){
         //         start = i;
         //     }
@@ -10,7 +46,8 @@ class Solution {
         //         i++;
         //     }
         // }
-        int low=0,high=nums.length-1,temp=-1;
+/*
+int low=0,high=nums.length-1,temp=-1;
         while(low<=high){
             int mid=low+(high-low)/2;
             if(nums[mid]==target){
@@ -59,7 +96,4 @@ class Solution {
         if(end==-1&&temp!=-1){
             end=temp;
         }
-        
-        return new int[]{start,end};
-    }
-}
+        */
