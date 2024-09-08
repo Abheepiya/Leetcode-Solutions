@@ -15,10 +15,10 @@ class Solution {
             high=mid-1;
         }
        
-// right portion
-            low=start+1;
-            high=nums.length-1;
-             while(low<=high){
+        // right portion
+        low=start+1;
+        high=nums.length-1;
+        while(low<=high){
             int mid=low+(high-low)/2;
             if(nums[mid]==target){   
                 end=mid;
@@ -28,7 +28,7 @@ class Solution {
             low=mid+1;
             else
             high=mid-1;
-             }
+        }
 
         if(end==-1&&start!=-1){
             end=start;

@@ -1753,11 +1753,11 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1724514595,
-    "submissionId": 1366852639,
+    "timestamp": 1725795776,
+    "submissionId": 1383155204,
     "runtime": "0 ms",
     "runtimePercentile": 100,
-    "memory": "46.1 MB",
+    "memory": "45.7 MB",
     "memoryPercentile": 100
    }
   },
