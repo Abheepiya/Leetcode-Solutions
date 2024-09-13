@@ -1793,12 +1793,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1726074729,
-    "submissionId": 1386799272,
-    "runtime": "3 ms",
-    "runtimePercentile": 1.6737000000000044,
-    "memory": "42.7 MB",
-    "memoryPercentile": 97.92490000000002
+    "timestamp": 1726247156,
+    "submissionId": 1388981757,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "41.9 MB",
+    "memoryPercentile": 99.9968
    }
   },
   "number": "33",
