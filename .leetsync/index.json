@@ -1808,5 +1808,25 @@
    "Array",
    "Binary Search"
   ]
+ },
+ "search-in-rotated-sorted-array-ii": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1726328093,
+    "submissionId": 1390008908,
+    "runtime": "2 ms",
+    "runtimePercentile": 2.5737999999999985,
+    "memory": "44.5 MB",
+    "memoryPercentile": 43.535799999999966
+   }
+  },
+  "number": "81",
+  "title": "Search in Rotated Sorted Array II",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
  }
 }
