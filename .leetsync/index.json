@@ -1828,5 +1828,25 @@
    "Array",
    "Binary Search"
   ]
+ },
+ "find-minimum-in-rotated-sorted-array": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1726582459,
+    "submissionId": 1393294760,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "41.8 MB",
+    "memoryPercentile": 99.985
+   }
+  },
+  "number": "153",
+  "title": "Find Minimum in Rotated Sorted Array",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
  }
 }
