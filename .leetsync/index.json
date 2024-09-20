@@ -1848,5 +1848,25 @@
    "Array",
    "Binary Search"
   ]
+ },
+ "single-element-in-a-sorted-array": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1726850564,
+    "submissionId": 1396636537,
+    "runtime": "1 ms",
+    "runtimePercentile": 21.436000000000007,
+    "memory": "50.4 MB",
+    "memoryPercentile": 99.9884
+   }
+  },
+  "number": "540",
+  "title": "Single Element in a Sorted Array",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
  }
 }
