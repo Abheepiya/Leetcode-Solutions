@@ -1853,11 +1853,11 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1726907268,
-    "submissionId": 1397217365,
-    "runtime": "2 ms",
-    "runtimePercentile": 8.532800000000007,
-    "memory": "49.9 MB",
+    "timestamp": 1726920008,
+    "submissionId": 1397365752,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "50.3 MB",
     "memoryPercentile": 99.9884
    }
   },
