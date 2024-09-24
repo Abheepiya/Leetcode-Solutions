@@ -1868,5 +1868,25 @@
    "Array",
    "Binary Search"
   ]
+ },
+ "find-peak-element": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1727191345,
+    "submissionId": 1400843517,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "42.7 MB",
+    "memoryPercentile": 99.9206
+   }
+  },
+  "number": "162",
+  "title": "Find Peak Element",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
  }
 }
