@@ -1873,12 +1873,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1727196768,
-    "submissionId": 1400949137,
+    "timestamp": 1727196987,
+    "submissionId": 1400953758,
     "runtime": "0 ms",
     "runtimePercentile": 100,
-    "memory": "42.5 MB",
-    "memoryPercentile": 99.9878
+    "memory": "42 MB",
+    "memoryPercentile": 100
    }
   },
   "number": "162",

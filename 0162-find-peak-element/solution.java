@@ -46,12 +46,11 @@ class Solution {
                 return mid;
                 else if(nums[mid]<nums[mid+1])
                 low = mid + 1;
-                // else 
-                else if (nums[mid]<nums[mid-1])
+                else 
                 high = mid -1;
             // }
-            else 
-            low = low + 1;
+            // else 
+            // low = low + 1;
         }
         return -1;
     }
