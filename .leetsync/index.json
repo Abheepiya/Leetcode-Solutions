@@ -1888,5 +1888,24 @@
    "Array",
    "Binary Search"
   ]
+ },
+ "duplicate-emails": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1728138928,
+    "submissionId": 1412656860,
+    "runtime": "372 ms",
+    "runtimePercentile": 46.19489999999999,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "182",
+  "title": "Duplicate Emails",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
