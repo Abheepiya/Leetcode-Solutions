@@ -1907,5 +1907,25 @@
   "tags": [
    "Database"
   ]
+ },
+ "koko-eating-bananas": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1728483029,
+    "submissionId": 1417045823,
+    "runtime": "25 ms",
+    "runtimePercentile": 17.68640000000001,
+    "memory": "45.1 MB",
+    "memoryPercentile": 99.98409999999998
+   }
+  },
+  "number": "875",
+  "title": "Koko Eating Bananas",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
  }
 }
