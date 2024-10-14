@@ -1927,5 +1927,25 @@
    "Array",
    "Binary Search"
   ]
+ },
+ "minimum-number-of-days-to-make-m-bouquets": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1728923935,
+    "submissionId": 1422227210,
+    "runtime": "20 ms",
+    "runtimePercentile": 34.36139999999998,
+    "memory": "58.4 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1482",
+  "title": "Minimum Number of Days to Make m Bouquets",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
  }
 }
