@@ -1947,5 +1947,25 @@
    "Array",
    "Binary Search"
   ]
+ },
+ "find-the-smallest-divisor-given-a-threshold": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1729271374,
+    "submissionId": 1426578518,
+    "runtime": "30 ms",
+    "runtimePercentile": 22.103599999999993,
+    "memory": "48 MB",
+    "memoryPercentile": 99.86670000000001
+   }
+  },
+  "number": "1283",
+  "title": "Find the Smallest Divisor Given a Threshold",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
  }
 }
