@@ -1967,5 +1967,25 @@
    "Array",
    "Binary Search"
   ]
+ },
+ "kth-missing-positive-number": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1729408490,
+    "submissionId": 1428113359,
+    "runtime": "4 ms",
+    "runtimePercentile": 10.969099999999994,
+    "memory": "42.5 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1539",
+  "title": "Kth Missing Positive Number",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
  }
 }
