@@ -38,7 +38,7 @@ class Solution {
     //     if(count==k) return i;
     // }
     // return -1;
-
+/*
     int key = k;
     // consider first empty arr kth missing element is k itself
     // if some elements prsent in between missing element psition is shifted
@@ -47,5 +47,21 @@ class Solution {
         else break;
     }
     return key;
+    */
+    int low = 0,high=arr.length-1;
+    while(low<=high){
+        int mid = low + (high-low)/2;
+        // forrmula to find missing factor k at that positon how many elements are mssing : 
+        // arr[mid] -(index+1); : these many position deviation is done
+        int missing = arr[mid] - (mid+1);
+        if(missing<k) low = mid+1;
+        else high = mid-1;
+    }
+    // crossed then thats the range where the missing element is present 
+    // to find that element again use mssing factor which is plussed to the current arr[high] element
+    // why?? form that range from where the gap starts till low index is reached
+    // <high........low> in between there is that missing element
+    //arr[high] + k-missingfactor => arr[high] + k - ( arr[high] - (high+1) ) =>  k+high+1 => k+low
+    return k+high+1;
     }
 }
