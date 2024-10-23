@@ -1987,5 +1987,27 @@
    "Array",
    "Binary Search"
   ]
+ },
+ "binary-tree-preorder-traversal": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1729703714,
+    "submissionId": 1431650247,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "41.4 MB",
+    "memoryPercentile": 99.95920000000001
+   }
+  },
+  "number": "144",
+  "title": "Binary Tree Preorder Traversal",
+  "difficulty": "Easy",
+  "tags": [
+   "Stack",
+   "Tree",
+   "Depth-First Search",
+   "Binary Tree"
+  ]
  }
 }
