@@ -2051,5 +2051,24 @@
    "Array",
    "Binary Search"
   ]
+ },
+ "delete-characters-to-make-fancy-string": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1730458173,
+    "submissionId": 1439796337,
+    "runtime": "36 ms",
+    "runtimePercentile": 71.0648,
+    "memory": "45.3 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1957",
+  "title": "Delete Characters to Make Fancy String",
+  "difficulty": "Easy",
+  "tags": [
+   "String"
+  ]
  }
 }
