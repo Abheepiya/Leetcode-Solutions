@@ -2070,5 +2070,28 @@
   "tags": [
    "String"
   ]
+ },
+ "split-array-largest-sum": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1730725324,
+    "submissionId": 1442741851,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "41.6 MB",
+    "memoryPercentile": 99.55389999999997
+   }
+  },
+  "number": "410",
+  "title": "Split Array Largest Sum",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Dynamic Programming",
+   "Greedy",
+   "Prefix Sum"
+  ]
  }
 }
