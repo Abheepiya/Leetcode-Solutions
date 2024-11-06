@@ -2093,5 +2093,27 @@
    "Greedy",
    "Prefix Sum"
   ]
+ },
+ "binary-tree-inorder-traversal": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1730901563,
+    "submissionId": 1444830506,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "41.8 MB",
+    "memoryPercentile": 99.4938
+   }
+  },
+  "number": "94",
+  "title": "Binary Tree Inorder Traversal",
+  "difficulty": "Easy",
+  "tags": [
+   "Stack",
+   "Tree",
+   "Depth-First Search",
+   "Binary Tree"
+  ]
  }
 }
