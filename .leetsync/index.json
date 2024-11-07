@@ -2115,5 +2115,25 @@
    "Depth-First Search",
    "Binary Tree"
   ]
+ },
+ "reverse-linked-list": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1730980016,
+    "submissionId": 1445715609,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "42.5 MB",
+    "memoryPercentile": 99.983
+   }
+  },
+  "number": "206",
+  "title": "Reverse Linked List",
+  "difficulty": "Easy",
+  "tags": [
+   "Linked List",
+   "Recursion"
+  ]
  }
 }
