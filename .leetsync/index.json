@@ -2135,5 +2135,26 @@
    "Linked List",
    "Recursion"
   ]
+ },
+ "remove-outermost-parentheses": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1731129634,
+    "submissionId": 1447296020,
+    "runtime": "4 ms",
+    "runtimePercentile": 70.4844,
+    "memory": "41.8 MB",
+    "memoryPercentile": 99.9624
+   }
+  },
+  "number": "1021",
+  "title": "Remove Outermost Parentheses",
+  "difficulty": "Easy",
+  "tags": [
+   "String",
+   "Stack",
+   "Bracket Sequences"
+  ]
  }
 }
