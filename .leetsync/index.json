@@ -2156,5 +2156,25 @@
    "Stack",
    "Bracket Sequences"
   ]
+ },
+ "isomorphic-strings": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1731760003,
+    "submissionId": 1454297076,
+    "runtime": "24 ms",
+    "runtimePercentile": 21.99879999999999,
+    "memory": "42.7 MB",
+    "memoryPercentile": 98.2232
+   }
+  },
+  "number": "205",
+  "title": "Isomorphic Strings",
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "String"
+  ]
  }
 }
