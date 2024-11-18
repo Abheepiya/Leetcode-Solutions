@@ -2181,12 +2181,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1731915229,
-    "submissionId": 1456010451,
-    "runtime": "11 ms",
-    "runtimePercentile": 5.828200000000007,
-    "memory": "45.3 MB",
-    "memoryPercentile": 100
+    "timestamp": 1731918750,
+    "submissionId": 1456047106,
+    "runtime": "1 ms",
+    "runtimePercentile": 99.9693,
+    "memory": "45.6 MB",
+    "memoryPercentile": 99.8774
    }
   },
   "number": "1903",
