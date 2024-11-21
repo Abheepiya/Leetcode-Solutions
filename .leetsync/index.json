@@ -2197,5 +2197,25 @@
    "String",
    "Greedy"
   ]
+ },
+ "reverse-words-in-a-string": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1732194147,
+    "submissionId": 1459191091,
+    "runtime": "7 ms",
+    "runtimePercentile": 73.93059999999998,
+    "memory": "43 MB",
+    "memoryPercentile": 98.92629999999998
+   }
+  },
+  "number": "151",
+  "title": "Reverse Words in a String",
+  "difficulty": "Medium",
+  "tags": [
+   "Two Pointers",
+   "String"
+  ]
  }
 }
