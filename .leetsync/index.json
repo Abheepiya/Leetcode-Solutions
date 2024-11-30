@@ -2217,5 +2217,26 @@
    "Two Pointers",
    "String"
   ]
+ },
+ "median-of-two-sorted-arrays": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1732986205,
+    "submissionId": 1466648045,
+    "runtime": "2 ms",
+    "runtimePercentile": 99.7728,
+    "memory": "46.4 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "4",
+  "title": "Median of Two Sorted Arrays",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Divide and Conquer"
+  ]
  }
 }
