@@ -8,8 +8,12 @@ class Solution {
             if(Character.isDigit(digitChar)) arr.add(Character.getNumericValue(digitChar));
         }
         ArrayList<Integer> ar = new ArrayList<>(arr);
-        Collections.sort(ar);
-        if(ar.size()>=2) return ar.get(ar.size()-2); 
+        // Collections.sort(ar);
+        // Collections.reverseOrder(arr)
+        ar.sort((a,b) -> b-a);
+        // second largest --- > if in asc then from last its one previous
+        // if(ar.size()>=2) return ar.get(ar.size()-2); 
+        if(ar.size()>=2) return ar.get(1); 
         return -1;
     }
 }
