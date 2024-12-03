@@ -7,13 +7,14 @@ class Solution {
             char digitChar = s.charAt(i);
             if(Character.isDigit(digitChar)) arr.add(Character.getNumericValue(digitChar));
         }
-        ArrayList<Integer> ar = new ArrayList<>(arr);
-        // Collections.sort(ar);
-        // Collections.reverseOrder(arr)
-        ar.sort((a,b) -> b-a);
+        ArrayList<Integer> list = new ArrayList<>(arr);
+        // Collections.sort(list);
+        // list.sort((a,b) -> b-a);
+         Collections.sort(list, Collections.reverseOrder());
+
         // second largest --- > if in asc then from last its one previous
-        // if(ar.size()>=2) return ar.get(ar.size()-2); 
-        if(ar.size()>=2) return ar.get(1); 
+        // if(list.size()>=2) return list.get(list.size()-2); 
+        if(list.size()>=2) return list.get(1); 
         return -1;
     }
 }
