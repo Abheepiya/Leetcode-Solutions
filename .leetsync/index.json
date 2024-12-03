@@ -2238,5 +2238,25 @@
    "Binary Search",
    "Divide and Conquer"
   ]
+ },
+ "second-largest-digit-in-a-string": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1733239207,
+    "submissionId": 1469342994,
+    "runtime": "4 ms",
+    "runtimePercentile": 18.344500000000004,
+    "memory": "42.4 MB",
+    "memoryPercentile": 95.7494
+   }
+  },
+  "number": "1796",
+  "title": "Second Largest Digit in a String",
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "String"
+  ]
  }
 }
