@@ -2258,5 +2258,26 @@
    "Hash Table",
    "String"
   ]
+ },
+ "search-a-2d-matrix": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1733584246,
+    "submissionId": 1472697462,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "42.5 MB",
+    "memoryPercentile": 99.5516
+   }
+  },
+  "number": "74",
+  "title": "Search a 2D Matrix",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Matrix"
+  ]
  }
 }
