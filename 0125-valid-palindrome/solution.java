@@ -20,3 +20,9 @@ class Solution {
             }
     
 }
+/*
+
+You should use equals() when you want to compare the actual contents of two strings.
+
+You should use == when you want to check if two string variables reference the exact same string object (i.e., they point to the same memory location).
+*/
