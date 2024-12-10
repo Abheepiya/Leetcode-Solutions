@@ -2284,12 +2284,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1733850168,
-    "submissionId": 1475437962,
-    "runtime": "22 ms",
-    "runtimePercentile": 51.481,
-    "memory": "45.8 MB",
-    "memoryPercentile": 98.96839999999999
+    "timestamp": 1733850303,
+    "submissionId": 1475440002,
+    "runtime": "7 ms",
+    "runtimePercentile": 71.2339,
+    "memory": "45.6 MB",
+    "memoryPercentile": 99.64029999999998
    }
   },
   "number": "387",
