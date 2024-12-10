@@ -2279,5 +2279,27 @@
    "Binary Search",
    "Matrix"
   ]
+ },
+ "first-unique-character-in-a-string": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1733845916,
+    "submissionId": 1475375115,
+    "runtime": "28 ms",
+    "runtimePercentile": 46.94370000000001,
+    "memory": "45.4 MB",
+    "memoryPercentile": 99.89579999999998
+   }
+  },
+  "number": "387",
+  "title": "First Unique Character in a String",
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Queue",
+   "Counting"
+  ]
  }
 }
