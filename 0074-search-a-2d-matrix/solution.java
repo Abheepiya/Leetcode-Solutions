@@ -30,11 +30,21 @@ class Solution {
         // each row is the !D array
         // do a binary serach insead of linear
 
-        for(int i=0;i<matrix.length;i++){
-            if(target>=matrix[i][0] && target<=matrix[i][matrix[0].length-1]){
-                // binary search
-               return binarySearch(matrix[i],target);
-            }
+        // for(int i=0;i<matrix.length;i++){
+        //     if(target>=matrix[i][0] && target<=matrix[i][matrix[0].length-1]){
+        //         // binary search
+        //        return binarySearch(matrix[i],target);
+        //     }
+        // }
+        int n=matrix.length,m=matrix[0].length;
+        int low=0,high=n*m-1;
+        while(low<=high){
+             int mid = low + (high-low)/2;
+             int row = mid/m;
+             int col = mid%m;
+             if(matrix[row][col]==target) return true;
+             else if(matrix[row][col]<target) low = mid+1;
+             else high = mid -1;
         }
         return false;
     }
