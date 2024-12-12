@@ -2301,5 +2301,25 @@
    "Queue",
    "Counting"
   ]
+ },
+ "sum-of-two-integers": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1734024480,
+    "submissionId": 1477195995,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "40.1 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "371",
+  "title": "Sum of Two Integers",
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "Bit Manipulation"
+  ]
  }
 }
