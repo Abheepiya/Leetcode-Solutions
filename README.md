@@ -182,3 +182,7 @@
 - **Two Pointers**: [3Sum](./0015-3sum/), [4Sum](./0018-4sum/), [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/), [Next Permutation](./0031-next-permutation/), [Sort Colors](./0075-sort-colors/), [Merge Sorted Array](./0088-merge-sorted-array/), [Valid Palindrome](./0125-valid-palindrome/), [Reverse Words in a String](./0151-reverse-words-in-a-string/), [Rotate Array](./0189-rotate-array/), [Move Zeroes](./0283-move-zeroes/), [Intersection of Two Arrays II](./0350-intersection-of-two-arrays-ii/), [Longest Mountain in Array](./0845-longest-mountain-in-array/), [Rearrange Array Elements by Sign](./2149-rearrange-array-elements-by-sign/)
 - **Union-Find**: [Longest Consecutive Sequence](./0128-longest-consecutive-sequence/)
 - **Z Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
+
+---
+
+_Problem statements belong to LeetCode and are included for personal reference. Solutions are my own. This repository is not affiliated with LeetCode._
