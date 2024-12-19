@@ -2321,5 +2321,26 @@
    "Math",
    "Bit Manipulation"
   ]
+ },
+ "find-the-town-judge": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1734617289,
+    "submissionId": 1482954103,
+    "runtime": "7 ms",
+    "runtimePercentile": 12.121299999999993,
+    "memory": "53.2 MB",
+    "memoryPercentile": 32.24489999999999
+   }
+  },
+  "number": "997",
+  "title": "Find the Town Judge",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Graph Theory"
+  ]
  }
 }
