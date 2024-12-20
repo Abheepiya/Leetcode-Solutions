@@ -2342,5 +2342,27 @@
    "Hash Table",
    "Graph Theory"
   ]
+ },
+ "search-a-2d-matrix-ii": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1734710937,
+    "submissionId": 1483874506,
+    "runtime": "11 ms",
+    "runtimePercentile": 10.0604,
+    "memory": "45.9 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "240",
+  "title": "Search a 2D Matrix II",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Divide and Conquer",
+   "Matrix"
+  ]
  }
 }
