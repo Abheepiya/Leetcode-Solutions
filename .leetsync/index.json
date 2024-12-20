@@ -2347,10 +2347,10 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1734710937,
-    "submissionId": 1483874506,
-    "runtime": "11 ms",
-    "runtimePercentile": 10.0604,
+    "timestamp": 1734714914,
+    "submissionId": 1483926361,
+    "runtime": "6 ms",
+    "runtimePercentile": 11.491,
     "memory": "45.9 MB",
     "memoryPercentile": 100
    }
