@@ -2364,5 +2364,26 @@
    "Divide and Conquer",
    "Matrix"
   ]
+ },
+ "find-a-peak-element-ii": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1734886849,
+    "submissionId": 1485616721,
+    "runtime": "7 ms",
+    "runtimePercentile": 5.824700000000004,
+    "memory": "83.5 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1901",
+  "title": "Find a Peak Element II",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Matrix"
+  ]
  }
 }
