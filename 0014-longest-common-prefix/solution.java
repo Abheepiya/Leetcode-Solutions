@@ -2,7 +2,7 @@ class Solution {
     public String longestCommonPrefix(String[] strs) {
         // if any one of them is  null then return
         if(strs.length==1) return strs[0];
-        StringBuilder str = new StringBuilder();
+        StringBuilder str = new StringBuilder("");
         String  s = strs[0];
         // for cols that is string
         for(int i=0;i<s.length();i++){
@@ -19,6 +19,7 @@ class Solution {
             if(count==strs.length) str.append(ch);
             else break;
         }
-        return str.length()>0?str.toString():"";
+        // return str.length()>0?str.toString():"";
+        return str.toString();
     }
 }
