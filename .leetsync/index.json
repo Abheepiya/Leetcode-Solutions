@@ -2385,5 +2385,26 @@
    "Binary Search",
    "Matrix"
   ]
+ },
+ "longest-common-prefix": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1735316711,
+    "submissionId": 1489945242,
+    "runtime": "1 ms",
+    "runtimePercentile": 61.663,
+    "memory": "41.3 MB",
+    "memoryPercentile": 99.9842
+   }
+  },
+  "number": "14",
+  "title": "Longest Common Prefix",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "String",
+   "Trie"
+  ]
  }
 }
