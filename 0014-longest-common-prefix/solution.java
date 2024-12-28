@@ -1,5 +1,6 @@
 class Solution {
     public String longestCommonPrefix(String[] strs) {
+        /*
         // if any one of them is null then return
         if(strs.length==1) return strs[0];
         // StringBuilder str = new StringBuilder();
@@ -26,5 +27,21 @@ class Solution {
         }
         // return str.length()>0?str.toString():"";
         return str.toString();
+        */
+  
+        if (strs == null || strs.length == 0) return "";
+        String prefix = strs[0]; // consider prefix as whole 1st string the reduce if it is not in the other string
+        
+       for(int i=1;i<strs.length;i++){
+        // if prefix is not in present string, then reduce the prefix string
+        while(strs[i].indexOf(prefix)!=0){
+            // not = 0 that means it is not starting in that string
+            prefix  = prefix.substring(0,prefix.length()-1);
+            // if prefix becomes empty exit
+            if(prefix.isEmpty()) return "";
+        }
+       }
+        
+        return prefix;
     }
 }
