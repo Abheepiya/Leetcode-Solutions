@@ -2406,5 +2406,26 @@
    "String",
    "Trie"
   ]
+ },
+ "valid-anagram": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1735450577,
+    "submissionId": 1491268640,
+    "runtime": "15 ms",
+    "runtimePercentile": 27.414500000000018,
+    "memory": "44.5 MB",
+    "memoryPercentile": 51.09960000000005
+   }
+  },
+  "number": "242",
+  "title": "Valid Anagram",
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Sorting"
+  ]
  }
 }
