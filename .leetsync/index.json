@@ -2432,12 +2432,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1735538166,
-    "submissionId": 1492150698,
-    "runtime": "2 ms",
-    "runtimePercentile": 89.95400000000001,
-    "memory": "41.8 MB",
-    "memoryPercentile": 99.94890000000001
+    "timestamp": 1735538409,
+    "submissionId": 1492153856,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "41.6 MB",
+    "memoryPercentile": 100
    }
   },
   "number": "796",
