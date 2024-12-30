@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**114 solved**: 72 easy, 38 medium, 4 hard
+**115 solved**: 73 easy, 38 medium, 4 hard
 
 ## Easy
 
@@ -48,6 +48,7 @@
 | 645 | [Set Mismatch](./0645-set-mismatch/) | java |
 | 703 | [Kth Largest Element in a Stream](./0703-kth-largest-element-in-a-stream/) | java |
 | 704 | [Binary Search](./0704-binary-search/) | java |
+| 796 | [Rotate String](./0796-rotate-string/) | java |
 | 997 | [Find the Town Judge](./0997-find-the-town-judge/) | java |
 | 1021 | [Remove Outermost Parentheses](./1021-remove-outermost-parentheses/) | java |
 | 1068 | [Product Sales Analysis I](./1068-product-sales-analysis-i/) | mysql |
@@ -181,8 +182,8 @@
 - **Sliding Window**: [Minimum Size Subarray Sum](./0209-minimum-size-subarray-sum/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/)
 - **Sorting**: [3Sum](./0015-3sum/), [4Sum](./0018-4sum/), [Merge Intervals](./0056-merge-intervals/), [Sort Colors](./0075-sort-colors/), [Merge Sorted Array](./0088-merge-sorted-array/), [Majority Element](./0169-majority-element/), [Contains Duplicate](./0217-contains-duplicate/), [Majority Element II](./0229-majority-element-ii/), [Valid Anagram](./0242-valid-anagram/), [Missing Number](./0268-missing-number/), [Intersection of Two Arrays II](./0350-intersection-of-two-arrays-ii/), [Third Maximum Number](./0414-third-maximum-number/), [Set Mismatch](./0645-set-mismatch/), [Hand of Straights](./0846-hand-of-straights/), [Sort an Array](./0912-sort-an-array/), [Sort Array by Increasing Frequency](./1636-sort-array-by-increasing-frequency/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/), [Minimum Number of Moves to Seat Everyone](./2037-minimum-number-of-moves-to-seat-everyone/), [Sort the People](./2418-sort-the-people/), [Number of Unequal Triplets in Array](./2475-number-of-unequal-triplets-in-array/), [Minimum Number Game](./2974-minimum-number-game/)
 - **Stack**: [Valid Parentheses](./0020-valid-parentheses/), [Binary Tree Inorder Traversal](./0094-binary-tree-inorder-traversal/), [Binary Tree Preorder Traversal](./0144-binary-tree-preorder-traversal/), [Binary Tree Postorder Traversal](./0145-binary-tree-postorder-traversal/), [Remove Outermost Parentheses](./1021-remove-outermost-parentheses/)
-- **String**: [Roman to Integer](./0013-roman-to-integer/), [Longest Common Prefix](./0014-longest-common-prefix/), [Valid Parentheses](./0020-valid-parentheses/), [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/), [Length of Last Word](./0058-length-of-last-word/), [Valid Palindrome](./0125-valid-palindrome/), [Reverse Words in a String](./0151-reverse-words-in-a-string/), [Isomorphic Strings](./0205-isomorphic-strings/), [Valid Anagram](./0242-valid-anagram/), [First Unique Character in a String](./0387-first-unique-character-in-a-string/), [Remove Outermost Parentheses](./1021-remove-outermost-parentheses/), [Second Largest Digit in a String](./1796-second-largest-digit-in-a-string/), [Largest Odd Number in String](./1903-largest-odd-number-in-string/), [Delete Characters to Make Fancy String](./1957-delete-characters-to-make-fancy-string/), [Kth Distinct String in an Array](./2053-kth-distinct-string-in-an-array/), [Sort the People](./2418-sort-the-people/), [Number of Senior Citizens](./2678-number-of-senior-citizens/)
-- **String Matching**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
+- **String**: [Roman to Integer](./0013-roman-to-integer/), [Longest Common Prefix](./0014-longest-common-prefix/), [Valid Parentheses](./0020-valid-parentheses/), [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/), [Length of Last Word](./0058-length-of-last-word/), [Valid Palindrome](./0125-valid-palindrome/), [Reverse Words in a String](./0151-reverse-words-in-a-string/), [Isomorphic Strings](./0205-isomorphic-strings/), [Valid Anagram](./0242-valid-anagram/), [First Unique Character in a String](./0387-first-unique-character-in-a-string/), [Rotate String](./0796-rotate-string/), [Remove Outermost Parentheses](./1021-remove-outermost-parentheses/), [Second Largest Digit in a String](./1796-second-largest-digit-in-a-string/), [Largest Odd Number in String](./1903-largest-odd-number-in-string/), [Delete Characters to Make Fancy String](./1957-delete-characters-to-make-fancy-string/), [Kth Distinct String in an Array](./2053-kth-distinct-string-in-an-array/), [Sort the People](./2418-sort-the-people/), [Number of Senior Citizens](./2678-number-of-senior-citizens/)
+- **String Matching**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/), [Rotate String](./0796-rotate-string/)
 - **Treap**: [Reverse Pairs](./0493-reverse-pairs/)
 - **Tree**: [Binary Tree Inorder Traversal](./0094-binary-tree-inorder-traversal/), [Binary Tree Preorder Traversal](./0144-binary-tree-preorder-traversal/), [Binary Tree Postorder Traversal](./0145-binary-tree-postorder-traversal/), [Kth Largest Element in a Stream](./0703-kth-largest-element-in-a-stream/)
 - **Trie**: [Longest Common Prefix](./0014-longest-common-prefix/)

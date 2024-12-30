@@ -2427,5 +2427,25 @@
    "String",
    "Sorting"
   ]
+ },
+ "rotate-string": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1735538166,
+    "submissionId": 1492150698,
+    "runtime": "2 ms",
+    "runtimePercentile": 89.95400000000001,
+    "memory": "41.8 MB",
+    "memoryPercentile": 99.94890000000001
+   }
+  },
+  "number": "796",
+  "title": "Rotate String",
+  "difficulty": "Easy",
+  "tags": [
+   "String",
+   "String Matching"
+  ]
  }
 }
