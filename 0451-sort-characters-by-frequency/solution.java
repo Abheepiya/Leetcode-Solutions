@@ -54,7 +54,7 @@ class Solution {
             int freq = entry.getValue();
             // you have empty array with no list inside
             if(bucket[freq] == null){
-                bucket[freq] = new ArrayList<>();
+                bucket[freq] = new ArrayList<Character>();
             }
             bucket[freq].add(entry.getKey());
        }
