@@ -2447,5 +2447,29 @@
    "String",
    "String Matching"
   ]
+ },
+ "sort-characters-by-frequency": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1735628943,
+    "submissionId": 1493129559,
+    "runtime": "19 ms",
+    "runtimePercentile": 23.1526,
+    "memory": "45.7 MB",
+    "memoryPercentile": 95.13740000000003
+   }
+  },
+  "number": "451",
+  "title": "Sort Characters By Frequency",
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Sorting",
+   "Heap (Priority Queue)",
+   "Bucket Sort",
+   "Counting"
+  ]
  }
 }
