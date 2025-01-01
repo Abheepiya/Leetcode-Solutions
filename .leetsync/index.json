@@ -2471,5 +2471,26 @@
    "Bucket Sort",
    "Counting"
   ]
+ },
+ "maximum-nesting-depth-of-the-parentheses": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1735719691,
+    "submissionId": 1493921834,
+    "runtime": "1 ms",
+    "runtimePercentile": 61.1738,
+    "memory": "41.7 MB",
+    "memoryPercentile": 99.1544
+   }
+  },
+  "number": "1614",
+  "title": "Maximum Nesting Depth of the Parentheses",
+  "difficulty": "Easy",
+  "tags": [
+   "String",
+   "Stack",
+   "Bracket Sequences"
+  ]
  }
 }
