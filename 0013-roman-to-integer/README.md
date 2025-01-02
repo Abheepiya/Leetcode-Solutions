@@ -4,7 +4,7 @@
 
 | Solution | Runtime | Memory | Solved |
 |---|---|---|---|
-| [java](./solution.java) | 3 ms (beats 100.0%) | 44.3 MB (beats 100.0%) | 2024-04-20 |
+| [java](./solution.java) | 3 ms (beats 100.0%) | 44.4 MB (beats 100.0%) | 2025-01-02 |
 
 ## Problem
 
@@ -66,3 +66,7 @@ M             1000</pre>
 	<li>It is <strong>guaranteed</strong>&nbsp;that <code>s</code> is a valid roman numeral in the range <code>[1, 3999]</code>.</li>
 </ul>
 
+
+---
+
+_Problem statements belong to LeetCode and are included for personal reference. Solutions are my own. This repository is not affiliated with LeetCode._
