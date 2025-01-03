@@ -2492,5 +2492,24 @@
    "Stack",
    "Bracket Sequences"
   ]
+ },
+ "string-to-integer-atoi": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1735892231,
+    "submissionId": 1496028273,
+    "runtime": "1 ms",
+    "runtimePercentile": 100,
+    "memory": "42.6 MB",
+    "memoryPercentile": 99.17240000000002
+   }
+  },
+  "number": "8",
+  "title": "String to Integer (atoi)",
+  "difficulty": "Medium",
+  "tags": [
+   "String"
+  ]
  }
 }
