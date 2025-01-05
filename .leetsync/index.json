@@ -2511,5 +2511,26 @@
   "tags": [
    "String"
   ]
+ },
+ "search-in-a-binary-search-tree": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1736066960,
+    "submissionId": 1498328486,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "45.9 MB",
+    "memoryPercentile": 98.58980000000004
+   }
+  },
+  "number": "700",
+  "title": "Search in a Binary Search Tree",
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Binary Search Tree",
+   "Binary Tree"
+  ]
  }
 }
