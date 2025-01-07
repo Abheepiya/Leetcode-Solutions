@@ -2532,5 +2532,27 @@
    "Binary Search Tree",
    "Binary Tree"
   ]
+ },
+ "longest-palindromic-substring": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1736220757,
+    "submissionId": 1500218140,
+    "runtime": "87 ms",
+    "runtimePercentile": 25.474100000000032,
+    "memory": "42.5 MB",
+    "memoryPercentile": 97.7043
+   }
+  },
+  "number": "5",
+  "title": "Longest Palindromic Substring",
+  "difficulty": "Medium",
+  "tags": [
+   "Two Pointers",
+   "String",
+   "Dynamic Programming",
+   "Manacher"
+  ]
  }
 }
