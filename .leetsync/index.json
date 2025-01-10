@@ -2554,5 +2554,26 @@
    "Dynamic Programming",
    "Manacher"
   ]
+ },
+ "sum-of-beauty-of-all-substrings": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1736513724,
+    "submissionId": 1504053771,
+    "runtime": "603 ms",
+    "runtimePercentile": 12.238000000000032,
+    "memory": "107.1 MB",
+    "memoryPercentile": 5.155799999999995
+   }
+  },
+  "number": "1781",
+  "title": "Sum of Beauty of All Substrings",
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Counting"
+  ]
  }
 }
