@@ -2559,12 +2559,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1736513724,
-    "submissionId": 1504053771,
-    "runtime": "603 ms",
-    "runtimePercentile": 12.238000000000032,
-    "memory": "107.1 MB",
-    "memoryPercentile": 5.155799999999995
+    "timestamp": 1736515004,
+    "submissionId": 1504068988,
+    "runtime": "52 ms",
+    "runtimePercentile": 99.13059999999999,
+    "memory": "42.9 MB",
+    "memoryPercentile": 97.6399
    }
   },
   "number": "1781",
