@@ -2575,5 +2575,27 @@
    "String",
    "Counting"
   ]
+ },
+ "next-greater-element-i": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1736592633,
+    "submissionId": 1504970603,
+    "runtime": "4 ms",
+    "runtimePercentile": 80.3165,
+    "memory": "43 MB",
+    "memoryPercentile": 99.9937
+   }
+  },
+  "number": "496",
+  "title": "Next Greater Element I",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Stack",
+   "Monotonic Stack"
+  ]
  }
 }
