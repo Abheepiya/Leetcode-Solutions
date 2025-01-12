@@ -2597,5 +2597,24 @@
    "Stack",
    "Monotonic Stack"
   ]
+ },
+ "delete-node-in-a-linked-list": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1736664739,
+    "submissionId": 1505901838,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "44 MB",
+    "memoryPercentile": 99.3719
+   }
+  },
+  "number": "237",
+  "title": "Delete Node in a Linked List",
+  "difficulty": "Medium",
+  "tags": [
+   "Linked List"
+  ]
  }
 }
