@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**123 solved**: 76 easy, 43 medium, 4 hard
+**124 solved**: 77 easy, 43 medium, 4 hard
 
 ## Easy
 
@@ -51,6 +51,7 @@
 | 703 | [Kth Largest Element in a Stream](./0703-kth-largest-element-in-a-stream/) | java |
 | 704 | [Binary Search](./0704-binary-search/) | java |
 | 796 | [Rotate String](./0796-rotate-string/) | java |
+| 876 | [Middle of the Linked List](./0876-middle-of-the-linked-list/) | java |
 | 997 | [Find the Town Judge](./0997-find-the-town-judge/) | java |
 | 1021 | [Remove Outermost Parentheses](./1021-remove-outermost-parentheses/) | java |
 | 1068 | [Product Sales Analysis I](./1068-product-sales-analysis-i/) | mysql |
@@ -173,7 +174,7 @@
 - **Interactive**: [First Bad Version](./0278-first-bad-version/)
 - **Knapsack Problem**: [Coin Change](./0322-coin-change/)
 - **Knuth–Morris–Pratt Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
-- **Linked List**: [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/), [Reverse Linked List](./0206-reverse-linked-list/), [Delete Node in a Linked List](./0237-delete-node-in-a-linked-list/)
+- **Linked List**: [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/), [Reverse Linked List](./0206-reverse-linked-list/), [Delete Node in a Linked List](./0237-delete-node-in-a-linked-list/), [Middle of the Linked List](./0876-middle-of-the-linked-list/)
 - **Manacher**: [Longest Palindromic Substring](./0005-longest-palindromic-substring/)
 - **Math**: [Reverse Integer](./0007-reverse-integer/), [Palindrome Number](./0009-palindrome-number/), [Roman to Integer](./0013-roman-to-integer/), [Rotate Image](./0048-rotate-image/), [Sqrt(x)](./0069-sqrtx/), [Rotate Array](./0189-rotate-array/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/), [Power of Four](./0342-power-of-four/), [Valid Perfect Square](./0367-valid-perfect-square/), [Sum of Two Integers](./0371-sum-of-two-integers/), [Fibonacci Number](./0509-fibonacci-number/), [Subtract the Product and Sum of Digits of an Integer](./1281-subtract-the-product-and-sum-of-digits-of-an-integer/), [Number of Steps to Reduce a Number to Zero](./1342-number-of-steps-to-reduce-a-number-to-zero/), [Number of Good Pairs](./1512-number-of-good-pairs/), [Count Odd Numbers in an Interval Range](./1523-count-odd-numbers-in-an-interval-range/), [Largest Odd Number in String](./1903-largest-odd-number-in-string/), [Convert the Temperature](./2469-convert-the-temperature/), [Sum Multiples](./2652-sum-multiples/), [Find if Digit Game Can Be Won](./3232-find-if-digit-game-can-be-won/)
 - **Matrix**: [Rotate Image](./0048-rotate-image/), [Spiral Matrix](./0054-spiral-matrix/), [Set Matrix Zeroes](./0073-set-matrix-zeroes/), [Search a 2D Matrix](./0074-search-a-2d-matrix/), [Search a 2D Matrix II](./0240-search-a-2d-matrix-ii/), [Find a Peak Element II](./1901-find-a-peak-element-ii/)
@@ -197,7 +198,7 @@
 - **Treap**: [Reverse Pairs](./0493-reverse-pairs/)
 - **Tree**: [Binary Tree Inorder Traversal](./0094-binary-tree-inorder-traversal/), [Binary Tree Preorder Traversal](./0144-binary-tree-preorder-traversal/), [Binary Tree Postorder Traversal](./0145-binary-tree-postorder-traversal/), [Search in a Binary Search Tree](./0700-search-in-a-binary-search-tree/), [Kth Largest Element in a Stream](./0703-kth-largest-element-in-a-stream/)
 - **Trie**: [Longest Common Prefix](./0014-longest-common-prefix/)
-- **Two Pointers**: [Longest Palindromic Substring](./0005-longest-palindromic-substring/), [3Sum](./0015-3sum/), [4Sum](./0018-4sum/), [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/), [Next Permutation](./0031-next-permutation/), [Sort Colors](./0075-sort-colors/), [Merge Sorted Array](./0088-merge-sorted-array/), [Valid Palindrome](./0125-valid-palindrome/), [Reverse Words in a String](./0151-reverse-words-in-a-string/), [Rotate Array](./0189-rotate-array/), [Move Zeroes](./0283-move-zeroes/), [Intersection of Two Arrays II](./0350-intersection-of-two-arrays-ii/), [Longest Mountain in Array](./0845-longest-mountain-in-array/), [Rearrange Array Elements by Sign](./2149-rearrange-array-elements-by-sign/)
+- **Two Pointers**: [Longest Palindromic Substring](./0005-longest-palindromic-substring/), [3Sum](./0015-3sum/), [4Sum](./0018-4sum/), [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/), [Remove Element](./0027-remove-element/), [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/), [Next Permutation](./0031-next-permutation/), [Sort Colors](./0075-sort-colors/), [Merge Sorted Array](./0088-merge-sorted-array/), [Valid Palindrome](./0125-valid-palindrome/), [Reverse Words in a String](./0151-reverse-words-in-a-string/), [Rotate Array](./0189-rotate-array/), [Move Zeroes](./0283-move-zeroes/), [Intersection of Two Arrays II](./0350-intersection-of-two-arrays-ii/), [Longest Mountain in Array](./0845-longest-mountain-in-array/), [Middle of the Linked List](./0876-middle-of-the-linked-list/), [Rearrange Array Elements by Sign](./2149-rearrange-array-elements-by-sign/)
 - **Union-Find**: [Longest Consecutive Sequence](./0128-longest-consecutive-sequence/)
 - **Z Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
 

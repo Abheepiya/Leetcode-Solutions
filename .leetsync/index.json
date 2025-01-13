@@ -2616,5 +2616,25 @@
   "tags": [
    "Linked List"
   ]
+ },
+ "middle-of-the-linked-list": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1736784654,
+    "submissionId": 1507413986,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "41.5 MB",
+    "memoryPercentile": 99.73439999999998
+   }
+  },
+  "number": "876",
+  "title": "Middle of the Linked List",
+  "difficulty": "Easy",
+  "tags": [
+   "Linked List",
+   "Two Pointers"
+  ]
  }
 }
