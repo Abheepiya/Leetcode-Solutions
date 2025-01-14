@@ -2636,5 +2636,26 @@
    "Linked List",
    "Two Pointers"
   ]
+ },
+ "longest-substring-without-repeating-characters": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1736843471,
+    "submissionId": 1508134602,
+    "runtime": "10 ms",
+    "runtimePercentile": 93.4384,
+    "memory": "44.8 MB",
+    "memoryPercentile": 99.9986
+   }
+  },
+  "number": "3",
+  "title": "Longest Substring Without Repeating Characters",
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Sliding Window"
+  ]
  }
 }
