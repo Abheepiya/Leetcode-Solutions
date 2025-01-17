@@ -2657,5 +2657,27 @@
    "String",
    "Sliding Window"
   ]
+ },
+ "max-consecutive-ones-iii": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1737133719,
+    "submissionId": 1511704636,
+    "runtime": "3 ms",
+    "runtimePercentile": 99.12950000000001,
+    "memory": "46.2 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1004",
+  "title": "Max Consecutive Ones III",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Sliding Window",
+   "Prefix Sum"
+  ]
  }
 }
