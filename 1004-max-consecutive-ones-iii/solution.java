@@ -4,7 +4,11 @@ class Solution {
         int left=0,right=0,esc=k;
         while(right<nums.length){
             if(nums[right]==0) esc--;
-            while(esc<0){
+            // while(esc<0){
+            //     if(nums[left]==0) esc++;
+            //     left++;
+            // }
+            if(esc<0){
                 if(nums[left]==0) esc++;
                 left++;
             }
