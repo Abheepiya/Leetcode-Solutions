@@ -2679,5 +2679,26 @@
    "Sliding Window",
    "Prefix Sum"
   ]
+ },
+ "longest-repeating-character-replacement": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1737272528,
+    "submissionId": 1513331244,
+    "runtime": "6 ms",
+    "runtimePercentile": 99.19619999999999,
+    "memory": "44.8 MB",
+    "memoryPercentile": 99.80199999999999
+   }
+  },
+  "number": "424",
+  "title": "Longest Repeating Character Replacement",
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Sliding Window"
+  ]
  }
 }
