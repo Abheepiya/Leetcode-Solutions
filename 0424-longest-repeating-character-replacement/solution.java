@@ -33,7 +33,7 @@ class Solution {
             maxFreq = Math.max(maxFreq, freq[c - 'A']);
 
             // If the remaining characters in the window exceed k, shrink the window
-            while ((right - left + 1) - maxFreq > k) {
+            if ((right - left + 1) - maxFreq > k) {
                 freq[s.charAt(left) - 'A']--;
                 left++;
             }
