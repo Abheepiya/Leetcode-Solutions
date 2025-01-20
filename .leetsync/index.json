@@ -2684,12 +2684,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1737358292,
-    "submissionId": 1514334864,
+    "timestamp": 1737358853,
+    "submissionId": 1514341730,
     "runtime": "10 ms",
     "runtimePercentile": 60.12469999999999,
-    "memory": "44.7 MB",
-    "memoryPercentile": 99.80199999999999
+    "memory": "44.9 MB",
+    "memoryPercentile": 99.60409999999999
    }
   },
   "number": "424",
