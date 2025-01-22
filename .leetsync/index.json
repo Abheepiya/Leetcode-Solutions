@@ -2700,5 +2700,27 @@
    "String",
    "Sliding Window"
   ]
+ },
+ "binary-subarrays-with-sum": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1737566469,
+    "submissionId": 1517106172,
+    "runtime": "21 ms",
+    "runtimePercentile": 44.068999999999996,
+    "memory": "52.5 MB",
+    "memoryPercentile": 7.732599999999977
+   }
+  },
+  "number": "930",
+  "title": "Binary Subarrays With Sum",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sliding Window",
+   "Prefix Sum"
+  ]
  }
 }
