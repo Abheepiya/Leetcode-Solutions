@@ -2722,5 +2722,28 @@
    "Sliding Window",
    "Prefix Sum"
   ]
+ },
+ "count-number-of-nice-subarrays": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1737639257,
+    "submissionId": 1517983268,
+    "runtime": "9 ms",
+    "runtimePercentile": 82.82860000000002,
+    "memory": "55 MB",
+    "memoryPercentile": 92.03439999999999
+   }
+  },
+  "number": "1248",
+  "title": "Count Number of Nice Subarrays",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Math",
+   "Sliding Window",
+   "Prefix Sum"
+  ]
  }
 }
