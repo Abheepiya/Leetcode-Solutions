@@ -1,16 +1,14 @@
 class Solution {
     private int countSubarraysWithSum(int[] nums,int target){
         int count=0;
-         int sum=0;
+        int sum=0;
         int left=0,right=0;
         while(right<nums.length){
             sum+=nums[right];
-            // sum > goal
             while(sum>target && left<=right){
                 sum-=nums[left];
                 left++;
             }
-
             // if is equal to or greater than goal, 
             // all possible subarrays till that point is given by its length
             count+=right-left+1;
@@ -46,38 +44,46 @@ class Solution {
 
         // SLIDING WINDOW 
 
-        // int sum=0;
-        // int left=0,right=0;
-        // while(right<nums.length){
-        //     sum+=nums[right];
+        int sum=0,zeros=0;
+        int left=0,right=0;
+        while(right<nums.length){
+            sum+=nums[right];
 
-        //     // sum > goal
-        //     while(left<=right &&  || sum>goal){
-                
-        //     }
+            // sum > goal
+            while(left<right && (sum>goal || nums[left]==0)){
+                if(nums[left]==0) zeros++;
+                else zeros=0;
+                sum-=nums[left];
+                left++;
+            }
 
-        //     // if is equal to goal
-        //     if(sum==goal) {
-        //         // int temp = left;
-        //         // while(temp<right && nums[temp]==0){
-        //         //     temp++;
-        //         // }
-        //         // countSubArray+=temp-left+1;
-        //     }
-        //     // if(right==nums.length-1){
-        //     //     while(left<=right&&nums[left]==0){
-        //     //         countSubArray++;
-        //     //         left++;
-        //     //     }
-        //     // }
-        //     right++;
+            // if is equal to goal
+            if(sum==goal) {
+                countSubArray += 1 + zeros;
+            }
+            right++;
             
-        // }
+        }
 
-        // return countSubArray;
-        return countSubarraysWithSum(nums,goal)-countSubarraysWithSum(nums,goal-1);
+        return countSubArray;
+
+        // O(2n*2) : 
+        // less than or goal - all which is less than or equal to the prev number -> left out with exact goal
+        // return countSubarraysWithSum(nums,goal)-countSubarraysWithSum(nums,goal-1);
     }
 }
+ // int temp = left;
+                // while(temp<right && nums[temp]==0){
+                //     temp++;
+                // }
+                // countSubArray+=temp-left+1;
+            // if(right==nums.length-1){
+            //     while(left<=right&&nums[left]==0){
+            //         countSubArray++;
+            //         left++;
+            //     }
+            // }
+
 // while(right<nums.length){
 //             sum += nums[right];
 //               // if greater then lessen

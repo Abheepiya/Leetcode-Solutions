@@ -2705,11 +2705,11 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1737709381,
-    "submissionId": 1518863749,
-    "runtime": "1 ms",
-    "runtimePercentile": 99.9812,
-    "memory": "47.6 MB",
+    "timestamp": 1737711567,
+    "submissionId": 1518892270,
+    "runtime": "3 ms",
+    "runtimePercentile": 52.927899999999994,
+    "memory": "47.3 MB",
     "memoryPercentile": 99.9812
    }
   },
