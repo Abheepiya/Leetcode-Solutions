@@ -1,5 +1,25 @@
 class Solution {
+    private int countSubarraysWithSum(int[] nums,int target){
+        int count=0;
+         int sum=0;
+        int left=0,right=0;
+        while(right<nums.length){
+            sum+=nums[right];
+            // sum > goal
+            while(sum>target && left<=right){
+                sum-=nums[left];
+                left++;
+            }
+
+            // if is equal to or greater than goal, 
+            // all possible subarrays till that point is given by its length
+            count+=right-left+1;
+            right++;
+        }
+        return count;
+    }
     public int numSubarraysWithSum(int[] nums, int goal) {
+        if(goal<0) return 0;
         if(nums.length==1){
             if(nums[0]==goal) return 1;
             return 0;
@@ -14,18 +34,48 @@ class Solution {
         //         else if(sum>goal) break;
         //     }
         // }
-
-        int left=0,right=0;
-        int sum=0;
         
-        HashMap<Integer,Integer> map = new HashMap<>();
-        map.put(0,1);
-        for(int i=0;i<nums.length;i++){
-            sum+=nums[i];
-            if(map.containsKey(sum-goal)) countSubArray+=map.get(sum-goal);
-            map.put(sum,map.getOrDefault(sum,0)+1);
-        }
-        return countSubArray;
+        // PREFIX SUM : sum equal to sum, sum-goal there? -> then goal is there
+        // HashMap<Integer,Integer> map = new HashMap<>();
+        // map.put(0,1);
+        // for(int i=0;i<nums.length;i++){
+        //     sum+=nums[i];
+        //     if(map.containsKey(sum-goal)) countSubArray+=map.get(sum-goal);
+        //     map.put(sum,map.getOrDefault(sum,0)+1);
+        // }
+
+        // SLIDING WINDOW 
+
+        // int sum=0;
+        // int left=0,right=0;
+        // while(right<nums.length){
+        //     sum+=nums[right];
+
+        //     // sum > goal
+        //     while(left<=right &&  || sum>goal){
+                
+        //     }
+
+        //     // if is equal to goal
+        //     if(sum==goal) {
+        //         // int temp = left;
+        //         // while(temp<right && nums[temp]==0){
+        //         //     temp++;
+        //         // }
+        //         // countSubArray+=temp-left+1;
+        //     }
+        //     // if(right==nums.length-1){
+        //     //     while(left<=right&&nums[left]==0){
+        //     //         countSubArray++;
+        //     //         left++;
+        //     //     }
+        //     // }
+        //     right++;
+            
+        // }
+
+        // return countSubArray;
+        return countSubarraysWithSum(nums,goal)-countSubarraysWithSum(nums,goal-1);
     }
 }
 // while(right<nums.length){
