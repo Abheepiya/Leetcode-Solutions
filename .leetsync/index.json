@@ -2745,5 +2745,26 @@
    "Sliding Window",
    "Prefix Sum"
   ]
+ },
+ "maximum-points-you-can-obtain-from-cards": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1737821927,
+    "submissionId": 1520166385,
+    "runtime": "3 ms",
+    "runtimePercentile": 49.9767,
+    "memory": "55.3 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1423",
+  "title": "Maximum Points You Can Obtain from Cards",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Sliding Window",
+   "Prefix Sum"
+  ]
  }
 }
