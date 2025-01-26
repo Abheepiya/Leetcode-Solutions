@@ -2766,5 +2766,28 @@
    "Sliding Window",
    "Prefix Sum"
   ]
+ },
+ "sort-list": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1737888764,
+    "submissionId": 1520996054,
+    "runtime": "14 ms",
+    "runtimePercentile": 20.89280000000002,
+    "memory": "55.6 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "148",
+  "title": "Sort List",
+  "difficulty": "Medium",
+  "tags": [
+   "Linked List",
+   "Two Pointers",
+   "Divide and Conquer",
+   "Sorting",
+   "Merge Sort"
+  ]
  }
 }
