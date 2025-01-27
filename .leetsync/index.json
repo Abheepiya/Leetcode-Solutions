@@ -2789,5 +2789,25 @@
    "Sorting",
    "Merge Sort"
   ]
+ },
+ "delete-the-middle-node-of-a-linked-list": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1737997996,
+    "submissionId": 1522370745,
+    "runtime": "5 ms",
+    "runtimePercentile": 4.8530000000000015,
+    "memory": "63 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "2095",
+  "title": "Delete the Middle Node of a Linked List",
+  "difficulty": "Medium",
+  "tags": [
+   "Linked List",
+   "Two Pointers"
+  ]
  }
 }
