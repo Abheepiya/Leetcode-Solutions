@@ -2621,12 +2621,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1736784654,
-    "submissionId": 1507413986,
+    "timestamp": 1738082676,
+    "submissionId": 1523462376,
     "runtime": "0 ms",
     "runtimePercentile": 100,
-    "memory": "41.5 MB",
-    "memoryPercentile": 99.73439999999998
+    "memory": "41 MB",
+    "memoryPercentile": 99.98159999999999
    }
   },
   "number": "876",
