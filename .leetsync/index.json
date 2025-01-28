@@ -2809,5 +2809,27 @@
    "Linked List",
    "Two Pointers"
   ]
+ },
+ "linked-list-cycle": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1738083430,
+    "submissionId": 1523477170,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "44.8 MB",
+    "memoryPercentile": 99.99069999999999
+   }
+  },
+  "number": "141",
+  "title": "Linked List Cycle",
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "Linked List",
+   "Two Pointers",
+   "Floyd's Cycle Finding Algorithm"
+  ]
  }
 }
