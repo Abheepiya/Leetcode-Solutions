@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**133 solved**: 78 easy, 51 medium, 4 hard
+**134 solved**: 78 easy, 52 medium, 4 hard
 
 ## Easy
 
@@ -119,6 +119,7 @@
 | 237 | [Delete Node in a Linked List](./0237-delete-node-in-a-linked-list/) | java |
 | 240 | [Search a 2D Matrix II](./0240-search-a-2d-matrix-ii/) | java |
 | 322 | [Coin Change](./0322-coin-change/) | java |
+| 328 | [Odd Even Linked List](./0328-odd-even-linked-list/) | java |
 | 371 | [Sum of Two Integers](./0371-sum-of-two-integers/) | java |
 | 424 | [Longest Repeating Character Replacement](./0424-longest-repeating-character-replacement/) | java |
 | 451 | [Sort Characters By Frequency](./0451-sort-characters-by-frequency/) | java |
@@ -184,7 +185,7 @@
 - **Interactive**: [First Bad Version](./0278-first-bad-version/)
 - **Knapsack Problem**: [Coin Change](./0322-coin-change/)
 - **Knuth–Morris–Pratt Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
-- **Linked List**: [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/), [Linked List Cycle](./0141-linked-list-cycle/), [Sort List](./0148-sort-list/), [Reverse Linked List](./0206-reverse-linked-list/), [Delete Node in a Linked List](./0237-delete-node-in-a-linked-list/), [Middle of the Linked List](./0876-middle-of-the-linked-list/), [Delete the Middle Node of a Linked List](./2095-delete-the-middle-node-of-a-linked-list/)
+- **Linked List**: [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/), [Linked List Cycle](./0141-linked-list-cycle/), [Sort List](./0148-sort-list/), [Reverse Linked List](./0206-reverse-linked-list/), [Delete Node in a Linked List](./0237-delete-node-in-a-linked-list/), [Odd Even Linked List](./0328-odd-even-linked-list/), [Middle of the Linked List](./0876-middle-of-the-linked-list/), [Delete the Middle Node of a Linked List](./2095-delete-the-middle-node-of-a-linked-list/)
 - **Manacher**: [Longest Palindromic Substring](./0005-longest-palindromic-substring/)
 - **Math**: [Reverse Integer](./0007-reverse-integer/), [Palindrome Number](./0009-palindrome-number/), [Roman to Integer](./0013-roman-to-integer/), [Rotate Image](./0048-rotate-image/), [Sqrt(x)](./0069-sqrtx/), [Rotate Array](./0189-rotate-array/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/), [Power of Four](./0342-power-of-four/), [Valid Perfect Square](./0367-valid-perfect-square/), [Sum of Two Integers](./0371-sum-of-two-integers/), [Fibonacci Number](./0509-fibonacci-number/), [Count Number of Nice Subarrays](./1248-count-number-of-nice-subarrays/), [Subtract the Product and Sum of Digits of an Integer](./1281-subtract-the-product-and-sum-of-digits-of-an-integer/), [Number of Steps to Reduce a Number to Zero](./1342-number-of-steps-to-reduce-a-number-to-zero/), [Number of Good Pairs](./1512-number-of-good-pairs/), [Count Odd Numbers in an Interval Range](./1523-count-odd-numbers-in-an-interval-range/), [Largest Odd Number in String](./1903-largest-odd-number-in-string/), [Convert the Temperature](./2469-convert-the-temperature/), [Sum Multiples](./2652-sum-multiples/), [Find if Digit Game Can Be Won](./3232-find-if-digit-game-can-be-won/)
 - **Matrix**: [Rotate Image](./0048-rotate-image/), [Spiral Matrix](./0054-spiral-matrix/), [Set Matrix Zeroes](./0073-set-matrix-zeroes/), [Search a 2D Matrix](./0074-search-a-2d-matrix/), [Search a 2D Matrix II](./0240-search-a-2d-matrix-ii/), [Find a Peak Element II](./1901-find-a-peak-element-ii/)
