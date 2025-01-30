@@ -2836,12 +2836,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1738139521,
-    "submissionId": 1524139067,
-    "runtime": "2 ms",
-    "runtimePercentile": 3.4838000000000013,
-    "memory": "44.2 MB",
-    "memoryPercentile": 99.94950000000001
+    "timestamp": 1738256990,
+    "submissionId": 1525619338,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "44.4 MB",
+    "memoryPercentile": 99.93940000000002
    }
   },
   "number": "328",
