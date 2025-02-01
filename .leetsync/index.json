@@ -2850,5 +2850,27 @@
   "tags": [
    "Linked List"
   ]
+ },
+ "linked-list-cycle-ii": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1738405469,
+    "submissionId": 1527287397,
+    "runtime": "5 ms",
+    "runtimePercentile": 8.011899999999997,
+    "memory": "44.7 MB",
+    "memoryPercentile": 99.92590000000004
+   }
+  },
+  "number": "142",
+  "title": "Linked List Cycle II",
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "Linked List",
+   "Two Pointers",
+   "Floyd's Cycle Finding Algorithm"
+  ]
  }
 }
