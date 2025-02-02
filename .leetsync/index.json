@@ -2872,5 +2872,26 @@
    "Two Pointers",
    "Floyd's Cycle Finding Algorithm"
   ]
+ },
+ "number-of-substrings-containing-all-three-characters": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1738517321,
+    "submissionId": 1528886786,
+    "runtime": "10 ms",
+    "runtimePercentile": 95.45,
+    "memory": "44.5 MB",
+    "memoryPercentile": 99.9747
+   }
+  },
+  "number": "1358",
+  "title": "Number of Substrings Containing All Three Characters",
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Sliding Window"
+  ]
  }
 }
