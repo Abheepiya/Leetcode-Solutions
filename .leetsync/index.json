@@ -2893,5 +2893,27 @@
    "String",
    "Sliding Window"
   ]
+ },
+ "maximum-depth-of-binary-tree": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1738594132,
+    "submissionId": 1529878019,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "42.7 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "104",
+  "title": "Maximum Depth of Binary Tree",
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
  }
 }
