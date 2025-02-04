@@ -2915,5 +2915,27 @@
    "Breadth-First Search",
    "Binary Tree"
   ]
+ },
+ "subarrays-with-k-different-integers": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1738670637,
+    "submissionId": 1530976829,
+    "runtime": "53 ms",
+    "runtimePercentile": 16.3883,
+    "memory": "48 MB",
+    "memoryPercentile": 96.9629
+   }
+  },
+  "number": "992",
+  "title": "Subarrays with K Different Integers",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sliding Window",
+   "Counting"
+  ]
  }
 }
