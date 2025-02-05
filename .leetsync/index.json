@@ -2937,5 +2937,26 @@
    "Sliding Window",
    "Counting"
   ]
+ },
+ "minimum-window-substring": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1738750412,
+    "submissionId": 1532180524,
+    "runtime": "21 ms",
+    "runtimePercentile": 31.368800000000004,
+    "memory": "45.6 MB",
+    "memoryPercentile": 54.321
+   }
+  },
+  "number": "76",
+  "title": "Minimum Window Substring",
+  "difficulty": "Hard",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Sliding Window"
+  ]
  }
 }
