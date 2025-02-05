@@ -2942,12 +2942,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1738750412,
-    "submissionId": 1532180524,
-    "runtime": "21 ms",
-    "runtimePercentile": 31.368800000000004,
-    "memory": "45.6 MB",
-    "memoryPercentile": 54.321
+    "timestamp": 1738773592,
+    "submissionId": 1532569127,
+    "runtime": "16 ms",
+    "runtimePercentile": 48.1226,
+    "memory": "45 MB",
+    "memoryPercentile": 76.0479
    }
   },
   "number": "76",

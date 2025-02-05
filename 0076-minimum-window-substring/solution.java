@@ -1,5 +1,5 @@
 class Solution {
-     public static boolean containsMapWithGreaterEqualValues(Map<Character, Integer> mp1, Map<Character, Integer> mp2) {
+     public static boolean containsMapWithGreaterEqualValues(Map<Character, Integer> mp1, Map<Character, Integer> mp2){
         // Iterate over the entries of mp2
         for (Map.Entry<Character, Integer> entry : mp2.entrySet()) {
             Character key = entry.getKey();
@@ -47,6 +47,7 @@ class Solution {
         
      int left = 0, right = 0, minLength = Integer.MAX_VALUE, minLeft =-1;
      int validCharacter = 0;
+     /*
      HashMap<Character, Integer> windowMap = new HashMap<>();
      
      while(right<s.length()){
@@ -82,6 +83,53 @@ class Solution {
         }
         right++;
      }
-     return (minLeft!=-1)? s.substring(minLeft,minLeft+minLength) : "";
+
+    */
+
+     // another method : 
+     
+     /*
+        - use single map, intialize first with t's map
+        - on iteration through s, update map
+        - if the map contains the present rightChar then
+            - if the value of it is +ve i.e > 0 then validCharacter++;
+            - also negate the map value if not
+        - if the map doesnt contains rightChar then add it with -ve count or can skip as well
+        - if validCharacter == the size of t then, decrease the length
+            - here instead of reducing map count increase it
+            - if the count for any item in map becomes >0 validCharacter--;
+     */
+     while (right < s.length()) {
+            char rightChar = s.charAt(right);
+            
+            // Step 2: Process rightChar
+            if (targetMap.containsKey(rightChar)) {
+                if (targetMap.get(rightChar) > 0) { 
+                    validCharacter++;  // A required character is matched
+                }
+                targetMap.put(rightChar, targetMap.get(rightChar) - 1);
+            }
+
+            // Step 3: Once all characters are matched, shrink the window
+            while (validCharacter == t.length()) {
+                if (right - left + 1 < minLength) {
+                    minLength = right - left + 1;
+                    minLeft = left;
+                }
+
+                char leftChar = s.charAt(left);
+                
+                if (targetMap.containsKey(leftChar)) {
+                    targetMap.put(leftChar, targetMap.get(leftChar) + 1);
+                    if (targetMap.get(leftChar) > 0) {
+                        validCharacter--;  // A required character is lost
+                    }
+                }
+                left++;
+            }
+
+            right++;
+        }
+         return (minLeft!=-1)? s.substring(minLeft,minLeft+minLength) : "";
     }
 }
