@@ -2958,5 +2958,24 @@
    "String",
    "Sliding Window"
   ]
+ },
+ "maximum-ascending-subarray-sum": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1738922716,
+    "submissionId": 1534611716,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "41.4 MB",
+    "memoryPercentile": 99.8853
+   }
+  },
+  "number": "1800",
+  "title": "Maximum Ascending Subarray Sum",
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
  }
 }
