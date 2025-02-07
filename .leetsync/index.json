@@ -2977,5 +2977,25 @@
   "tags": [
    "Array"
   ]
+ },
+ "gas-station": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1738931197,
+    "submissionId": 1534712543,
+    "runtime": "2 ms",
+    "runtimePercentile": 99.38510000000001,
+    "memory": "56 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "134",
+  "title": "Gas Station",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Greedy"
+  ]
  }
 }
