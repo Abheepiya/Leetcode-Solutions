@@ -2963,12 +2963,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1738922716,
-    "submissionId": 1534611716,
+    "timestamp": 1738923555,
+    "submissionId": 1534622980,
     "runtime": "0 ms",
     "runtimePercentile": 100,
-    "memory": "41.4 MB",
-    "memoryPercentile": 99.8853
+    "memory": "41 MB",
+    "memoryPercentile": 100
    }
   },
   "number": "1800",
