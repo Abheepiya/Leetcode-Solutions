@@ -17,17 +17,32 @@ class Solution {
     }
     public int findContentChildren(int[] g, int[] s) {
          if(s.length<0) return 0;
+         int contentChild = 0;
         // min for each assign
+        /*
         ArrayList<Integer> sizes = new ArrayList<>();
         for(int size:s){
             sizes.add(size);
         }
         Collections.sort(sizes);
-        int contentChild = 0;
+        
         for(int i=0;i<g.length;i++){
             if(isContent(g[i],sizes)){
                 contentChild++;
             }
+        }
+        */
+        Arrays.sort(g);
+        Arrays.sort(s);
+        int i =0;
+        // if the person with min content only cannot get cookie with size s 
+        // after it will also be not contented with it
+        for(int j = 0; j<s.length; j++){
+            if(i<g.length && s[j]>= g[i]){
+                contentChild++;
+                i++;
+            }
+            if(i==g.length) break;
         }
         return contentChild;
     }

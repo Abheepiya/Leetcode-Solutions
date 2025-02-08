@@ -3002,11 +3002,11 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1739000967,
-    "submissionId": 1535559183,
-    "runtime": "29 ms",
-    "runtimePercentile": 7.942000000000011,
-    "memory": "49 MB",
+    "timestamp": 1739002592,
+    "submissionId": 1535579755,
+    "runtime": "11 ms",
+    "runtimePercentile": 99.41390000000001,
+    "memory": "48.1 MB",
     "memoryPercentile": 100
    }
   },
