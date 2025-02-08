@@ -2997,5 +2997,28 @@
    "Array",
    "Greedy"
   ]
+ },
+ "assign-cookies": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1739000967,
+    "submissionId": 1535559183,
+    "runtime": "29 ms",
+    "runtimePercentile": 7.942000000000011,
+    "memory": "49 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "455",
+  "title": "Assign Cookies",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Greedy",
+   "Sorting",
+   "Quicksort"
+  ]
  }
 }
