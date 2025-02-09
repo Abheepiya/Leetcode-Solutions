@@ -3020,5 +3020,25 @@
    "Sorting",
    "Quicksort"
   ]
+ },
+ "lemonade-change": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1739090354,
+    "submissionId": 1536777263,
+    "runtime": "14 ms",
+    "runtimePercentile": 4.6328,
+    "memory": "57.8 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "860",
+  "title": "Lemonade Change",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Greedy"
+  ]
  }
 }
