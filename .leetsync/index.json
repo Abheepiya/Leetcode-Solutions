@@ -3025,11 +3025,11 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1739090354,
-    "submissionId": 1536777263,
-    "runtime": "14 ms",
-    "runtimePercentile": 4.6328,
-    "memory": "57.8 MB",
+    "timestamp": 1739090871,
+    "submissionId": 1536783985,
+    "runtime": "2 ms",
+    "runtimePercentile": 98.7802,
+    "memory": "56.3 MB",
     "memoryPercentile": 100
    }
   },

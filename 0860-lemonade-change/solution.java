@@ -7,6 +7,7 @@ class Solution {
     public boolean lemonadeChange(int[] bills) {
         if(bills.length==0) return false;
         if(bills.length==1 && bills[0]!=5) return false;
+        /*
         HashMap<Integer,Integer> map =new HashMap<>();
         for(int i=0;i<bills.length;i++){
             int bill = bills[i];
@@ -30,6 +31,31 @@ class Solution {
                 return false;
             }
            
+        }
+        */
+        int fiveCount=0,tenCount=0,twentyCount=0;
+        for(int i=0;i<bills.length;i++){
+            if(bills[i] == 5)
+            fiveCount++;
+            else if(bills[i] == 10){
+                if(fiveCount>0) 
+                    fiveCount--;
+                else
+                    return false;
+                tenCount++;
+            }
+            else if(bills[i] == 20){
+                if(fiveCount>0 && tenCount>0){
+                    fiveCount--;
+                    tenCount--;
+                }
+                else if(fiveCount>=3){
+                    fiveCount-=3;
+                }
+                else
+                    return false;
+                twentyCount++;
+            }
         }
         return true;
     }
