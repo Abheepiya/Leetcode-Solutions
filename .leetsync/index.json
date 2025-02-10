@@ -3040,5 +3040,28 @@
    "Array",
    "Greedy"
   ]
+ },
+ "valid-parenthesis-string": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1739194691,
+    "submissionId": 1538119335,
+    "runtime": "1 ms",
+    "runtimePercentile": 30.997200000000007,
+    "memory": "41.7 MB",
+    "memoryPercentile": 97.72859999999999
+   }
+  },
+  "number": "678",
+  "title": "Valid Parenthesis String",
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Dynamic Programming",
+   "Stack",
+   "Greedy",
+   "Bracket Sequences"
+  ]
  }
 }
