@@ -3045,12 +3045,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1739194691,
-    "submissionId": 1538119335,
-    "runtime": "1 ms",
-    "runtimePercentile": 30.997200000000007,
+    "timestamp": 1739199104,
+    "submissionId": 1538191175,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
     "memory": "41.7 MB",
-    "memoryPercentile": 97.72859999999999
+    "memoryPercentile": 96.28819999999999
    }
   },
   "number": "678",

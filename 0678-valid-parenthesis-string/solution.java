@@ -2,6 +2,8 @@ class Solution {
     public boolean checkValidString(String s) {
         if(s.equals("") ||s.equals(" ")) return false;
         // if star also push
+        // Brute
+        /*
         Stack<Integer> openStack = new Stack<>();
         Stack<Integer> starStack = new Stack<>();
 
@@ -34,6 +36,37 @@ class Solution {
             return false;
         }
        return openStack.isEmpty();
+     */
+
+    /* recursive is possible to try out all possible wayy for * as empty,(,) => 3^n
+    - if it is ( -> count+1
+    - elseif ) -> count-1
+    - else do all 3
+    => optimize memo,DP
+    */
+
+    // range of the values since * can be as ) * ( i.e -1 0 1
+    int low = 0, high = 0;
+    for (char c : s.toCharArray()) {
+        if(c=='('){
+            // increase the count of both
+            low++;
+            high++; // we need ) to compansate in future
+        }
+        else if(c==')'){
+            low--;
+            high--;
+            // compansation
+        }
+        else{
+            // range from 0 to 1
+            low--;
+            high++; 
+        }
+        if(low<0) low = 0;
+        if(high<0) return false;
+    }
+       return low==0;
     }
 }
 /*
