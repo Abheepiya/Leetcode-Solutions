@@ -3063,5 +3063,27 @@
    "Greedy",
    "Bracket Sequences"
   ]
+ },
+ "coin-change-ii": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1739293168,
+    "submissionId": 1539523400,
+    "runtime": "10 ms",
+    "runtimePercentile": 62.031200000000005,
+    "memory": "49.2 MB",
+    "memoryPercentile": 58.110300000000045
+   }
+  },
+  "number": "518",
+  "title": "Coin Change II",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Knapsack Problem",
+   "Complete Knapsack"
+  ]
  }
 }
