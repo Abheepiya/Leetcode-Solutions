@@ -3090,12 +3090,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1739457865,
-    "submissionId": 1541840901,
-    "runtime": "2094 ms",
-    "runtimePercentile": 56.73970000000008,
-    "memory": "40.9 MB",
-    "memoryPercentile": 98.7079
+    "timestamp": 1739457931,
+    "submissionId": 1541842031,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "40.5 MB",
+    "memoryPercentile": 99.939
    }
   },
   "number": "507",
