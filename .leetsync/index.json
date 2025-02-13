@@ -3085,5 +3085,24 @@
    "Knapsack Problem",
    "Complete Knapsack"
   ]
+ },
+ "perfect-number": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1739457865,
+    "submissionId": 1541840901,
+    "runtime": "2094 ms",
+    "runtimePercentile": 56.73970000000008,
+    "memory": "40.9 MB",
+    "memoryPercentile": 98.7079
+   }
+  },
+  "number": "507",
+  "title": "Perfect Number",
+  "difficulty": "Easy",
+  "tags": [
+   "Math"
+  ]
  }
 }
