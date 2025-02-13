@@ -3143,5 +3143,26 @@
    "Two Pointers",
    "Floyd's Cycle Finding Algorithm"
   ]
+ },
+ "jump-game": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1739459575,
+    "submissionId": 1541870271,
+    "runtime": "64 ms",
+    "runtimePercentile": 10.365599999999995,
+    "memory": "46.3 MB",
+    "memoryPercentile": 99.91839999999996
+   }
+  },
+  "number": "55",
+  "title": "Jump Game",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Greedy"
+  ]
  }
 }
