@@ -3121,5 +3121,27 @@
   "title": "Create Hello World Function",
   "difficulty": "Easy",
   "tags": []
+ },
+ "happy-number": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1739458897,
+    "submissionId": 1541858652,
+    "runtime": "2 ms",
+    "runtimePercentile": 45.030699999999996,
+    "memory": "41.1 MB",
+    "memoryPercentile": 99.50780000000002
+   }
+  },
+  "number": "202",
+  "title": "Happy Number",
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "Math",
+   "Two Pointers",
+   "Floyd's Cycle Finding Algorithm"
+  ]
  }
 }
