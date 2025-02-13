@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**146 solved**: 83 easy, 57 medium, 6 hard
+**147 solved**: 84 easy, 57 medium, 6 hard
 
 ## Easy
 
@@ -86,6 +86,7 @@
 | 2469 | [Convert the Temperature](./2469-convert-the-temperature/) | java |
 | 2475 | [Number of Unequal Triplets in Array](./2475-number-of-unequal-triplets-in-array/) | java |
 | 2652 | [Sum Multiples](./2652-sum-multiples/) | java |
+| 2667 | [Create Hello World Function](./2667-create-hello-world-function/) | typescript |
 | 2678 | [Number of Senior Citizens](./2678-number-of-senior-citizens/) | java |
 | 2974 | [Minimum Number Game](./2974-minimum-number-game/) | java |
 | 3232 | [Find if Digit Game Can Be Won](./3232-find-if-digit-game-can-be-won/) | java |
