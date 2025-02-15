@@ -3164,5 +3164,26 @@
    "Dynamic Programming",
    "Greedy"
   ]
+ },
+ "add-two-numbers": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1739629320,
+    "submissionId": 1543915921,
+    "runtime": "1 ms",
+    "runtimePercentile": 100,
+    "memory": "44.6 MB",
+    "memoryPercentile": 99.95740000000004
+   }
+  },
+  "number": "2",
+  "title": "Add Two Numbers",
+  "difficulty": "Medium",
+  "tags": [
+   "Linked List",
+   "Math",
+   "Recursion"
+  ]
  }
 }
