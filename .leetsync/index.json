@@ -3185,5 +3185,26 @@
    "Math",
    "Recursion"
   ]
+ },
+ "jump-game-ii": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1739702570,
+    "submissionId": 1544974992,
+    "runtime": "2 ms",
+    "runtimePercentile": 66.1095,
+    "memory": "45.3 MB",
+    "memoryPercentile": 99.96450000000002
+   }
+  },
+  "number": "45",
+  "title": "Jump Game II",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Greedy"
+  ]
  }
 }
