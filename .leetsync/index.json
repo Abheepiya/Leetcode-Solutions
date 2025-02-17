@@ -3211,11 +3211,11 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1739795712,
-    "submissionId": 1546187021,
-    "runtime": "16 ms",
-    "runtimePercentile": 5.232399999999986,
-    "memory": "56.9 MB",
+    "timestamp": 1739797799,
+    "submissionId": 1546213850,
+    "runtime": "4 ms",
+    "runtimePercentile": 73.47339999999998,
+    "memory": "56.4 MB",
     "memoryPercentile": 100
    }
   },

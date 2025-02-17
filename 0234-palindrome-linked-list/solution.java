@@ -28,11 +28,32 @@ class Solution {
 
         return num==revNum;
         */
+        /*
         StringBuilder num = new StringBuilder();
         while(start!=null){
             num.append(start.val);
             start = start.next;
         }
         return num.toString().equals(num.reverse().toString());
+        */
+        // arraylist,array
+        // 10^5 -> 10000
+        int arr[] = new int[100000];
+        int index = 0;
+        while(start!=null){
+            arr[index++] = start.val;
+            start = start.next;
+        }
+       int left = 0,right = index-1;
+       while(left<=right && left<index && right>=0){
+        if(arr[left] != arr[right]) return false;
+        left++;
+        right--;
+       }
+       return true;
+        /* stack -> 
+        - find length 
+        - push to stack till half len then pop if peek == current value if not false if empty ,true
+        */
     }
 }
