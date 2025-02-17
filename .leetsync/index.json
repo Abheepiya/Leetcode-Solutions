@@ -3206,5 +3206,27 @@
    "Dynamic Programming",
    "Greedy"
   ]
+ },
+ "palindrome-linked-list": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1739795712,
+    "submissionId": 1546187021,
+    "runtime": "16 ms",
+    "runtimePercentile": 5.232399999999986,
+    "memory": "56.9 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "234",
+  "title": "Palindrome Linked List",
+  "difficulty": "Easy",
+  "tags": [
+   "Linked List",
+   "Two Pointers",
+   "Stack",
+   "Recursion"
+  ]
  }
 }
