@@ -3228,5 +3228,26 @@
    "Stack",
    "Recursion"
   ]
+ },
+ "intersection-of-two-linked-lists": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1740146433,
+    "submissionId": 1550773887,
+    "runtime": "1 ms",
+    "runtimePercentile": 99.926,
+    "memory": "48.5 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "160",
+  "title": "Intersection of Two Linked Lists",
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "Linked List",
+   "Two Pointers"
+  ]
  }
 }
