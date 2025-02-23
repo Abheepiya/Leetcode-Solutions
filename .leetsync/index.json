@@ -2771,11 +2771,11 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1737888764,
-    "submissionId": 1520996054,
-    "runtime": "14 ms",
-    "runtimePercentile": 20.89280000000002,
-    "memory": "55.6 MB",
+    "timestamp": 1740296805,
+    "submissionId": 1552592516,
+    "runtime": "9 ms",
+    "runtimePercentile": 93.35950000000001,
+    "memory": "57.2 MB",
     "memoryPercentile": 100
    }
   },
