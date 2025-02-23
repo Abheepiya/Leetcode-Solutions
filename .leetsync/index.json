@@ -3249,5 +3249,25 @@
    "Linked List",
    "Two Pointers"
   ]
+ },
+ "remove-nth-node-from-end-of-list": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1740290798,
+    "submissionId": 1552508432,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "41.7 MB",
+    "memoryPercentile": 99.9883
+   }
+  },
+  "number": "19",
+  "title": "Remove Nth Node From End of List",
+  "difficulty": "Medium",
+  "tags": [
+   "Linked List",
+   "Two Pointers"
+  ]
  }
 }
