@@ -3269,5 +3269,25 @@
    "Linked List",
    "Two Pointers"
   ]
+ },
+ "rotate-list": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1740590760,
+    "submissionId": 1556320737,
+    "runtime": "1 ms",
+    "runtimePercentile": 21.351600000000005,
+    "memory": "43 MB",
+    "memoryPercentile": 99.2699
+   }
+  },
+  "number": "61",
+  "title": "Rotate List",
+  "difficulty": "Medium",
+  "tags": [
+   "Linked List",
+   "Two Pointers"
+  ]
  }
 }
