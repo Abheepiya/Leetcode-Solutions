@@ -3274,12 +3274,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1740590760,
-    "submissionId": 1556320737,
-    "runtime": "1 ms",
-    "runtimePercentile": 21.351600000000005,
-    "memory": "43 MB",
-    "memoryPercentile": 99.2699
+    "timestamp": 1740666595,
+    "submissionId": 1557211587,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "41.8 MB",
+    "memoryPercentile": 100
    }
   },
   "number": "61",
