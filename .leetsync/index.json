@@ -317,12 +317,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1714655080,
-    "submissionId": 1247400418,
-    "runtime": "1 ms",
+    "timestamp": 1741792913,
+    "submissionId": 1571514558,
+    "runtime": "0 ms",
     "runtimePercentile": 100,
-    "memory": "40.9 MB",
-    "memoryPercentile": 99.9877
+    "memory": "40.8 MB",
+    "memoryPercentile": 99.9959
    }
   },
   "number": "231",

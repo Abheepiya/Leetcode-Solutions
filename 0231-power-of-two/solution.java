@@ -1,5 +1,6 @@
 class Solution {
     public boolean isPowerOfTwo(int n) {
+        /*
         if(n<=0)
         return false;
         else
@@ -9,5 +10,16 @@ class Solution {
             n=n/2; 
         }
         return true;
+        */
+        if(n<=0) return false;
+        return (n&(n-1)) == 0;
+
 }
 }
+// else{
+//        int x=1;
+//        while(x<n){
+//         x*=2;
+//        }
+//        return x==n;
+// } TLE

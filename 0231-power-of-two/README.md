@@ -4,7 +4,7 @@
 
 | Solution | Runtime | Memory | Solved |
 |---|---|---|---|
-| [java](./solution.java) | 1 ms (beats 100.0%) | 40.9 MB (beats 100.0%) | 2024-05-02 |
+| [java](./solution.java) | 0 ms (beats 100.0%) | 40.8 MB (beats 100.0%) | 2025-03-12 |
 
 ## Problem
 
@@ -45,3 +45,7 @@
 
 <p>&nbsp;</p>
 <strong>Follow up:</strong> Could you solve it without loops/recursion?
+
+---
+
+_Problem statements belong to LeetCode and are included for personal reference. Solutions are my own. This repository is not affiliated with LeetCode._
