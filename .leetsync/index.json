@@ -3289,5 +3289,25 @@
    "Linked List",
    "Two Pointers"
   ]
+ },
+ "counting-bits": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1742029821,
+    "submissionId": 1574302208,
+    "runtime": "2038 ms",
+    "runtimePercentile": 6.6812,
+    "memory": "46.3 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "338",
+  "title": "Counting Bits",
+  "difficulty": "Easy",
+  "tags": [
+   "Dynamic Programming",
+   "Bit Manipulation"
+  ]
  }
 }
