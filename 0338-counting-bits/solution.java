@@ -13,8 +13,15 @@ class Solution {
     public int[] countBits(int n) {
         int [] res = new int[n+1];
         res[0] = 0;
+        // for(int i=1;i<=n;i++){
+        //     res[i] = countBit(i);
+        // }
         for(int i=1;i<=n;i++){
-            res[i] = countBit(i);
+            // if completely divisible
+            if(i%2==0)
+                res[i] = res[i/2];
+            else
+                res[i] = res[i/2] + 1;
         }
         return res;
     }
