@@ -3309,5 +3309,25 @@
    "Dynamic Programming",
    "Bit Manipulation"
   ]
+ },
+ "divide-two-integers": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1742228278,
+    "submissionId": 1576964653,
+    "runtime": "1 ms",
+    "runtimePercentile": 100,
+    "memory": "40.6 MB",
+    "memoryPercentile": 99.9881
+   }
+  },
+  "number": "29",
+  "title": "Divide Two Integers",
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "Bit Manipulation"
+  ]
  }
 }
