@@ -3329,5 +3329,24 @@
    "Math",
    "Bit Manipulation"
   ]
+ },
+ "minimum-bit-flips-to-convert-number": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1742663158,
+    "submissionId": 1582470562,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "40.3 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "2220",
+  "title": "Minimum Bit Flips to Convert Number",
+  "difficulty": "Easy",
+  "tags": [
+   "Bit Manipulation"
+  ]
  }
 }

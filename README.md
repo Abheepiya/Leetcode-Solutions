@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**157 solved**: 88 easy, 63 medium, 6 hard
+**158 solved**: 89 easy, 63 medium, 6 hard
 
 ## Easy
 
@@ -85,6 +85,7 @@
 | 1957 | [Delete Characters to Make Fancy String](./1957-delete-characters-to-make-fancy-string/) | java |
 | 2037 | [Minimum Number of Moves to Seat Everyone](./2037-minimum-number-of-moves-to-seat-everyone/) | java |
 | 2053 | [Kth Distinct String in an Array](./2053-kth-distinct-string-in-an-array/) | java |
+| 2220 | [Minimum Bit Flips to Convert Number](./2220-minimum-bit-flips-to-convert-number/) | java |
 | 2239 | [Find Closest Number to Zero](./2239-find-closest-number-to-zero/) | java |
 | 2418 | [Sort the People](./2418-sort-the-people/) | java |
 | 2469 | [Convert the Temperature](./2469-convert-the-temperature/) | java |
@@ -183,7 +184,7 @@
 - **Binary Search**: [Median of Two Sorted Arrays](./0004-median-of-two-sorted-arrays/), [Search in Rotated Sorted Array](./0033-search-in-rotated-sorted-array/), [Find First and Last Position of Element in Sorted Array](./0034-find-first-and-last-position-of-element-in-sorted-array/), [Search Insert Position](./0035-search-insert-position/), [Sqrt(x)](./0069-sqrtx/), [Search a 2D Matrix](./0074-search-a-2d-matrix/), [Search in Rotated Sorted Array II](./0081-search-in-rotated-sorted-array-ii/), [Find Minimum in Rotated Sorted Array](./0153-find-minimum-in-rotated-sorted-array/), [Find Peak Element](./0162-find-peak-element/), [Minimum Size Subarray Sum](./0209-minimum-size-subarray-sum/), [Search a 2D Matrix II](./0240-search-a-2d-matrix-ii/), [Missing Number](./0268-missing-number/), [First Bad Version](./0278-first-bad-version/), [Intersection of Two Arrays II](./0350-intersection-of-two-arrays-ii/), [Valid Perfect Square](./0367-valid-perfect-square/), [Split Array Largest Sum](./0410-split-array-largest-sum/), [Reverse Pairs](./0493-reverse-pairs/), [Single Element in a Sorted Array](./0540-single-element-in-a-sorted-array/), [Binary Search](./0704-binary-search/), [Koko Eating Bananas](./0875-koko-eating-bananas/), [Max Consecutive Ones III](./1004-max-consecutive-ones-iii/), [Capacity To Ship Packages Within D Days](./1011-capacity-to-ship-packages-within-d-days/), [Find the Smallest Divisor Given a Threshold](./1283-find-the-smallest-divisor-given-a-threshold/), [Minimum Number of Days to Make m Bouquets](./1482-minimum-number-of-days-to-make-m-bouquets/), [Kth Missing Positive Number](./1539-kth-missing-positive-number/), [Frequency of the Most Frequent Element](./1838-frequency-of-the-most-frequent-element/), [Find a Peak Element II](./1901-find-a-peak-element-ii/)
 - **Binary Search Tree**: [Search in a Binary Search Tree](./0700-search-in-a-binary-search-tree/), [Kth Largest Element in a Stream](./0703-kth-largest-element-in-a-stream/)
 - **Binary Tree**: [Binary Tree Inorder Traversal](./0094-binary-tree-inorder-traversal/), [Maximum Depth of Binary Tree](./0104-maximum-depth-of-binary-tree/), [Binary Tree Preorder Traversal](./0144-binary-tree-preorder-traversal/), [Binary Tree Postorder Traversal](./0145-binary-tree-postorder-traversal/), [Search in a Binary Search Tree](./0700-search-in-a-binary-search-tree/), [Kth Largest Element in a Stream](./0703-kth-largest-element-in-a-stream/)
-- **Bit Manipulation**: [Divide Two Integers](./0029-divide-two-integers/), [Single Number](./0136-single-number/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/), [Counting Bits](./0338-counting-bits/), [Power of Four](./0342-power-of-four/), [Sum of Two Integers](./0371-sum-of-two-integers/), [Set Mismatch](./0645-set-mismatch/), [Number of Steps to Reduce a Number to Zero](./1342-number-of-steps-to-reduce-a-number-to-zero/)
+- **Bit Manipulation**: [Divide Two Integers](./0029-divide-two-integers/), [Single Number](./0136-single-number/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/), [Counting Bits](./0338-counting-bits/), [Power of Four](./0342-power-of-four/), [Sum of Two Integers](./0371-sum-of-two-integers/), [Set Mismatch](./0645-set-mismatch/), [Number of Steps to Reduce a Number to Zero](./1342-number-of-steps-to-reduce-a-number-to-zero/), [Minimum Bit Flips to Convert Number](./2220-minimum-bit-flips-to-convert-number/)
 - **Boyer–Moore Majority Vote Algorithm**: [Majority Element](./0169-majority-element/), [Majority Element II](./0229-majority-element-ii/)
 - **Boyer–Moore String-Search Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
 - **Bracket Sequences**: [Valid Parentheses](./0020-valid-parentheses/), [Valid Parenthesis String](./0678-valid-parenthesis-string/), [Remove Outermost Parentheses](./1021-remove-outermost-parentheses/), [Maximum Nesting Depth of the Parentheses](./1614-maximum-nesting-depth-of-the-parentheses/)
