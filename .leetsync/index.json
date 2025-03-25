@@ -3348,5 +3348,26 @@
   "tags": [
    "Bit Manipulation"
   ]
+ },
+ "subsets": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1742917631,
+    "submissionId": 1585793775,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "43 MB",
+    "memoryPercentile": 98.3286
+   }
+  },
+  "number": "78",
+  "title": "Subsets",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Backtracking",
+   "Bit Manipulation"
+  ]
  }
 }
