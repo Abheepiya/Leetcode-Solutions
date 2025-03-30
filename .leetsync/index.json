@@ -3369,5 +3369,25 @@
    "Backtracking",
    "Bit Manipulation"
   ]
+ },
+ "smallest-value-of-the-rearranged-number": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1743325127,
+    "submissionId": 1590914085,
+    "runtime": "3 ms",
+    "runtimePercentile": 54.8571,
+    "memory": "40.9 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "2165",
+  "title": "Smallest Value of the Rearranged Number",
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "Sorting"
+  ]
  }
 }
