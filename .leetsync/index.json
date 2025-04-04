@@ -3389,5 +3389,24 @@
    "Math",
    "Sorting"
   ]
+ },
+ "rising-temperature": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1743780511,
+    "submissionId": 1596674418,
+    "runtime": "577 ms",
+    "runtimePercentile": 25.839099999999956,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "197",
+  "title": "Rising Temperature",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }

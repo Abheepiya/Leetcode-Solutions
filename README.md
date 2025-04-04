@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**160 solved**: 89 easy, 65 medium, 6 hard
+**161 solved**: 90 easy, 65 medium, 6 hard
 
 ## Easy
 
@@ -31,6 +31,7 @@
 | 160 | [Intersection of Two Linked Lists](./0160-intersection-of-two-linked-lists/) | java |
 | 169 | [Majority Element](./0169-majority-element/) | java |
 | 182 | [Duplicate Emails](./0182-duplicate-emails/) | mysql |
+| 197 | [Rising Temperature](./0197-rising-temperature/) | mysql |
 | 202 | [Happy Number](./0202-happy-number/) | java |
 | 205 | [Isomorphic Strings](./0205-isomorphic-strings/) | java |
 | 206 | [Reverse Linked List](./0206-reverse-linked-list/) | java |
@@ -197,7 +198,7 @@
 - **Counting**: [Majority Element](./0169-majority-element/), [Majority Element II](./0229-majority-element-ii/), [First Unique Character in a String](./0387-first-unique-character-in-a-string/), [Sort Characters By Frequency](./0451-sort-characters-by-frequency/), [Subarrays with K Different Integers](./0992-subarrays-with-k-different-integers/), [Number of Good Pairs](./1512-number-of-good-pairs/), [Sum of Unique Elements](./1748-sum-of-unique-elements/), [Sum of Beauty of All Substrings](./1781-sum-of-beauty-of-all-substrings/), [Kth Distinct String in an Array](./2053-kth-distinct-string-in-an-array/)
 - **Counting Sort**: [Sort an Array](./0912-sort-an-array/), [Minimum Number of Moves to Seat Everyone](./2037-minimum-number-of-moves-to-seat-everyone/)
 - **Data Stream**: [Kth Largest Element in a Stream](./0703-kth-largest-element-in-a-stream/)
-- **Database**: [Duplicate Emails](./0182-duplicate-emails/), [Find Customer Referee](./0584-find-customer-referee/), [Big Countries](./0595-big-countries/), [Product Sales Analysis I](./1068-product-sales-analysis-i/), [Article Views I](./1148-article-views-i/), [Replace Employee ID With The Unique Identifier](./1378-replace-employee-id-with-the-unique-identifier/), [Customer Who Visited but Did Not Make Any Transactions](./1581-customer-who-visited-but-did-not-make-any-transactions/), [Invalid Tweets](./1683-invalid-tweets/), [Recyclable and Low Fat Products](./1757-recyclable-and-low-fat-products/)
+- **Database**: [Duplicate Emails](./0182-duplicate-emails/), [Rising Temperature](./0197-rising-temperature/), [Find Customer Referee](./0584-find-customer-referee/), [Big Countries](./0595-big-countries/), [Product Sales Analysis I](./1068-product-sales-analysis-i/), [Article Views I](./1148-article-views-i/), [Replace Employee ID With The Unique Identifier](./1378-replace-employee-id-with-the-unique-identifier/), [Customer Who Visited but Did Not Make Any Transactions](./1581-customer-who-visited-but-did-not-make-any-transactions/), [Invalid Tweets](./1683-invalid-tweets/), [Recyclable and Low Fat Products](./1757-recyclable-and-low-fat-products/)
 - **Depth-First Search**: [Binary Tree Inorder Traversal](./0094-binary-tree-inorder-traversal/), [Maximum Depth of Binary Tree](./0104-maximum-depth-of-binary-tree/), [Binary Tree Preorder Traversal](./0144-binary-tree-preorder-traversal/), [Binary Tree Postorder Traversal](./0145-binary-tree-postorder-traversal/)
 - **Design**: [Kth Largest Element in a Stream](./0703-kth-largest-element-in-a-stream/)
 - **Divide and Conquer**: [Median of Two Sorted Arrays](./0004-median-of-two-sorted-arrays/), [Maximum Subarray](./0053-maximum-subarray/), [Sort List](./0148-sort-list/), [Majority Element](./0169-majority-element/), [Search a 2D Matrix II](./0240-search-a-2d-matrix-ii/), [Reverse Pairs](./0493-reverse-pairs/), [Sort an Array](./0912-sort-an-array/)
