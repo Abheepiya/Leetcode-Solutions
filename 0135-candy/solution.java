@@ -3,6 +3,7 @@ class Solution {
         // 2 direction means come from both ends
         // once left to right then right to left
         int n = ratings.length;
+        /*
         int candy[] = new int[n];
         Arrays.fill(candy,1);
         //left only
@@ -17,6 +18,29 @@ class Solution {
         int totalCandy = 0;
         for(int c: candy) totalCandy+=c;
         return totalCandy;
+        */
+        int sum = n; // each gets one candy
+        int i = 1;
+        while(i<n){
+            if(ratings[i] == ratings[i-1]){
+                i++;
+                continue;
+            }
+            int up = 0;
+            while(i<n && ratings[i]>ratings[i-1]){
+                up++;
+                sum+=up;
+                i++;
+            }
+            int down = 0;
+            while(i<n && ratings[i]<ratings[i-1]){
+                down++;
+                sum+=down;
+                i++;
+            }
+            sum-=Math.min(up,down);
+        }
+        return sum;
     }
 }
 /*
