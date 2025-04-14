@@ -3408,5 +3408,25 @@
   "tags": [
    "Database"
   ]
+ },
+ "candy": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1744634180,
+    "submissionId": 1606568628,
+    "runtime": "3 ms",
+    "runtimePercentile": 99.8008,
+    "memory": "45.8 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "135",
+  "title": "Candy",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Greedy"
+  ]
  }
 }
