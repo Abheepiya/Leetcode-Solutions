@@ -3428,5 +3428,27 @@
    "Array",
    "Greedy"
   ]
+ },
+ "lru-cache": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1744911806,
+    "submissionId": 1609766493,
+    "runtime": "41 ms",
+    "runtimePercentile": 6.7079,
+    "memory": "112.9 MB",
+    "memoryPercentile": 6.216499999999962
+   }
+  },
+  "number": "146",
+  "title": "LRU Cache",
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "Linked List",
+   "Design",
+   "Doubly-Linked List"
+  ]
  }
 }
