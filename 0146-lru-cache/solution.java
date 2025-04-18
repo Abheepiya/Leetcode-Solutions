@@ -60,8 +60,7 @@
 class Node {
     int key, value;
     Node prev, next;
-
-    public Node(int key, int value) {
+    public Node(int key, int value){
         this.key = key;
         this.value = value;
     }
@@ -69,55 +68,56 @@ class Node {
 
 class LRUCache {
     private HashMap<Integer, Node> cache;
-    private Node head, tail;
     private int capacity;
+    Node head,tail;
 
     public LRUCache(int capacity) {
         this.capacity = capacity;
         cache = new HashMap<>();
 
         // Dummy head and tail
-        head = new Node(-1, -1);
-        tail = new Node(-1, -1);
-
+        head = new Node(-1,-1);
+        tail = new Node(-1,-1);
         head.next = tail;
         tail.prev = head;
     }
 
     public int get(int key) {
-        if (!cache.containsKey(key)) return -1;
-
-        Node node = cache.get(key);
-        removeNode(node);
-        addHead(node);
-        return node.value;
+        //already present
+        if(cache.containsKey(key)){
+            Node node = cache.get(key);
+            removeNode(node);
+            addHead(node);
+            return node.value;
+        }
+        return -1;
     }
 
     public void put(int key, int value) {
-        if (cache.containsKey(key)) {
-            Node existing = cache.get(key);
-            existing.value = value;
-
-            removeNode(existing);
-            addHead(existing);
-        } else {
-            if (cache.size() == capacity) {
-                Node lru = tail.prev;
-                removeNode(lru);
-                cache.remove(lru.key);
+      // if already present change the value
+        if(cache.containsKey(key)){
+            Node tempNode = cache.get(key);
+            removeNode(tempNode);
+            tempNode.value = value;
+            addHead(tempNode);
+        }
+        else {
+            if(capacity == cache.size()){
+                cache.remove(tail.prev.key);
+                removeNode(tail.prev); // last one is dummy
             }
-            Node newNode = new Node(key, value);
+            Node newNode = new Node(key,value);
             addHead(newNode);
-            cache.put(key, newNode);
+            cache.put(key,newNode);
         }
     }
 
     private void addHead(Node node) {
-        node.next = head.next;
-        head.next.prev = node;
+       node.next = head.next;
+       head.next.prev = node;
 
-        head.next = node;
-        node.prev = head;
+       head.next = node;
+       node.prev = head;
     }
 
     private void removeNode(Node node) {
