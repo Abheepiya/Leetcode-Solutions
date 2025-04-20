@@ -3450,5 +3450,24 @@
    "Design",
    "Doubly-Linked List"
   ]
+ },
+ "insert-interval": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1745152869,
+    "submissionId": 1612510499,
+    "runtime": "1 ms",
+    "runtimePercentile": 99.771,
+    "memory": "45.1 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "57",
+  "title": "Insert Interval",
+  "difficulty": "Medium",
+  "tags": [
+   "Array"
+  ]
  }
 }
