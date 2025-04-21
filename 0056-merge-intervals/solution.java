@@ -43,10 +43,11 @@ class Solution {
         // return result;
 
         if (intervals.length == 1) return intervals;
-
         List<int[]> result = new ArrayList<>();
-        Arrays.sort(intervals, Comparator.comparingInt(i -> i[0]));
 
+        Arrays.sort(intervals, (a,b) -> a[0]-b[0]);
+        /*
+        Arrays.sort(intervals, Comparator.comparingInt(i -> i[0]));
         int[] newInterval = intervals[0];  // Reference the first interval
         result.add(newInterval);  // Add the first interval to the result list
 
@@ -60,7 +61,20 @@ class Solution {
                 result.add(newInterval);  // Add the new interval to the result list
             }
         }
-
+        */
+        int start = intervals[0][0];
+        int end = intervals[0][1];
+        for(int i=1;i<intervals.length;i++){
+            if(intervals[i][0]<=end){
+                end = Math.max(end,intervals[i][1]);
+            }
+            else{
+                result.add(new int[]{start,end});
+                start = intervals[i][0];
+                end = intervals[i][1];
+            }
+        }
+        result.add(new int[]{start,end});
         return result.toArray(new int[result.size()][]);
     }
 }

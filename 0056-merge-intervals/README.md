@@ -4,7 +4,7 @@
 
 | Solution | Runtime | Memory | Solved |
 |---|---|---|---|
-| [java](./solution.java) | 10 ms (beats 21.9%) | 46.3 MB (beats 100.0%) | 2024-07-22 |
+| [java](./solution.java) | 7 ms (beats 99.1%) | 46.5 MB (beats 100.0%) | 2025-04-21 |
 
 ## Problem
 
@@ -44,3 +44,7 @@
 	<li><code>0 &lt;= start<sub>i</sub> &lt;= end<sub>i</sub> &lt;= 10<sup>4</sup></code></li>
 </ul>
 
+
+---
+
+_Problem statements belong to LeetCode and are included for personal reference. Solutions are my own. This repository is not affiliated with LeetCode._
