@@ -3469,5 +3469,27 @@
   "tags": [
    "Array"
   ]
+ },
+ "non-overlapping-intervals": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1745333030,
+    "submissionId": 1614708237,
+    "runtime": "47 ms",
+    "runtimePercentile": 72.08580000000003,
+    "memory": "73.2 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "435",
+  "title": "Non-overlapping Intervals",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Greedy",
+   "Sorting"
+  ]
  }
 }
