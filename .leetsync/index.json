@@ -3491,5 +3491,30 @@
    "Greedy",
    "Sorting"
   ]
+ },
+ "count-primes": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1745428014,
+    "submissionId": 1615870260,
+    "runtime": "100 ms",
+    "runtimePercentile": 86.86020000000009,
+    "memory": "49.1 MB",
+    "memoryPercentile": 95.45210000000013
+   }
+  },
+  "number": "204",
+  "title": "Count Primes",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Enumeration",
+   "Number Theory",
+   "Primality Test",
+   "Sieve Theory",
+   "Prime Number Sieve"
+  ]
  }
 }
