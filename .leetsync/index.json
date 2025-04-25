@@ -3516,5 +3516,27 @@
    "Sieve Theory",
    "Prime Number Sieve"
   ]
+ },
+ "add-binary": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1745578662,
+    "submissionId": 1617507898,
+    "runtime": "1 ms",
+    "runtimePercentile": 100,
+    "memory": "42.4 MB",
+    "memoryPercentile": 98.89400000000002
+   }
+  },
+  "number": "67",
+  "title": "Add Binary",
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "String",
+   "Bit Manipulation",
+   "Simulation"
+  ]
  }
 }
