@@ -3538,5 +3538,25 @@
    "Bit Manipulation",
    "Simulation"
   ]
+ },
+ "powx-n": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1745682000,
+    "submissionId": 1618523947,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "43.4 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "50",
+  "title": "Pow(x, n)",
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "Recursion"
+  ]
  }
 }

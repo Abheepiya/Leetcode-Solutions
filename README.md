@@ -1,6 +1,6 @@
 # LeetCode solutions
 
-**167 solved**: 90 easy, 70 medium, 7 hard
+**168 solved**: 90 easy, 71 medium, 7 hard
 
 ## Easy
 
@@ -115,6 +115,7 @@
 | 34 | [Find First and Last Position of Element in Sorted Array](./0034-find-first-and-last-position-of-element-in-sorted-array/) | java |
 | 45 | [Jump Game II](./0045-jump-game-ii/) | java |
 | 48 | [Rotate Image](./0048-rotate-image/) | java |
+| 50 | [Pow(x, n)](./0050-powx-n/) | java |
 | 53 | [Maximum Subarray](./0053-maximum-subarray/) | java |
 | 54 | [Spiral Matrix](./0054-spiral-matrix/) | java |
 | 55 | [Jump Game](./0055-jump-game/) | java |
@@ -221,7 +222,7 @@
 - **Knuth–Morris–Pratt Algorithm**: [Find the Index of the First Occurrence in a String](./0028-find-the-index-of-the-first-occurrence-in-a-string/)
 - **Linked List**: [Add Two Numbers](./0002-add-two-numbers/), [Remove Nth Node From End of List](./0019-remove-nth-node-from-end-of-list/), [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/), [Rotate List](./0061-rotate-list/), [Linked List Cycle](./0141-linked-list-cycle/), [Linked List Cycle II](./0142-linked-list-cycle-ii/), [LRU Cache](./0146-lru-cache/), [Sort List](./0148-sort-list/), [Intersection of Two Linked Lists](./0160-intersection-of-two-linked-lists/), [Reverse Linked List](./0206-reverse-linked-list/), [Palindrome Linked List](./0234-palindrome-linked-list/), [Delete Node in a Linked List](./0237-delete-node-in-a-linked-list/), [Odd Even Linked List](./0328-odd-even-linked-list/), [Middle of the Linked List](./0876-middle-of-the-linked-list/), [Delete the Middle Node of a Linked List](./2095-delete-the-middle-node-of-a-linked-list/)
 - **Manacher**: [Longest Palindromic Substring](./0005-longest-palindromic-substring/)
-- **Math**: [Add Two Numbers](./0002-add-two-numbers/), [Reverse Integer](./0007-reverse-integer/), [Palindrome Number](./0009-palindrome-number/), [Roman to Integer](./0013-roman-to-integer/), [Divide Two Integers](./0029-divide-two-integers/), [Rotate Image](./0048-rotate-image/), [Add Binary](./0067-add-binary/), [Sqrt(x)](./0069-sqrtx/), [Rotate Array](./0189-rotate-array/), [Happy Number](./0202-happy-number/), [Count Primes](./0204-count-primes/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/), [Power of Four](./0342-power-of-four/), [Valid Perfect Square](./0367-valid-perfect-square/), [Sum of Two Integers](./0371-sum-of-two-integers/), [Perfect Number](./0507-perfect-number/), [Fibonacci Number](./0509-fibonacci-number/), [Count Number of Nice Subarrays](./1248-count-number-of-nice-subarrays/), [Subtract the Product and Sum of Digits of an Integer](./1281-subtract-the-product-and-sum-of-digits-of-an-integer/), [Number of Steps to Reduce a Number to Zero](./1342-number-of-steps-to-reduce-a-number-to-zero/), [Number of Good Pairs](./1512-number-of-good-pairs/), [Count Odd Numbers in an Interval Range](./1523-count-odd-numbers-in-an-interval-range/), [Largest Odd Number in String](./1903-largest-odd-number-in-string/), [Smallest Value of the Rearranged Number](./2165-smallest-value-of-the-rearranged-number/), [Convert the Temperature](./2469-convert-the-temperature/), [Sum Multiples](./2652-sum-multiples/), [Find if Digit Game Can Be Won](./3232-find-if-digit-game-can-be-won/)
+- **Math**: [Add Two Numbers](./0002-add-two-numbers/), [Reverse Integer](./0007-reverse-integer/), [Palindrome Number](./0009-palindrome-number/), [Roman to Integer](./0013-roman-to-integer/), [Divide Two Integers](./0029-divide-two-integers/), [Rotate Image](./0048-rotate-image/), [Pow(x, n)](./0050-powx-n/), [Add Binary](./0067-add-binary/), [Sqrt(x)](./0069-sqrtx/), [Rotate Array](./0189-rotate-array/), [Happy Number](./0202-happy-number/), [Count Primes](./0204-count-primes/), [Power of Two](./0231-power-of-two/), [Missing Number](./0268-missing-number/), [Power of Four](./0342-power-of-four/), [Valid Perfect Square](./0367-valid-perfect-square/), [Sum of Two Integers](./0371-sum-of-two-integers/), [Perfect Number](./0507-perfect-number/), [Fibonacci Number](./0509-fibonacci-number/), [Count Number of Nice Subarrays](./1248-count-number-of-nice-subarrays/), [Subtract the Product and Sum of Digits of an Integer](./1281-subtract-the-product-and-sum-of-digits-of-an-integer/), [Number of Steps to Reduce a Number to Zero](./1342-number-of-steps-to-reduce-a-number-to-zero/), [Number of Good Pairs](./1512-number-of-good-pairs/), [Count Odd Numbers in an Interval Range](./1523-count-odd-numbers-in-an-interval-range/), [Largest Odd Number in String](./1903-largest-odd-number-in-string/), [Smallest Value of the Rearranged Number](./2165-smallest-value-of-the-rearranged-number/), [Convert the Temperature](./2469-convert-the-temperature/), [Sum Multiples](./2652-sum-multiples/), [Find if Digit Game Can Be Won](./3232-find-if-digit-game-can-be-won/)
 - **Matrix**: [Rotate Image](./0048-rotate-image/), [Spiral Matrix](./0054-spiral-matrix/), [Set Matrix Zeroes](./0073-set-matrix-zeroes/), [Search a 2D Matrix](./0074-search-a-2d-matrix/), [Search a 2D Matrix II](./0240-search-a-2d-matrix-ii/), [Find a Peak Element II](./1901-find-a-peak-element-ii/)
 - **Memoization**: [Fibonacci Number](./0509-fibonacci-number/)
 - **Merge Sort**: [Sort List](./0148-sort-list/), [Reverse Pairs](./0493-reverse-pairs/), [Sort an Array](./0912-sort-an-array/)
@@ -235,7 +236,7 @@
 - **Queue**: [First Unique Character in a String](./0387-first-unique-character-in-a-string/)
 - **Quicksort**: [Merge Intervals](./0056-merge-intervals/), [Sort Colors](./0075-sort-colors/), [Assign Cookies](./0455-assign-cookies/)
 - **Radix Sort**: [Sort an Array](./0912-sort-an-array/)
-- **Recursion**: [Add Two Numbers](./0002-add-two-numbers/), [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/), [Reverse Linked List](./0206-reverse-linked-list/), [Power of Two](./0231-power-of-two/), [Palindrome Linked List](./0234-palindrome-linked-list/), [Power of Four](./0342-power-of-four/), [Fibonacci Number](./0509-fibonacci-number/)
+- **Recursion**: [Add Two Numbers](./0002-add-two-numbers/), [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/), [Pow(x, n)](./0050-powx-n/), [Reverse Linked List](./0206-reverse-linked-list/), [Power of Two](./0231-power-of-two/), [Palindrome Linked List](./0234-palindrome-linked-list/), [Power of Four](./0342-power-of-four/), [Fibonacci Number](./0509-fibonacci-number/)
 - **Segment Tree**: [Reverse Pairs](./0493-reverse-pairs/)
 - **Sieve Theory**: [Count Primes](./0204-count-primes/)
 - **Simulation**: [Spiral Matrix](./0054-spiral-matrix/), [Add Binary](./0067-add-binary/), [Rearrange Array Elements by Sign](./2149-rearrange-array-elements-by-sign/), [Minimum Number Game](./2974-minimum-number-game/)
