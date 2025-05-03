@@ -3579,5 +3579,26 @@
    "Design",
    "Queue"
   ]
+ },
+ "implement-queue-using-stacks": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1746272105,
+    "submissionId": 1624350440,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "41.5 MB",
+    "memoryPercentile": 98.6806
+   }
+  },
+  "number": "232",
+  "title": "Implement Queue using Stacks",
+  "difficulty": "Easy",
+  "tags": [
+   "Stack",
+   "Design",
+   "Queue"
+  ]
  }
 }
