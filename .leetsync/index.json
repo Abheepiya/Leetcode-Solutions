@@ -3558,5 +3558,26 @@
    "Math",
    "Recursion"
   ]
+ },
+ "implement-stack-using-queues": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1746267820,
+    "submissionId": 1624306720,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "41.4 MB",
+    "memoryPercentile": 99.85260000000001
+   }
+  },
+  "number": "225",
+  "title": "Implement Stack using Queues",
+  "difficulty": "Easy",
+  "tags": [
+   "Stack",
+   "Design",
+   "Queue"
+  ]
  }
 }
