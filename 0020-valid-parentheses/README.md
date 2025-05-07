@@ -4,7 +4,7 @@
 
 | Solution | Runtime | Memory | Solved |
 |---|---|---|---|
-| [java](./solution.java) | 3 ms (beats 95.7%) | 41.9 MB (beats 99.7%) | 2024-12-08 |
+| [java](./solution.java) | 2 ms (beats 97.5%) | 42 MB (beats 99.4%) | 2025-05-07 |
 
 ## Problem
 
@@ -67,3 +67,7 @@
 	<li><code>s</code> consists of parentheses only <code>&#39;()[]{}&#39;</code>.</li>
 </ul>
 
+
+---
+
+_Problem statements belong to LeetCode and are included for personal reference. Solutions are my own. This repository is not affiliated with LeetCode._
