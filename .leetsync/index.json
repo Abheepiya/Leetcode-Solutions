@@ -3620,5 +3620,26 @@
    "Stack",
    "Design"
   ]
+ },
+ "next-greater-element-ii": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1747553508,
+    "submissionId": 1637093096,
+    "runtime": "17 ms",
+    "runtimePercentile": 26.310000000000002,
+    "memory": "46.5 MB",
+    "memoryPercentile": 99.21390000000001
+   }
+  },
+  "number": "503",
+  "title": "Next Greater Element II",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Stack",
+   "Monotonic Stack"
+  ]
  }
 }
