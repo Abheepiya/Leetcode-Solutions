@@ -3641,5 +3641,28 @@
    "Stack",
    "Monotonic Stack"
   ]
+ },
+ "trapping-rain-water": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1748884771,
+    "submissionId": 1651928186,
+    "runtime": "1 ms",
+    "runtimePercentile": 99.8066,
+    "memory": "46.1 MB",
+    "memoryPercentile": 99.90340000000003
+   }
+  },
+  "number": "42",
+  "title": "Trapping Rain Water",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Dynamic Programming",
+   "Stack",
+   "Monotonic Stack"
+  ]
  }
 }
