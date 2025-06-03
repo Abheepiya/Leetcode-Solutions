@@ -44,11 +44,40 @@ class Solution {
             water+=Math.min(left,right) - height[i];
         }
         */
+        /*
         int left[] = maxTillthatIndexLeft(height);
         int right[] = maxTillthatIndexRight(height);
         for(int i=1;i<height.length;i++){
             if (left[i]>height[i] && right[i]>height[i])
             water+=Math.min(left[i],right[i]) - height[i];
+        }
+        */
+        int leftMax = height[0];
+        int rightMax = height[height.length-1];
+
+        int left = 0;
+        int right = height.length-1;
+
+        while(left<right){
+            // which is smaller make it count
+           if(height[left]<height[right]){
+                // if the current height is smaller than prev maxleft
+                if(height[left]<=leftMax){
+                    water+=leftMax-height[left];
+                }
+                else {
+                    leftMax = height[left];
+                }
+                left++;
+            }
+            else {
+                if(height[right]<=rightMax){
+                    water+=rightMax-height[right];
+                } else {
+                    rightMax = height[right];
+                }
+                right--;
+            }
         }
         return water;
     }
