@@ -3664,5 +3664,27 @@
    "Stack",
    "Monotonic Stack"
   ]
+ },
+ "sum-of-subarray-minimums": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1749228401,
+    "submissionId": 1655857632,
+    "runtime": "64 ms",
+    "runtimePercentile": 83.67610000000006,
+    "memory": "52.5 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "907",
+  "title": "Sum of Subarray Minimums",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Stack",
+   "Monotonic Stack"
+  ]
  }
 }
