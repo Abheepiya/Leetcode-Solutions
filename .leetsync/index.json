@@ -3686,5 +3686,24 @@
    "Stack",
    "Monotonic Stack"
   ]
+ },
+ "average-time-of-process-per-machine": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1749394585,
+    "submissionId": 1657753892,
+    "runtime": "259 ms",
+    "runtimePercentile": 38.583499999999994,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1661",
+  "title": "Average Time of Process per Machine",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
