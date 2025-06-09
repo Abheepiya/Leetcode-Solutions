@@ -3726,5 +3726,24 @@
    "Stack",
    "Simulation"
   ]
+ },
+ "employee-bonus": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1749465134,
+    "submissionId": 1658527459,
+    "runtime": "975 ms",
+    "runtimePercentile": 49.90469999999999,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "577",
+  "title": "Employee Bonus",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
