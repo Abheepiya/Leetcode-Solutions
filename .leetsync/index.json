@@ -3705,5 +3705,26 @@
   "tags": [
    "Database"
   ]
+ },
+ "asteroid-collision": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1749456317,
+    "submissionId": 1658412054,
+    "runtime": "8 ms",
+    "runtimePercentile": 7.824899999999996,
+    "memory": "45 MB",
+    "memoryPercentile": 99.9885
+   }
+  },
+  "number": "735",
+  "title": "Asteroid Collision",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Stack",
+   "Simulation"
+  ]
  }
 }
