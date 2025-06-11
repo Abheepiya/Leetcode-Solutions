@@ -3745,5 +3745,26 @@
   "tags": [
    "Database"
   ]
+ },
+ "sum-of-subarray-ranges": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1749649230,
+    "submissionId": 1660865520,
+    "runtime": "15 ms",
+    "runtimePercentile": 84.4448,
+    "memory": "44.5 MB",
+    "memoryPercentile": 99.98799999999999
+   }
+  },
+  "number": "2104",
+  "title": "Sum of Subarray Ranges",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Stack",
+   "Monotonic Stack"
+  ]
  }
 }
