@@ -3766,5 +3766,24 @@
    "Stack",
    "Monotonic Stack"
   ]
+ },
+ "students-and-examinations": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1749661742,
+    "submissionId": 1661059469,
+    "runtime": "792 ms",
+    "runtimePercentile": 88.06780000000015,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1280",
+  "title": "Students and Examinations",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
