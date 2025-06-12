@@ -3785,5 +3785,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "managers-with-at-least-5-direct-reports": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1749735612,
+    "submissionId": 1661952886,
+    "runtime": "346 ms",
+    "runtimePercentile": 50.180800000000005,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "570",
+  "title": "Managers with at Least 5 Direct Reports",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
