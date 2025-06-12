@@ -17,7 +17,6 @@ class Solution {
             st.push(i);
         }
 
-        // long mod = 1_000_000_007;
         for(int i=0;i<nums.length;i++){
             long count =(long) left[i] * right[i] * nums[i];
             sum = (long) sum+count;
@@ -42,7 +41,6 @@ class Solution {
             st.push(i);
         }
 
-        // long mod = 1_000_000_007;
         for(int i=0;i<nums.length;i++){
             long count =(long) left[i] * right[i] * nums[i];
             sum = (long) sum+count;
@@ -50,12 +48,8 @@ class Solution {
         return sum;
     }
     public long subArrayRanges(int[] nums) {
-       
-        // long mod = 1_000_000_007;
         long largest = sumLargest(nums);
         long smallest= sumSmallest(nums);
-        System.out.print(smallest+" "+largest);
-        // return (largest - smallest + mod) % mod;
         return largest-smallest;
     }
 }
