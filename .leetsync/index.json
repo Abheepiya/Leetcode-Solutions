@@ -3750,12 +3750,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1749649230,
-    "submissionId": 1660865520,
-    "runtime": "15 ms",
-    "runtimePercentile": 84.4448,
-    "memory": "44.5 MB",
-    "memoryPercentile": 99.98799999999999
+    "timestamp": 1749721069,
+    "submissionId": 1661757806,
+    "runtime": "34 ms",
+    "runtimePercentile": 7.590099999999991,
+    "memory": "45.1 MB",
+    "memoryPercentile": 99.82839999999997
    }
   },
   "number": "2104",
