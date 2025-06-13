@@ -3804,5 +3804,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "confirmation-rate": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1749834193,
+    "submissionId": 1663141005,
+    "runtime": "839 ms",
+    "runtimePercentile": 27.201800000000063,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1934",
+  "title": "Confirmation Rate",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
