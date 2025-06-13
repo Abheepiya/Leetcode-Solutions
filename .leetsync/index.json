@@ -3809,10 +3809,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1749834193,
-    "submissionId": 1663141005,
-    "runtime": "839 ms",
-    "runtimePercentile": 27.201800000000063,
+    "timestamp": 1749834434,
+    "submissionId": 1663144855,
+    "runtime": "1781 ms",
+    "runtimePercentile": 5.011100000000061,
     "memory": "0B",
     "memoryPercentile": 100
    }
