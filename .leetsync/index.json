@@ -3823,5 +3823,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "not-boring-movies": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1749909771,
+    "submissionId": 1663909731,
+    "runtime": "267 ms",
+    "runtimePercentile": 50.28620000000003,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "620",
+  "title": "Not Boring Movies",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
