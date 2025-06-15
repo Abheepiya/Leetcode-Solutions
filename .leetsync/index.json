@@ -3847,10 +3847,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1750009292,
-    "submissionId": 1665202909,
-    "runtime": "584 ms",
-    "runtimePercentile": 36.61510000000004,
+    "timestamp": 1750009403,
+    "submissionId": 1665204754,
+    "runtime": "494 ms",
+    "runtimePercentile": 60.40710000000002,
     "memory": "0B",
     "memoryPercentile": 100
    }
