@@ -3842,5 +3842,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "project-employees-i": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1750009292,
+    "submissionId": 1665202909,
+    "runtime": "584 ms",
+    "runtimePercentile": 36.61510000000004,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1075",
+  "title": "Project Employees I",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
