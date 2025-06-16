@@ -3861,5 +3861,26 @@
   "tags": [
    "Database"
   ]
+ },
+ "removing-stars-from-a-string": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1750088971,
+    "submissionId": 1666198079,
+    "runtime": "91 ms",
+    "runtimePercentile": 21.986999999999984,
+    "memory": "46.3 MB",
+    "memoryPercentile": 99.66650000000001
+   }
+  },
+  "number": "2390",
+  "title": "Removing Stars From a String",
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Stack",
+   "Simulation"
+  ]
  }
 }
