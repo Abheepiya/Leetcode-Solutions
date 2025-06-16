@@ -3882,5 +3882,24 @@
    "Stack",
    "Simulation"
   ]
+ },
+ "average-selling-price": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1750093508,
+    "submissionId": 1666283032,
+    "runtime": "796 ms",
+    "runtimePercentile": 55.45299999999988,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1251",
+  "title": "Average Selling Price",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
