@@ -3887,10 +3887,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1750093508,
-    "submissionId": 1666283032,
-    "runtime": "796 ms",
-    "runtimePercentile": 55.45299999999988,
+    "timestamp": 1750093541,
+    "submissionId": 1666283709,
+    "runtime": "749 ms",
+    "runtimePercentile": 66.1189999999999,
     "memory": "0B",
     "memoryPercentile": 100
    }
