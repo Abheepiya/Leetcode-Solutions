@@ -3901,5 +3901,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "percentage-of-users-attended-a-contest": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1750174590,
+    "submissionId": 1667310617,
+    "runtime": "1052 ms",
+    "runtimePercentile": 46.139000000000074,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1633",
+  "title": "Percentage of Users Attended a Contest",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
