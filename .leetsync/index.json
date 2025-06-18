@@ -3920,5 +3920,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "queries-quality-and-percentage": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1750269117,
+    "submissionId": 1668590308,
+    "runtime": "383 ms",
+    "runtimePercentile": 50.47650000000006,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1211",
+  "title": "Queries Quality and Percentage",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
