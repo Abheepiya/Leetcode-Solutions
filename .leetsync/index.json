@@ -3939,5 +3939,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "monthly-transactions-i": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1750341902,
+    "submissionId": 1669480984,
+    "runtime": "1401 ms",
+    "runtimePercentile": 5.008599999999996,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1193",
+  "title": "Monthly Transactions I",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
