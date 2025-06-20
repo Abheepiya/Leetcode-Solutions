@@ -3958,5 +3958,27 @@
   "tags": [
    "Database"
   ]
+ },
+ "remove-k-digits": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1750398255,
+    "submissionId": 1670152128,
+    "runtime": "9 ms",
+    "runtimePercentile": 91.69840000000002,
+    "memory": "45.2 MB",
+    "memoryPercentile": 99.61970000000001
+   }
+  },
+  "number": "402",
+  "title": "Remove K Digits",
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Stack",
+   "Greedy",
+   "Monotonic Stack"
+  ]
  }
 }
