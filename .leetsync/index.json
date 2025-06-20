@@ -3980,5 +3980,24 @@
    "Greedy",
    "Monotonic Stack"
   ]
+ },
+ "immediate-food-delivery-ii": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1750401704,
+    "submissionId": 1670213251,
+    "runtime": "616 ms",
+    "runtimePercentile": 60.979299999999974,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1174",
+  "title": "Immediate Food Delivery II",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
