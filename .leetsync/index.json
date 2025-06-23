@@ -4018,5 +4018,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "number-of-unique-subjects-taught-by-each-teacher": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1750668076,
+    "submissionId": 1673509772,
+    "runtime": "462 ms",
+    "runtimePercentile": 81.73050000000002,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "2356",
+  "title": "Number of Unique Subjects Taught by Each Teacher",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
