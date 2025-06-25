@@ -4056,5 +4056,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "find-followers-count": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1750872092,
+    "submissionId": 1676323412,
+    "runtime": "705 ms",
+    "runtimePercentile": 25.09670000000005,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1729",
+  "title": "Find Followers Count",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
