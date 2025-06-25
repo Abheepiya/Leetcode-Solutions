@@ -4061,10 +4061,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1750872092,
-    "submissionId": 1676323412,
-    "runtime": "705 ms",
-    "runtimePercentile": 25.09670000000005,
+    "timestamp": 1750872552,
+    "submissionId": 1676332672,
+    "runtime": "540 ms",
+    "runtimePercentile": 53.834300000000056,
     "memory": "0B",
     "memoryPercentile": 100
    }

@@ -1,5 +1,5 @@
-# FOLLOWER FOR EACH USER
-SELECT user_id, COUNT(*) AS followers_count
+# FOLLOWER FOR EACH USER (COUNT(*) -> counts NULL)
+SELECT user_id, COUNT(follower_id) AS followers_count
 FROM Followers
 GROUP BY user_id
 ORDER BY user_id ASC;
