@@ -4037,5 +4037,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "classes-with-at-least-5-students": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1750871705,
+    "submissionId": 1676315775,
+    "runtime": "339 ms",
+    "runtimePercentile": 41.83179999999994,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "596",
+  "title": "Classes With at Least 5 Students",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
