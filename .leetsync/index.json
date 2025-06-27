@@ -4075,5 +4075,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "biggest-single-number": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1751020664,
+    "submissionId": 1678199749,
+    "runtime": "425 ms",
+    "runtimePercentile": 47.854799999999976,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "619",
+  "title": "Biggest Single Number",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
