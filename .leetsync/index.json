@@ -4094,5 +4094,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "user-activity-for-the-past-30-days-i": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1751115514,
+    "submissionId": 1679304489,
+    "runtime": "465 ms",
+    "runtimePercentile": 73.72119999999983,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1141",
+  "title": "User Activity for the Past 30 Days I",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
