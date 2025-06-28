@@ -4099,10 +4099,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1751115514,
-    "submissionId": 1679304489,
-    "runtime": "465 ms",
-    "runtimePercentile": 73.72119999999983,
+    "timestamp": 1751115787,
+    "submissionId": 1679308020,
+    "runtime": "455 ms",
+    "runtimePercentile": 79.07089999999982,
     "memory": "0B",
     "memoryPercentile": 100
    }
