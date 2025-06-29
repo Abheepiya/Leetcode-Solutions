@@ -4118,10 +4118,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1751195051,
-    "submissionId": 1680275572,
-    "runtime": "735 ms",
-    "runtimePercentile": 57.69250000000003,
+    "timestamp": 1751195384,
+    "submissionId": 1680280063,
+    "runtime": "887 ms",
+    "runtimePercentile": 23.33029999999998,
     "memory": "0B",
     "memoryPercentile": 100
    }

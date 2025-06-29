@@ -5,11 +5,16 @@
 
 # A product may have multiple sales entries in the same year. Note that the per-unit price.
 
-SELECT product_id, year AS first_year, quantity, price
-FROM Sales 
-WHERE (product_id, year) IN (
+SELECT s.product_id, s.year AS first_year, s.quantity, s.price
+FROM Sales s
+JOIN (
     SELECT product_id, MIN(year) AS first_year
     FROM Sales
     GROUP BY product_id
-);
+) AS t ON t.product_id =  s.product_id AND t.first_year = s.year;
+-- WHERE (product_id, year) IN (
+--     SELECT product_id, MIN(year) AS first_year
+--     FROM Sales
+--     GROUP BY product_id
+-- );
 
