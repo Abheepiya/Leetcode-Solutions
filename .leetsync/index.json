@@ -4113,5 +4113,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "product-sales-analysis-iii": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1751195051,
+    "submissionId": 1680275572,
+    "runtime": "735 ms",
+    "runtimePercentile": 57.69250000000003,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1070",
+  "title": "Product Sales Analysis III",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
