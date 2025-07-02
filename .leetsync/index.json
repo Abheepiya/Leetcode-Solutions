@@ -4132,5 +4132,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "the-number-of-employees-which-report-to-each-employee": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1751461341,
+    "submissionId": 1683862858,
+    "runtime": "637 ms",
+    "runtimePercentile": 53.824000000000034,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1731",
+  "title": "The Number of Employees Which Report to Each Employee",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
