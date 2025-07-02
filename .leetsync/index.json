@@ -2497,12 +2497,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1735896642,
-    "submissionId": 1496088011,
+    "timestamp": 1751457457,
+    "submissionId": 1683807038,
     "runtime": "1 ms",
     "runtimePercentile": 100,
-    "memory": "42.8 MB",
-    "memoryPercentile": 95.62980000000003
+    "memory": "42.6 MB",
+    "memoryPercentile": 99.17240000000002
    }
   },
   "number": "8",

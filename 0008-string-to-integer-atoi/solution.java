@@ -67,6 +67,7 @@
 
 // The requirements don't cover this scenario "Ignore leading zeroes until you get a number but if you get a character next that isn't a number then return zero." This is a frustrating puzzle trying to guess how to interpret the requirements.
 
+/*
 class Solution {
     public int myAtoi(String s) {
         int isNegative = -1;
@@ -104,3 +105,66 @@ class Solution {
         return isNegative == 1 ? -result : result;
     }
 }
+*/
+
+
+class Solution {
+    public int myAtoi(String s) {
+        int i = 0;
+        boolean isNeg = false;
+        long res = 0;
+        // first ignore all leading white spaces (when the ds is empty)
+        while(i<s.length() && s.charAt(i) == ' '){
+            i++;
+        }
+
+        if(i == s.length()) return 0;
+
+        // find the sign if no sign direct number then its positive
+        if(s.charAt(i) == '-') {
+            isNeg = true;
+            i++;
+        } else if (s.charAt(i) == '+') i++;
+
+        // skip leading zeros (when the ds is empty)
+        while(i<s.length() && s.charAt(i) == '0') i++;
+
+        // convert the char to the int and put it inside the ds
+        // do this until end is reached or isDigit returns false
+        while(i<s.length() && Character.isDigit(s.charAt(i))){
+            int digit = s.charAt(i) - '0';
+            if(res > (Integer.MAX_VALUE - digit) / 10){
+                return isNeg? Integer.MIN_VALUE: Integer.MAX_VALUE;
+            }
+            res = res * 10 + digit;
+            i++;
+        }
+
+        // if integer is out of range (so we need to store in the num only as ds) [-231, 231 - 1] round it to remain in range
+        // return the result
+        return isNeg? (int) -res : (int) res;
+    }
+}
+
+
+ /*
+  // ArrayList<Integer> ar = new ArrayList<>();
+   // ar.add(s.charAt(i)  - '0');
+        int res = 0;
+        if(ar.size() == 32){
+            if(isNeg) res = Integer.MIN_VALUE;
+            else res = Integer.MAX_VALUE;
+        }
+        else {
+            for(int digit:ar){
+                res = res*10 + digit;
+            }
+            if(isNeg) res = -res;
+        }
+*/
+
+// Overflow check : result * 10 + val <= Integer.MAX_VALUE
+//             if (result > (Integer.MAX_VALUE - val) / 10) {
+//                 return isNegative == 1 ? Integer.MIN_VALUE : Integer.MAX_VALUE;
+//             }
+            
