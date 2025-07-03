@@ -4151,5 +4151,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "customers-who-bought-all-products": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1751559491,
+    "submissionId": 1685234835,
+    "runtime": "798 ms",
+    "runtimePercentile": 15.009599999999848,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1045",
+  "title": "Customers Who Bought All Products",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
