@@ -4170,5 +4170,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "primary-department-for-each-employee": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1751639081,
+    "submissionId": 1686235242,
+    "runtime": "1095 ms",
+    "runtimePercentile": 5.004399999999955,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1789",
+  "title": "Primary Department for Each Employee",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
