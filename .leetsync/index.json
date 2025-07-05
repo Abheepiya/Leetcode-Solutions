@@ -4189,5 +4189,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "triangle-judgement": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1751711153,
+    "submissionId": 1687095645,
+    "runtime": "261 ms",
+    "runtimePercentile": 63.82689999999999,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "610",
+  "title": "Triangle Judgement",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
