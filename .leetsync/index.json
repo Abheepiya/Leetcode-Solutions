@@ -4194,10 +4194,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1751711153,
-    "submissionId": 1687095645,
-    "runtime": "261 ms",
-    "runtimePercentile": 63.82689999999999,
+    "timestamp": 1751711400,
+    "submissionId": 1687099458,
+    "runtime": "294 ms",
+    "runtimePercentile": 43.94809999999997,
     "memory": "0B",
     "memoryPercentile": 100
    }
