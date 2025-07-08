@@ -4213,10 +4213,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1751961643,
-    "submissionId": 1690512068,
-    "runtime": "620 ms",
-    "runtimePercentile": 37.241799999999984,
+    "timestamp": 1751961962,
+    "submissionId": 1690516562,
+    "runtime": "541 ms",
+    "runtimePercentile": 51.32400000000003,
     "memory": "0B",
     "memoryPercentile": 100
    }
