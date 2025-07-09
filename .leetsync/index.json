@@ -4227,5 +4227,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "employees-whose-manager-left-the-company": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1752074587,
+    "submissionId": 1692136071,
+    "runtime": "309 ms",
+    "runtimePercentile": 67.9371,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1978",
+  "title": "Employees Whose Manager Left the Company",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
