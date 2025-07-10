@@ -4246,5 +4246,25 @@
   "tags": [
    "Database"
   ]
+ },
+ "reverse-string": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1752131540,
+    "submissionId": 1692859185,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "49.1 MB",
+    "memoryPercentile": 5.64499999999998
+   }
+  },
+  "number": "344",
+  "title": "Reverse String",
+  "difficulty": "Easy",
+  "tags": [
+   "Two Pointers",
+   "String"
+  ]
  }
 }
