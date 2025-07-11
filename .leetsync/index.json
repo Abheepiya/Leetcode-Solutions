@@ -4286,5 +4286,24 @@
    "Linked List",
    "Recursion"
   ]
+ },
+ "fix-names-in-a-table": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1752253199,
+    "submissionId": 1694482639,
+    "runtime": "678 ms",
+    "runtimePercentile": 49.658300000000004,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1667",
+  "title": "Fix Names in a Table",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
