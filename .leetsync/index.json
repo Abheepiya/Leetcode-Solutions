@@ -4305,5 +4305,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "product-price-at-a-given-date": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1752342378,
+    "submissionId": 1695506124,
+    "runtime": "476 ms",
+    "runtimePercentile": 66.49880000000003,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1164",
+  "title": "Product Price at a Given Date",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
