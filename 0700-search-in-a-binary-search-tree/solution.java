@@ -15,6 +15,7 @@
  */
 class Solution {
     public TreeNode searchBST(TreeNode root, int val) {
+        /*
         TreeNode tempRoot = root;
         while(tempRoot!=null){
             if (tempRoot.val == val) return tempRoot;
@@ -22,6 +23,12 @@ class Solution {
             else tempRoot = tempRoot.left;
         }
         TreeNode temp = null;
+        return temp;
+        */
+        if(root == null|| root.val == val) return root;
+        TreeNode temp = null;
+        if(root.val<val) temp = searchBST(root.right,val);
+        else temp = searchBST(root.left,val);
         return temp;
     }
 }
