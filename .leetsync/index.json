@@ -4329,10 +4329,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1752416205,
-    "submissionId": 1696456908,
-    "runtime": "904 ms",
-    "runtimePercentile": 50.640699999999896,
+    "timestamp": 1752416636,
+    "submissionId": 1696463778,
+    "runtime": "782 ms",
+    "runtimePercentile": 66.2787999999999,
     "memory": "0B",
     "memoryPercentile": 100
    }
