@@ -4382,5 +4382,24 @@
    "Array",
    "Dynamic Programming"
   ]
+ },
+ "exchange-seats": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1752687810,
+    "submissionId": 1700404073,
+    "runtime": "382 ms",
+    "runtimePercentile": 38.27680000000006,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "626",
+  "title": "Exchange Seats",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
