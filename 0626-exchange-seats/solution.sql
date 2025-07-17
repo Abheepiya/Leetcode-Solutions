@@ -8,9 +8,15 @@ CASE
     WHEN id % 2 = 1 AND id != (SELECT MAX(id) FROM Seat) THEN LEAD(student) OVER (ORDER BY id)            
     ELSE student
     END AS student
-FROM Seat
+FROM Seat;
 */
 
+SELECT
+ROW_NUMBER() OVER(ORDER BY IF(MOD(id, 2) = 0, id - 1, id + 1)) AS id,
+student
+FROM Seat;
+
+/*
 SELECT 
 CASE
     WHEN id % 2 = 0 THEN id - 1
@@ -19,3 +25,4 @@ CASE
 END AS id, student
 FROM Seat
 ORDER BY id;
+*/
