@@ -33,7 +33,7 @@ SELECT title AS results FROM RatedMovie WHERE rk=1;
     SELECT u.name AS results
     FROM MovieRating mr JOIN Users u ON mr.user_id = u.user_id 
     GROUP BY u.name
-    ORDER BY COUNT(mr.movie_id) DESC, u.name ASC
+    ORDER BY COUNT(*) DESC, u.name ASC
     LIMIT 1
 ) 
 UNION ALL
