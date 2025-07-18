@@ -4425,10 +4425,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1752859360,
-    "submissionId": 1702686708,
-    "runtime": "455 ms",
-    "runtimePercentile": 35.842000000000105,
+    "timestamp": 1752859444,
+    "submissionId": 1702688316,
+    "runtime": "578 ms",
+    "runtimePercentile": 14.01140000000008,
     "memory": "0B",
     "memoryPercentile": 100
    }
