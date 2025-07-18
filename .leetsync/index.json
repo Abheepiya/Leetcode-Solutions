@@ -4420,5 +4420,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "patients-with-a-condition": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1752859360,
+    "submissionId": 1702686708,
+    "runtime": "455 ms",
+    "runtimePercentile": 35.842000000000105,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1527",
+  "title": "Patients With a Condition",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
