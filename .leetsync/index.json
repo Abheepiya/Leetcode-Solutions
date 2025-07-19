@@ -4439,5 +4439,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "delete-duplicate-emails": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1752921782,
+    "submissionId": 1703373485,
+    "runtime": "547 ms",
+    "runtimePercentile": 92.23499999999986,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "196",
+  "title": "Delete Duplicate Emails",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
