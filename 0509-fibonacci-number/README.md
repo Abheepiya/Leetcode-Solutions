@@ -5,7 +5,7 @@
 | Solution | Runtime | Memory | Solved |
 |---|---|---|---|
 | [c](./solution.c) | 0 ms (beats 100.0%) | 5.4 MB (beats 100.0%) | 2024-02-12 |
-| [java](./solution.java) | 8 ms (beats 39.9%) | 40.8 MB (beats 99.0%) | 2024-12-05 |
+| [java](./solution.java) | 0 ms (beats 100.0%) | 40.2 MB (beats 100.0%) | 2025-07-20 |
 
 ## Problem
 
@@ -50,3 +50,7 @@ F(n) = F(n - 1) + F(n - 2), for n &gt; 1.
 	<li><code>0 &lt;= n &lt;= 30</code></li>
 </ul>
 
+
+---
+
+_Problem statements belong to LeetCode and are included for personal reference. Solutions are my own. This repository is not affiliated with LeetCode._

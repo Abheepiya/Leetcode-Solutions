@@ -12,12 +12,12 @@
    },
    "java": {
     "file": "solution.java",
-    "timestamp": 1733416407,
-    "submissionId": 1471157549,
-    "runtime": "8 ms",
-    "runtimePercentile": 39.94749999999999,
-    "memory": "40.8 MB",
-    "memoryPercentile": 98.98099999999998
+    "timestamp": 1753031433,
+    "submissionId": 1705015903,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "40.2 MB",
+    "memoryPercentile": 99.9904
    }
   },
   "number": "509",
