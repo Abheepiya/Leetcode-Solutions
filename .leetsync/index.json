@@ -4458,5 +4458,26 @@
   "tags": [
    "Database"
   ]
+ },
+ "climbing-stairs": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1753099882,
+    "submissionId": 1705896455,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "40.4 MB",
+    "memoryPercentile": 99.9683
+   }
+  },
+  "number": "70",
+  "title": "Climbing Stairs",
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "Dynamic Programming",
+   "Memoization"
+  ]
  }
 }
