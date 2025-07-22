@@ -4479,5 +4479,24 @@
    "Dynamic Programming",
    "Memoization"
   ]
+ },
+ "group-sold-products-by-the-date": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1753189464,
+    "submissionId": 1707233709,
+    "runtime": "465 ms",
+    "runtimePercentile": 48.01680000000002,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1484",
+  "title": "Group Sold Products By The Date",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
