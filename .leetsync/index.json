@@ -4503,10 +4503,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1753369227,
-    "submissionId": 1709840318,
-    "runtime": "685 ms",
-    "runtimePercentile": 5.001799999999954,
+    "timestamp": 1753376511,
+    "submissionId": 1709988950,
+    "runtime": "310 ms",
+    "runtimePercentile": 33.03069999999996,
     "memory": "0B",
     "memoryPercentile": 100
    }

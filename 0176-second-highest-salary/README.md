@@ -4,7 +4,7 @@
 
 | Solution | Runtime | Memory | Solved |
 |---|---|---|---|
-| [mysql](./solution.sql) | 685 ms (beats 5.0%) | 0B (beats 100.0%) | 2025-07-24 |
+| [mysql](./solution.sql) | 310 ms (beats 33.0%) | 0B (beats 100.0%) | 2025-07-24 |
 
 ## Problem
 
