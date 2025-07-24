@@ -1,0 +1,14 @@
+# Sort by the salary and return the rank 2
+-- SELECT CASE WHEN salary IS NOT NULL THEN salary ELSE NULL END AS SecondHighestSalary
+-- FROM (
+--     SELECT ROW_NUMBER() OVER(ORDER BY salary) AS rk, salary
+--     FROM Employee
+-- ) AS t
+-- WHERE rk = 2
+
+SELECT (
+    SELECT DISTINCT salary
+    FROM Employee
+    ORDER BY salary DESC
+    LIMIT 1 OFFSET 1
+) AS SecondHighestSalary;

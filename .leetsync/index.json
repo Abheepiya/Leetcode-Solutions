@@ -4498,5 +4498,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "second-highest-salary": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1753369227,
+    "submissionId": 1709840318,
+    "runtime": "685 ms",
+    "runtimePercentile": 5.001799999999954,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "176",
+  "title": "Second Highest Salary",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
