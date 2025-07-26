@@ -4517,5 +4517,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "list-the-products-ordered-in-a-period": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1753537860,
+    "submissionId": 1712185733,
+    "runtime": "943 ms",
+    "runtimePercentile": 27.348700000000086,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1327",
+  "title": "List the Products Ordered in a Period",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
