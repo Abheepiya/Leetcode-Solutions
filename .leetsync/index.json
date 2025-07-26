@@ -4536,5 +4536,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "find-users-with-valid-e-mails": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1753551160,
+    "submissionId": 1712418902,
+    "runtime": "1502 ms",
+    "runtimePercentile": 5.01279999999994,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1517",
+  "title": "Find Users With Valid E-Mails",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
