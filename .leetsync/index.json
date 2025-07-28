@@ -4574,5 +4574,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "department-top-three-salaries": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1753724427,
+    "submissionId": 1714880423,
+    "runtime": "851 ms",
+    "runtimePercentile": 70.27079999999991,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "185",
+  "title": "Department Top Three Salaries",
+  "difficulty": "Hard",
+  "tags": [
+   "Database"
+  ]
  }
 }
