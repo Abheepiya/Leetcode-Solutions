@@ -4,7 +4,7 @@
 
 | Solution | Runtime | Memory | Solved |
 |---|---|---|---|
-| [java](./solution.java) | 0 ms (beats 100.0%) | 42.6 MB (beats 100.0%) | 2024-04-24 |
+| [java](./solution.java) | 0 ms (beats 100.0%) | 42.5 MB (beats 100.0%) | 2025-07-28 |
 
 ## Problem
 
@@ -45,3 +45,7 @@
 	<li>Both <code>list1</code> and <code>list2</code> are sorted in <strong>non-decreasing</strong> order.</li>
 </ul>
 
+
+---
+
+_Problem statements belong to LeetCode and are included for personal reference. Solutions are my own. This repository is not affiliated with LeetCode._
