@@ -4593,5 +4593,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "investments-in-2016": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1753810576,
+    "submissionId": 1716149969,
+    "runtime": "1522 ms",
+    "runtimePercentile": 5.001100000000001,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "585",
+  "title": "Investments in 2016",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
