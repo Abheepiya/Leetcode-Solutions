@@ -4612,5 +4612,26 @@
   "tags": [
    "Database"
   ]
+ },
+ "k-th-symbol-in-grammar": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1753984271,
+    "submissionId": 1718674940,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "40.8 MB",
+    "memoryPercentile": 99.0258
+   }
+  },
+  "number": "779",
+  "title": "K-th Symbol in Grammar",
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "Bit Manipulation",
+   "Recursion"
+  ]
  }
 }
