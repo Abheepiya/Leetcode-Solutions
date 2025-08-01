@@ -4633,5 +4633,24 @@
    "Bit Manipulation",
    "Recursion"
   ]
+ },
+ "restaurant-growth": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1754067863,
+    "submissionId": 1719771347,
+    "runtime": "374 ms",
+    "runtimePercentile": 44.974,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1321",
+  "title": "Restaurant Growth",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
