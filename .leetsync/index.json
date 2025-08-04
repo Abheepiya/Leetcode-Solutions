@@ -4652,5 +4652,28 @@
   "tags": [
    "Database"
   ]
+ },
+ "unique-binary-search-trees-ii": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1754328919,
+    "submissionId": 1723408679,
+    "runtime": "1 ms",
+    "runtimePercentile": 99.8412,
+    "memory": "44.6 MB",
+    "memoryPercentile": 99.9365
+   }
+  },
+  "number": "95",
+  "title": "Unique Binary Search Trees II",
+  "difficulty": "Medium",
+  "tags": [
+   "Dynamic Programming",
+   "Backtracking",
+   "Tree",
+   "Binary Search Tree",
+   "Binary Tree"
+  ]
  }
 }
