@@ -20,28 +20,27 @@ class Solution {
     }
 
     private List<TreeNode> helper(int start, int end) {
-        List<TreeNode> res = new ArrayList<>();
-        
-        if (start > end) {
-            res.add(null); // base case: empty tree
-            return res;
+        List<TreeNode> tree = new ArrayList<>();
+        if(end<start){
+            tree.add(null);
+            return tree;
         }
 
-        for (int i = start; i <= end; i++) {
-            List<TreeNode> leftSubtrees = helper(start, i - 1);
-            List<TreeNode> rightSubtrees = helper(i + 1, end);
+        // make every node from start to end as root ans identify its left and right tree
+        for(int i = start; i <= end; i++){
+            List<TreeNode> leftTree = helper(start, i-1);
+            List<TreeNode> rightTree = helper(i+1 , end);
 
-            // Combine all pairs of left and right subtrees with root i
-            for (TreeNode left : leftSubtrees) {
-                for (TreeNode right : rightSubtrees) {
+            // any left tree which is left to left of current root will be left only, same for right
+            for(TreeNode l: leftTree){
+                for(TreeNode r: rightTree){
                     TreeNode root = new TreeNode(i);
-                    root.left = left;
-                    root.right = right;
-                    res.add(root);
+                    root.left = l;
+                    root.right = r;
+                    tree.add(root);
                 }
             }
         }
-
-        return res;
+        return tree;
     }
 }
