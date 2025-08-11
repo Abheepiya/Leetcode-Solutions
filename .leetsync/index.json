@@ -4675,5 +4675,26 @@
    "Binary Search Tree",
    "Binary Tree"
   ]
+ },
+ "container-with-most-water": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1754907294,
+    "submissionId": 1731081654,
+    "runtime": "5 ms",
+    "runtimePercentile": 84.9594,
+    "memory": "58.1 MB",
+    "memoryPercentile": 99.9113
+   }
+  },
+  "number": "11",
+  "title": "Container With Most Water",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Greedy"
+  ]
  }
 }
