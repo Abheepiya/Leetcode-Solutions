@@ -4696,5 +4696,27 @@
    "Two Pointers",
    "Greedy"
   ]
+ },
+ "group-anagrams": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1755104026,
+    "submissionId": 1734001211,
+    "runtime": "6 ms",
+    "runtimePercentile": 99.5988,
+    "memory": "47.8 MB",
+    "memoryPercentile": 99.9765
+   }
+  },
+  "number": "49",
+  "title": "Group Anagrams",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "String",
+   "Sorting"
+  ]
  }
 }
