@@ -4738,5 +4738,28 @@
    "Array",
    "Math"
   ]
+ },
+ "convert-sorted-array-to-binary-search-tree": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1755193436,
+    "submissionId": 1735231915,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "43.5 MB",
+    "memoryPercentile": 99.894
+   }
+  },
+  "number": "108",
+  "title": "Convert Sorted Array to Binary Search Tree",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Divide and Conquer",
+   "Tree",
+   "Binary Search Tree",
+   "Binary Tree"
+  ]
  }
 }
