@@ -4718,5 +4718,25 @@
    "String",
    "Sorting"
   ]
+ },
+ "plus-one": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1755184866,
+    "submissionId": 1735075824,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "41.8 MB",
+    "memoryPercentile": 99.87969999999999
+   }
+  },
+  "number": "66",
+  "title": "Plus One",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Math"
+  ]
  }
 }
