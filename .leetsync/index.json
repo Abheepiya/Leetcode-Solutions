@@ -4761,5 +4761,26 @@
    "Binary Search Tree",
    "Binary Tree"
   ]
+ },
+ "contains-duplicate-ii": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1755273846,
+    "submissionId": 1736319827,
+    "runtime": "36 ms",
+    "runtimePercentile": 12.374999999999972,
+    "memory": "56.5 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "219",
+  "title": "Contains Duplicate II",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sliding Window"
+  ]
  }
 }
