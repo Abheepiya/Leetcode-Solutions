@@ -4822,5 +4822,28 @@
    "Design",
    "Prefix Sum"
   ]
+ },
+ "intersection-of-two-arrays": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1755363418,
+    "submissionId": 1737610531,
+    "runtime": "2 ms",
+    "runtimePercentile": 98.04090000000001,
+    "memory": "43.6 MB",
+    "memoryPercentile": 99.02379999999998
+   }
+  },
+  "number": "349",
+  "title": "Intersection of Two Arrays",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Two Pointers",
+   "Binary Search",
+   "Sorting"
+  ]
  }
 }
