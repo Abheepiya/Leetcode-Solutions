@@ -4782,5 +4782,24 @@
    "Hash Table",
    "Sliding Window"
   ]
+ },
+ "summary-ranges": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1755332382,
+    "submissionId": 1737018229,
+    "runtime": "5 ms",
+    "runtimePercentile": 0.8589000000000002,
+    "memory": "42.2 MB",
+    "memoryPercentile": 91.65650000000001
+   }
+  },
+  "number": "228",
+  "title": "Summary Ranges",
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
  }
 }
