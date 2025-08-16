@@ -4801,5 +4801,26 @@
   "tags": [
    "Array"
   ]
+ },
+ "range-sum-query-immutable": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1755360195,
+    "submissionId": 1737550700,
+    "runtime": "53 ms",
+    "runtimePercentile": 16.833500000000008,
+    "memory": "50 MB",
+    "memoryPercentile": 7.083700000000003
+   }
+  },
+  "number": "303",
+  "title": "Range Sum Query - Immutable",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Design",
+   "Prefix Sum"
+  ]
  }
 }
