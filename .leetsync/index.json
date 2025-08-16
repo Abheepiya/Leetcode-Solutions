@@ -4806,11 +4806,11 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1755360195,
-    "submissionId": 1737550700,
-    "runtime": "53 ms",
-    "runtimePercentile": 16.833500000000008,
-    "memory": "50 MB",
+    "timestamp": 1755362255,
+    "submissionId": 1737588988,
+    "runtime": "7 ms",
+    "runtimePercentile": 99.9841,
+    "memory": "49.7 MB",
     "memoryPercentile": 7.083700000000003
    }
   },
