@@ -7,7 +7,7 @@
 | # | Title | Languages |
 |---|---|---|
 | 1 | [Two Sum](./0001-two-sum/) | java, c |
-| 9 | [Palindrome Number](./0009-palindrome-number/) | c |
+| 9 | [Palindrome Number](./0009-palindrome-number/) | c, java |
 | 13 | [Roman to Integer](./0013-roman-to-integer/) | java |
 | 14 | [Longest Common Prefix](./0014-longest-common-prefix/) | java |
 | 20 | [Valid Parentheses](./0020-valid-parentheses/) | java |

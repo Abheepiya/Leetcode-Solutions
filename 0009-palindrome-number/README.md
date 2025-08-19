@@ -5,6 +5,7 @@
 | Solution | Runtime | Memory | Solved |
 |---|---|---|---|
 | [c](./solution.c) | 10 ms (beats 17.7%) | 5.6 MB (beats 100.0%) | 2024-03-30 |
+| [java](./solution.java) | 4 ms (beats 100.0%) | 44 MB (beats 100.0%) | 2025-08-19 |
 
 ## Problem
 
@@ -44,3 +45,7 @@
 
 <p>&nbsp;</p>
 <strong>Follow up:</strong> Could you solve it without converting the integer to a string?
+
+---
+
+_Problem statements belong to LeetCode and are included for personal reference. Solutions are my own. This repository is not affiliated with LeetCode._
