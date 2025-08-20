@@ -4854,5 +4854,26 @@
    "Binary Search",
    "Sorting"
   ]
+ },
+ "integer-to-roman": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1755681230,
+    "submissionId": 1741855469,
+    "runtime": "11 ms",
+    "runtimePercentile": 8.28979999999999,
+    "memory": "45.1 MB",
+    "memoryPercentile": 98.7746
+   }
+  },
+  "number": "12",
+  "title": "Integer to Roman",
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "Math",
+   "String"
+  ]
  }
 }
