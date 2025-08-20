@@ -4875,5 +4875,25 @@
    "Math",
    "String"
   ]
+ },
+ "design-linked-list": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1755705252,
+    "submissionId": 1742232597,
+    "runtime": "9 ms",
+    "runtimePercentile": 75.22730000000001,
+    "memory": "45.9 MB",
+    "memoryPercentile": 98.5511
+   }
+  },
+  "number": "707",
+  "title": "Design Linked List",
+  "difficulty": "Medium",
+  "tags": [
+   "Linked List",
+   "Design"
+  ]
  }
 }
