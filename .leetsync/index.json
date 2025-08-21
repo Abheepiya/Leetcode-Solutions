@@ -4886,6 +4886,15 @@
     "runtimePercentile": 75.22730000000001,
     "memory": "45.9 MB",
     "memoryPercentile": 98.5511
+   },
+   "c": {
+    "file": "solution.c",
+    "timestamp": 1755795389,
+    "submissionId": 1743458977,
+    "runtime": "15 ms",
+    "runtimePercentile": 98.9834,
+    "memory": "19.6 MB",
+    "memoryPercentile": 99.8729
    }
   },
   "number": "707",

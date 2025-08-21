@@ -203,7 +203,7 @@
 | 602 | [Friend Requests II: Who Has the Most Friends](./0602-friend-requests-ii-who-has-the-most-friends/) | mysql |
 | 626 | [Exchange Seats](./0626-exchange-seats/) | mysql |
 | 678 | [Valid Parenthesis String](./0678-valid-parenthesis-string/) | java |
-| 707 | [Design Linked List](./0707-design-linked-list/) | java |
+| 707 | [Design Linked List](./0707-design-linked-list/) | java, c |
 | 735 | [Asteroid Collision](./0735-asteroid-collision/) | java |
 | 779 | [K-th Symbol in Grammar](./0779-k-th-symbol-in-grammar/) | java |
 | 845 | [Longest Mountain in Array](./0845-longest-mountain-in-array/) | java |
