@@ -4904,5 +4904,25 @@
    "Linked List",
    "Design"
   ]
+ },
+ "count-good-numbers": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1755870206,
+    "submissionId": 1744376499,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "40.4 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1922",
+  "title": "Count Good Numbers",
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "Recursion"
+  ]
  }
 }
