@@ -4924,5 +4924,26 @@
    "Math",
    "Recursion"
   ]
+ },
+ "clear-digits": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1755928951,
+    "submissionId": 1745041344,
+    "runtime": "2 ms",
+    "runtimePercentile": 98.3221,
+    "memory": "42.5 MB",
+    "memoryPercentile": 99.9329
+   }
+  },
+  "number": "3174",
+  "title": "Clear Digits",
+  "difficulty": "Easy",
+  "tags": [
+   "String",
+   "Stack",
+   "Simulation"
+  ]
  }
 }
