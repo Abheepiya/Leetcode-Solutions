@@ -4945,5 +4945,26 @@
    "Stack",
    "Simulation"
   ]
+ },
+ "baseball-game": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1756057748,
+    "submissionId": 1746921595,
+    "runtime": "2 ms",
+    "runtimePercentile": 94.7504,
+    "memory": "41.9 MB",
+    "memoryPercentile": 99.9766
+   }
+  },
+  "number": "682",
+  "title": "Baseball Game",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Stack",
+   "Simulation"
+  ]
  }
 }
