@@ -4966,5 +4966,27 @@
    "Stack",
    "Simulation"
   ]
+ },
+ "generate-parentheses": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1756462812,
+    "submissionId": 1752294046,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "43.1 MB",
+    "memoryPercentile": 99.34829999999998
+   }
+  },
+  "number": "22",
+  "title": "Generate Parentheses",
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Dynamic Programming",
+   "Backtracking",
+   "Bracket Sequences"
+  ]
  }
 }
