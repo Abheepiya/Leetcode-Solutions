@@ -4988,5 +4988,26 @@
    "Backtracking",
    "Bracket Sequences"
   ]
+ },
+ "balanced-binary-tree": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1756748407,
+    "submissionId": 1756162219,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "45 MB",
+    "memoryPercentile": 83.87610000000001
+   }
+  },
+  "number": "110",
+  "title": "Balanced Binary Tree",
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Binary Tree"
+  ]
  }
 }
