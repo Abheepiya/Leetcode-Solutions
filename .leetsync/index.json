@@ -5009,5 +5009,28 @@
    "Depth-First Search",
    "Binary Tree"
   ]
+ },
+ "repeated-string-match": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1757150438,
+    "submissionId": 1761304174,
+    "runtime": "260 ms",
+    "runtimePercentile": 81.60200000000002,
+    "memory": "42.2 MB",
+    "memoryPercentile": 99.7893
+   }
+  },
+  "number": "686",
+  "title": "Repeated String Match",
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "String Matching",
+   "Z Algorithm",
+   "Knuth–Morris–Pratt Algorithm",
+   "Boyer–Moore String-Search Algorithm"
+  ]
  }
 }
