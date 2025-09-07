@@ -3362,12 +3362,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1742917631,
-    "submissionId": 1585793775,
-    "runtime": "0 ms",
-    "runtimePercentile": 100,
-    "memory": "43 MB",
-    "memoryPercentile": 98.3286
+    "timestamp": 1757263256,
+    "submissionId": 1762879116,
+    "runtime": "1 ms",
+    "runtimePercentile": 98.8529,
+    "memory": "42.5 MB",
+    "memoryPercentile": 99.95960000000001
    }
   },
   "number": "78",
