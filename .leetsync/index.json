@@ -5032,5 +5032,25 @@
    "Knuth–Morris–Pratt Algorithm",
    "Boyer–Moore String-Search Algorithm"
   ]
+ },
+ "reverse-vowels-of-a-string": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1757438825,
+    "submissionId": 1765213981,
+    "runtime": "3 ms",
+    "runtimePercentile": 84.5978,
+    "memory": "44.9 MB",
+    "memoryPercentile": 98.78080000000001
+   }
+  },
+  "number": "345",
+  "title": "Reverse Vowels of a String",
+  "difficulty": "Easy",
+  "tags": [
+   "Two Pointers",
+   "String"
+  ]
  }
 }
