@@ -5052,5 +5052,24 @@
    "Two Pointers",
    "String"
   ]
+ },
+ "zigzag-conversion": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1757688400,
+    "submissionId": 1768353241,
+    "runtime": "2 ms",
+    "runtimePercentile": 100,
+    "memory": "45.1 MB",
+    "memoryPercentile": 99.27240000000002
+   }
+  },
+  "number": "6",
+  "title": "Zigzag Conversion",
+  "difficulty": "Medium",
+  "tags": [
+   "String"
+  ]
  }
 }
