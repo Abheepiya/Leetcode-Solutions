@@ -5071,5 +5071,28 @@
   "tags": [
    "String"
   ]
+ },
+ "binary-tree-paths": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1757836706,
+    "submissionId": 1770281070,
+    "runtime": "1 ms",
+    "runtimePercentile": 100,
+    "memory": "42.8 MB",
+    "memoryPercentile": 99.27070000000002
+   }
+  },
+  "number": "257",
+  "title": "Binary Tree Paths",
+  "difficulty": "Easy",
+  "tags": [
+   "String",
+   "Backtracking",
+   "Tree",
+   "Depth-First Search",
+   "Binary Tree"
+  ]
  }
 }
