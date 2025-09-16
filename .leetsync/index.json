@@ -5094,5 +5094,25 @@
    "Depth-First Search",
    "Binary Tree"
   ]
+ },
+ "maximum-number-of-words-you-can-type": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1758019800,
+    "submissionId": 1772628675,
+    "runtime": "5 ms",
+    "runtimePercentile": 23.5443,
+    "memory": "41.8 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1935",
+  "title": "Maximum Number of Words You Can Type",
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "String"
+  ]
  }
 }
