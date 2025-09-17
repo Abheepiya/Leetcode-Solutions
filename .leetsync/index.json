@@ -5114,5 +5114,25 @@
    "Hash Table",
    "String"
   ]
+ },
+ "word-pattern": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1758095722,
+    "submissionId": 1773636929,
+    "runtime": "1 ms",
+    "runtimePercentile": 91.2703,
+    "memory": "41.8 MB",
+    "memoryPercentile": 97.57679999999999
+   }
+  },
+  "number": "290",
+  "title": "Word Pattern",
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "String"
+  ]
  }
 }
