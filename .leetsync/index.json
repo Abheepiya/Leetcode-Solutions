@@ -5134,5 +5134,27 @@
    "Hash Table",
    "String"
   ]
+ },
+ "repeated-substring-pattern": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1758301357,
+    "submissionId": 1776280094,
+    "runtime": "74 ms",
+    "runtimePercentile": 55.7411,
+    "memory": "45.1 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "459",
+  "title": "Repeated Substring Pattern",
+  "difficulty": "Easy",
+  "tags": [
+   "String",
+   "String Matching",
+   "Z Algorithm",
+   "Knuth–Morris–Pratt Algorithm"
+  ]
  }
 }
