@@ -5156,5 +5156,25 @@
    "Z Algorithm",
    "Knuth–Morris–Pratt Algorithm"
   ]
+ },
+ "robot-return-to-origin": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1758432148,
+    "submissionId": 1777739846,
+    "runtime": "4 ms",
+    "runtimePercentile": 99.04969999999999,
+    "memory": "44.7 MB",
+    "memoryPercentile": 91.53340000000001
+   }
+  },
+  "number": "657",
+  "title": "Robot Return to Origin",
+  "difficulty": "Easy",
+  "tags": [
+   "String",
+   "Simulation"
+  ]
  }
 }
