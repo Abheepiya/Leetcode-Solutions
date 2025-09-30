@@ -5176,5 +5176,25 @@
    "String",
    "Simulation"
   ]
+ },
+ "path-crossing": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1759252604,
+    "submissionId": 1787468887,
+    "runtime": "5 ms",
+    "runtimePercentile": 12.612499999999997,
+    "memory": "42.5 MB",
+    "memoryPercentile": 95.946
+   }
+  },
+  "number": "1496",
+  "title": "Path Crossing",
+  "difficulty": "Easy",
+  "tags": [
+   "Hash Table",
+   "String"
+  ]
  }
 }
