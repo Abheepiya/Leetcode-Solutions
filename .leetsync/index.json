@@ -5196,5 +5196,25 @@
    "Hash Table",
    "String"
   ]
+ },
+ "find-all-numbers-disappeared-in-an-array": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1759333697,
+    "submissionId": 1788368487,
+    "runtime": "19 ms",
+    "runtimePercentile": 34.96729999999999,
+    "memory": "60.9 MB",
+    "memoryPercentile": 99.93449999999999
+   }
+  },
+  "number": "448",
+  "title": "Find All Numbers Disappeared in an Array",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table"
+  ]
  }
 }
