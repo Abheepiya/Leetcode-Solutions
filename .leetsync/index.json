@@ -5216,5 +5216,24 @@
    "Array",
    "Hash Table"
   ]
+ },
+ "count-asterisks": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1759585287,
+    "submissionId": 1791107462,
+    "runtime": "2 ms",
+    "runtimePercentile": 74.5975,
+    "memory": "41.6 MB",
+    "memoryPercentile": 99.8211
+   }
+  },
+  "number": "2315",
+  "title": "Count Asterisks",
+  "difficulty": "Easy",
+  "tags": [
+   "String"
+  ]
  }
 }
