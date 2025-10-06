@@ -5235,5 +5235,25 @@
   "tags": [
    "String"
   ]
+ },
+ "combination-sum": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1759770812,
+    "submissionId": 1793376583,
+    "runtime": "2 ms",
+    "runtimePercentile": 98.632,
+    "memory": "44.9 MB",
+    "memoryPercentile": 94.1435
+   }
+  },
+  "number": "39",
+  "title": "Combination Sum",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Backtracking"
+  ]
  }
 }
