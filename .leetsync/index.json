@@ -5255,5 +5255,27 @@
    "Array",
    "Backtracking"
   ]
+ },
+ "largest-rectangle-in-histogram": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1759944722,
+    "submissionId": 1795593480,
+    "runtime": "69 ms",
+    "runtimePercentile": 51.331699999999955,
+    "memory": "57.4 MB",
+    "memoryPercentile": 99.9186
+   }
+  },
+  "number": "84",
+  "title": "Largest Rectangle in Histogram",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Stack",
+   "Monotonic Stack",
+   "Range Minimum/Maximum Query"
+  ]
  }
 }
