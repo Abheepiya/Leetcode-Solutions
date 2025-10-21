@@ -5277,5 +5277,25 @@
    "Monotonic Stack",
    "Range Minimum/Maximum Query"
   ]
+ },
+ "combination-sum-ii": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1761068972,
+    "submissionId": 1807830482,
+    "runtime": "3 ms",
+    "runtimePercentile": 99.6224,
+    "memory": "43.5 MB",
+    "memoryPercentile": 99.95800000000001
+   }
+  },
+  "number": "40",
+  "title": "Combination Sum II",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Backtracking"
+  ]
  }
 }
