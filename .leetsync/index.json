@@ -5297,5 +5297,26 @@
    "Array",
    "Backtracking"
   ]
+ },
+ "keyboard-row": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1761500765,
+    "submissionId": 1812453991,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "41.7 MB",
+    "memoryPercentile": 99.2885
+   }
+  },
+  "number": "500",
+  "title": "Keyboard Row",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "String"
+  ]
  }
 }
