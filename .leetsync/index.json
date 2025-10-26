@@ -5302,12 +5302,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1761500765,
-    "submissionId": 1812453991,
+    "timestamp": 1761501038,
+    "submissionId": 1812458062,
     "runtime": "0 ms",
     "runtimePercentile": 100,
-    "memory": "41.7 MB",
-    "memoryPercentile": 99.2885
+    "memory": "41.4 MB",
+    "memoryPercentile": 99.8665
    }
   },
   "number": "500",
