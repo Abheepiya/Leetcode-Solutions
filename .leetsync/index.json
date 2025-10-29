@@ -5318,5 +5318,24 @@
    "Hash Table",
    "String"
   ]
+ },
+ "to-lower-case": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1761725041,
+    "submissionId": 1814824104,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "41.8 MB",
+    "memoryPercentile": 98.07560000000001
+   }
+  },
+  "number": "709",
+  "title": "To Lower Case",
+  "difficulty": "Easy",
+  "tags": [
+   "String"
+  ]
  }
 }
