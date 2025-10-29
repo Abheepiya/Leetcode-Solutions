@@ -85,7 +85,7 @@
 | 700 | [Search in a Binary Search Tree](./0700-search-in-a-binary-search-tree/) | java |
 | 703 | [Kth Largest Element in a Stream](./0703-kth-largest-element-in-a-stream/) | java |
 | 704 | [Binary Search](./0704-binary-search/) | java |
-| 709 | [To Lower Case](./0709-to-lower-case/) | java |
+| 709 | [To Lower Case](./0709-to-lower-case/) | java, c |
 | 796 | [Rotate String](./0796-rotate-string/) | java |
 | 860 | [Lemonade Change](./0860-lemonade-change/) | java |
 | 876 | [Middle of the Linked List](./0876-middle-of-the-linked-list/) | java |
