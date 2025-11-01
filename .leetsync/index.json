@@ -5346,5 +5346,26 @@
   "tags": [
    "String"
   ]
+ },
+ "subsets-ii": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1762008448,
+    "submissionId": 1817762746,
+    "runtime": "4 ms",
+    "runtimePercentile": 19.398699999999998,
+    "memory": "45.3 MB",
+    "memoryPercentile": 5.610999999999975
+   }
+  },
+  "number": "90",
+  "title": "Subsets II",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Backtracking",
+   "Bit Manipulation"
+  ]
  }
 }
