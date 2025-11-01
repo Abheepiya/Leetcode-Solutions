@@ -5351,10 +5351,10 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1762008448,
-    "submissionId": 1817762746,
-    "runtime": "4 ms",
-    "runtimePercentile": 19.398699999999998,
+    "timestamp": 1762019289,
+    "submissionId": 1817910984,
+    "runtime": "3 ms",
+    "runtimePercentile": 78.265,
     "memory": "45.3 MB",
     "memoryPercentile": 5.610999999999975
    }
