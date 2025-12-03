@@ -4,7 +4,7 @@
 
 | Solution | Runtime | Memory | Solved |
 |---|---|---|---|
-| [java](./solution.java) | 2 ms (beats 99.5%) | 45.3 MB (beats 100.0%) | 2024-05-29 |
+| [java](./solution.java) | 2 ms (beats 99.5%) | 52.4 MB (beats 12.7%) | 2025-12-03 |
 
 ## Problem
 
@@ -34,3 +34,7 @@
 	<li><code>nums[i]</code> is either <code>0</code> or <code>1</code>.</li>
 </ul>
 
+
+---
+
+_Problem statements belong to LeetCode and are included for personal reference. Solutions are my own. This repository is not affiliated with LeetCode._
