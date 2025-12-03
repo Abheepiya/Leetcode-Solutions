@@ -5409,5 +5409,24 @@
    "Array",
    "Simulation"
   ]
+ },
+ "shuffle-the-array": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1764772241,
+    "submissionId": 1845972443,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "46.5 MB",
+    "memoryPercentile": 10.73110000000005
+   }
+  },
+  "number": "1470",
+  "title": "Shuffle the Array",
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
  }
 }
