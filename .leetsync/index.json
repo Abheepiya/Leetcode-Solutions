@@ -5389,5 +5389,25 @@
    "Breadth-First Search",
    "Binary Tree"
   ]
+ },
+ "concatenation-of-array": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1764768497,
+    "submissionId": 1845928540,
+    "runtime": "1 ms",
+    "runtimePercentile": 97.8802,
+    "memory": "46.7 MB",
+    "memoryPercentile": 32.884899999999995
+   }
+  },
+  "number": "1929",
+  "title": "Concatenation of Array",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Simulation"
+  ]
  }
 }
