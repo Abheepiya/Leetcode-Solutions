@@ -5428,5 +5428,25 @@
   "tags": [
    "Array"
   ]
+ },
+ "remove-linked-list-elements": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1765302326,
+    "submissionId": 1851343474,
+    "runtime": "1 ms",
+    "runtimePercentile": 99.2635,
+    "memory": "47.4 MB",
+    "memoryPercentile": 6.680699999999999
+   }
+  },
+  "number": "203",
+  "title": "Remove Linked List Elements",
+  "difficulty": "Easy",
+  "tags": [
+   "Linked List",
+   "Recursion"
+  ]
  }
 }
