@@ -5448,5 +5448,25 @@
    "Linked List",
    "Recursion"
   ]
+ },
+ "find-the-highest-altitude": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1766597874,
+    "submissionId": 1864393248,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "43.4 MB",
+    "memoryPercentile": 7.985299999999986
+   }
+  },
+  "number": "1732",
+  "title": "Find the Highest Altitude",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Prefix Sum"
+  ]
  }
 }
