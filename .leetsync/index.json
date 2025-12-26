@@ -665,12 +665,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1719594012,
-    "submissionId": 1303164339,
-    "runtime": "7 ms",
-    "runtimePercentile": 43.69310000000001,
-    "memory": "49.3 MB",
-    "memoryPercentile": 99.98599999999999
+    "timestamp": 1766753978,
+    "submissionId": 1865817332,
+    "runtime": "1 ms",
+    "runtimePercentile": 99.9047,
+    "memory": "56 MB",
+    "memoryPercentile": 72.63599999999995
    }
   },
   "number": "169",

@@ -4,7 +4,7 @@
 
 | Solution | Runtime | Memory | Solved |
 |---|---|---|---|
-| [java](./solution.java) | 7 ms (beats 43.7%) | 49.3 MB (beats 100.0%) | 2024-06-28 |
+| [java](./solution.java) | 1 ms (beats 99.9%) | 56 MB (beats 72.6%) | 2025-12-26 |
 
 ## Problem
 
@@ -32,3 +32,7 @@
 
 <p>&nbsp;</p>
 <strong>Follow-up:</strong> Could you solve the problem in linear time and in <code>O(1)</code> space?
+
+---
+
+_Problem statements belong to LeetCode and are included for personal reference. Solutions are my own. This repository is not affiliated with LeetCode._
