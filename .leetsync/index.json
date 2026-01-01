@@ -5468,5 +5468,25 @@
    "Array",
    "Prefix Sum"
   ]
+ },
+ "product-of-array-except-self": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1767290200,
+    "submissionId": 1871278946,
+    "runtime": "3 ms",
+    "runtimePercentile": 28.051100000000005,
+    "memory": "71.9 MB",
+    "memoryPercentile": 7.421000000000115
+   }
+  },
+  "number": "238",
+  "title": "Product of Array Except Self",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Prefix Sum"
+  ]
  }
 }
