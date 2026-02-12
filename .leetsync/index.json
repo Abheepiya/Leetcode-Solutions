@@ -5510,5 +5510,28 @@
    "Union-Find",
    "Graph Theory"
   ]
+ },
+ "course-schedule": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1770875154,
+    "submissionId": 1916584597,
+    "runtime": "7 ms",
+    "runtimePercentile": 69.11780000000002,
+    "memory": "47.1 MB",
+    "memoryPercentile": 6.514499999999998
+   }
+  },
+  "number": "207",
+  "title": "Course Schedule",
+  "difficulty": "Medium",
+  "tags": [
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Graph Theory",
+   "Topological Sort",
+   "Directed Acyclic Graph"
+  ]
  }
 }
