@@ -5515,12 +5515,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1770875154,
-    "submissionId": 1916584597,
-    "runtime": "7 ms",
-    "runtimePercentile": 69.11780000000002,
+    "timestamp": 1770876027,
+    "submissionId": 1916599346,
+    "runtime": "9 ms",
+    "runtimePercentile": 21.365800000000014,
     "memory": "47.1 MB",
-    "memoryPercentile": 6.514499999999998
+    "memoryPercentile": 9.535899999999998
    }
   },
   "number": "207",
