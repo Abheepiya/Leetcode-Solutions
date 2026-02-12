@@ -5493,12 +5493,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1770871939,
-    "submissionId": 1916532182,
-    "runtime": "1 ms",
-    "runtimePercentile": 99.5405,
-    "memory": "47.4 MB",
-    "memoryPercentile": 20.47550000000002
+    "timestamp": 1770872830,
+    "submissionId": 1916546989,
+    "runtime": "5 ms",
+    "runtimePercentile": 9.141399999999994,
+    "memory": "49.8 MB",
+    "memoryPercentile": 6.029600000000017
    }
   },
   "number": "547",

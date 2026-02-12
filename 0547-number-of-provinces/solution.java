@@ -24,6 +24,21 @@ class Solution {
             }
         }
     }
+    private void bfs(int[][] isConnected, int u, boolean[] isVisited){
+        Queue<Integer> q = new LinkedList<>();
+        q.add(u);
+
+        while(!q.isEmpty()){
+            int n = q.poll();
+            isVisited[n] = true;
+
+            for(int i=0;i<isConnected.length;i++){
+                if(isConnected[n][i] == 1 && !isVisited[i]){
+                    q.add(i);
+                }
+            }
+        }
+    }
     public int findCircleNum(int[][] isConnected) {
        // find the components
        // how many indegree 0
@@ -46,7 +61,8 @@ class Solution {
         for(int i=0;i<isConnected.length;i++){
             if(!isVisited[i]){
                 // if(dfs(adj,i,isVisited,inPath)) count++;
-                dfs(isConnected,i,isVisited);
+                // dfs(isConnected,i,isVisited);
+                bfs(isConnected,i,isVisited);
                 count++;
             }
         }
