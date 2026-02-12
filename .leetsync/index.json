@@ -5488,5 +5488,27 @@
    "Array",
    "Prefix Sum"
   ]
+ },
+ "number-of-provinces": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1770871939,
+    "submissionId": 1916532182,
+    "runtime": "1 ms",
+    "runtimePercentile": 99.5405,
+    "memory": "47.4 MB",
+    "memoryPercentile": 20.47550000000002
+   }
+  },
+  "number": "547",
+  "title": "Number of Provinces",
+  "difficulty": "Medium",
+  "tags": [
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Union-Find",
+   "Graph Theory"
+  ]
  }
 }
