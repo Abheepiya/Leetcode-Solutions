@@ -5533,5 +5533,30 @@
    "Topological Sort",
    "Directed Acyclic Graph"
   ]
+ },
+ "min-cost-to-connect-all-points": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1770967978,
+    "submissionId": 1917762262,
+    "runtime": "671 ms",
+    "runtimePercentile": 10.762699999999677,
+    "memory": "175.3 MB",
+    "memoryPercentile": 6.270099999999899
+   }
+  },
+  "number": "1584",
+  "title": "Min Cost to Connect All Points",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Union-Find",
+   "Graph Theory",
+   "Minimum Spanning Tree",
+   "Prim's Algorithm",
+   "Kruskal's Algorithm",
+   "Borůvka's Algorithm"
+  ]
  }
 }
