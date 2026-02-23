@@ -22,10 +22,12 @@ class Solution {
             indegree[p[0]]++;
         }
 
-        ArrayList<Integer> visited = new ArrayList<>();
+        // ArrayList<Integer> visited = new ArrayList<>();
+        int visited[] = new int[numCourses];
+        int index = 0;
 
         // go in indgree order
-        PriorityQueue<Integer> q = new PriorityQueue<>();
+        Queue<Integer> q = new LinkedList<>();
 
         for(int i=0;i<numCourses;i++){
             if(indegree[i] == 0) q.add(i);
@@ -35,11 +37,12 @@ class Solution {
             // to be visited
             int n = q.poll();
 
-            if(visited.contains(n)) continue;
+            // if(visited.contains(n)) continue;
 
             // in degree -> topological sort??
 
-            visited.add(n);
+            // visited.add(n);
+            visited[index++] = n;
 
             for(int c:adj.getOrDefault(n,new ArrayList<>())){
                 // if child's indgree is zero visit if not negate the indgree
@@ -50,8 +53,10 @@ class Solution {
             }
         }
 
-        if(visited.size() != numCourses) return new int[]{};
+        // if(visited.size() != numCourses) return new int[]{};
 
-        return visited.stream().mapToInt(Integer::intValue).toArray();
+        // return visited.stream().mapToInt(Integer::intValue).toArray();
+
+        return index==numCourses?visited:new int[0];
     }
 }

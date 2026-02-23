@@ -4,7 +4,7 @@
 
 | Solution | Runtime | Memory | Solved |
 |---|---|---|---|
-| [java](./solution.java) | 25 ms (beats 5.0%) | 48.2 MB (beats 5.5%) | 2026-02-23 |
+| [java](./solution.java) | 7 ms (beats 34.9%) | 48.6 MB (beats 5.5%) | 2026-02-23 |
 
 ## Problem
 

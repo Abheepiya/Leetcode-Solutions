@@ -5563,11 +5563,11 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1771836028,
-    "submissionId": 1928278862,
-    "runtime": "25 ms",
-    "runtimePercentile": 5.000499999999994,
-    "memory": "48.2 MB",
+    "timestamp": 1771836244,
+    "submissionId": 1928282226,
+    "runtime": "7 ms",
+    "runtimePercentile": 34.9342,
+    "memory": "48.6 MB",
     "memoryPercentile": 5.475000000000005
    }
   },
