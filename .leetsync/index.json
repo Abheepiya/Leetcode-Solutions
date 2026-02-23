@@ -5558,5 +5558,27 @@
    "Kruskal's Algorithm",
    "Borůvka's Algorithm"
   ]
+ },
+ "course-schedule-ii": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1771836028,
+    "submissionId": 1928278862,
+    "runtime": "25 ms",
+    "runtimePercentile": 5.000499999999994,
+    "memory": "48.2 MB",
+    "memoryPercentile": 5.475000000000005
+   }
+  },
+  "number": "210",
+  "title": "Course Schedule II",
+  "difficulty": "Medium",
+  "tags": [
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Graph Theory",
+   "Topological Sort"
+  ]
  }
 }
