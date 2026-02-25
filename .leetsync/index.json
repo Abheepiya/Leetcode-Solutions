@@ -5580,5 +5580,29 @@
    "Graph Theory",
    "Topological Sort"
   ]
+ },
+ "network-delay-time": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1772039551,
+    "submissionId": 1931025527,
+    "runtime": "18 ms",
+    "runtimePercentile": 21.452499999999986,
+    "memory": "52 MB",
+    "memoryPercentile": 6.062699999999981
+   }
+  },
+  "number": "743",
+  "title": "Network Delay Time",
+  "difficulty": "Medium",
+  "tags": [
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Graph Theory",
+   "Heap (Priority Queue)",
+   "Shortest Path",
+   "Dijkstra's Algorithm"
+  ]
  }
 }
