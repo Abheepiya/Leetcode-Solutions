@@ -5604,5 +5604,26 @@
    "Shortest Path",
    "Dijkstra's Algorithm"
   ]
+ },
+ "shortest-path-in-binary-matrix": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1772189150,
+    "submissionId": 1932698414,
+    "runtime": "30 ms",
+    "runtimePercentile": 13.726099999999985,
+    "memory": "47.7 MB",
+    "memoryPercentile": 7.812800000000004
+   }
+  },
+  "number": "1091",
+  "title": "Shortest Path in Binary Matrix",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Breadth-First Search",
+   "Matrix"
+  ]
  }
 }
