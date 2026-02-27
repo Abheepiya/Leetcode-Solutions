@@ -15,6 +15,11 @@ class Solution {
         int path = 1;
         q.add(new int[]{0,0});
 
+        int dir[][] = {
+            {0,-1}, {0,1}, {-1,0}, {1,0},
+            {-1,-1}, {-1,1}, {1,-1}, {1,1}
+        };
+
         while(!q.isEmpty()){
             // 8 directions
             // if j = 0 -> no left
@@ -28,12 +33,13 @@ class Solution {
                 int x = node[0];
                 int y = node[1];
 
-                if(visited[x][y]) continue;
+                // if(visited[x][y]) continue;
 
-                visited[x][y] = true;
+                // visited[x][y] = true;
                 if(x==n-1 && y==n-1){ return path; }
 
                 // go to each of the nodes in layer one by one
+                /*
                 int left = y==0? -1: grid[x][y-1];
                 int right = y== n-1? -1: grid[x][y+1];
                 int top = x==0? -1: grid[x-1][y];
@@ -73,6 +79,18 @@ class Solution {
 
                 if(bottomRight == 0){
                     q.add(new int[]{x+1,y+1});
+                }
+                */
+
+                for(int d[]: dir){
+                    int inx = x + d[0];
+                    int iny = y + d[1];
+
+                    if(inx>=0 && inx<n && iny>=0 && iny<n 
+                    && !visited[inx][iny] && grid[inx][iny] == 0){
+                        visited[inx][iny] = true;
+                        q.add(new int[]{inx,iny});
+                    }
                 }
             }
             path++;

@@ -5609,11 +5609,11 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1772189150,
-    "submissionId": 1932698414,
-    "runtime": "30 ms",
-    "runtimePercentile": 13.726099999999985,
-    "memory": "47.7 MB",
+    "timestamp": 1772190819,
+    "submissionId": 1932715242,
+    "runtime": "16 ms",
+    "runtimePercentile": 55.92499999999998,
+    "memory": "48.1 MB",
     "memoryPercentile": 7.812800000000004
    }
   },
