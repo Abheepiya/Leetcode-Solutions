@@ -5668,5 +5668,26 @@
    "Breadth-First Search",
    "Binary Tree"
   ]
+ },
+ "insert-into-a-binary-search-tree": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1772440321,
+    "submissionId": 1935467467,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "46.8 MB",
+    "memoryPercentile": 12.487200000000028
+   }
+  },
+  "number": "701",
+  "title": "Insert into a Binary Search Tree",
+  "difficulty": "Medium",
+  "tags": [
+   "Tree",
+   "Binary Search Tree",
+   "Binary Tree"
+  ]
  }
 }
