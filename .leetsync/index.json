@@ -5625,5 +5625,27 @@
    "Breadth-First Search",
    "Matrix"
   ]
+ },
+ "invert-binary-tree": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1772436624,
+    "submissionId": 1935422083,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "43.3 MB",
+    "memoryPercentile": 10.335600000000024
+   }
+  },
+  "number": "226",
+  "title": "Invert Binary Tree",
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
  }
 }
