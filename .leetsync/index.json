@@ -5694,12 +5694,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1772441699,
-    "submissionId": 1935486424,
+    "timestamp": 1772442488,
+    "submissionId": 1935497459,
     "runtime": "0 ms",
     "runtimePercentile": 100,
-    "memory": "45.1 MB",
-    "memoryPercentile": 8.923000000000005
+    "memory": "45.6 MB",
+    "memoryPercentile": 6.229300000000006
    }
   },
   "number": "98",

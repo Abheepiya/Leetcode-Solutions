@@ -25,10 +25,19 @@ class Solution {
         prev = root.val;
         return isValid(root.right);
     }
+
+    private boolean validate(TreeNode root, Integer min, Integer max){
+        if(root == null) return true;
+        // should be min<val<max
+        if(min!=null && min>=root.val) return false;
+        if(max!=null && max<=root.val) return false;
+        return validate(root.left,min,root.val) && validate(root.right,root.val,max);
+    }
     public boolean isValidBST(TreeNode root) {
         // traverse and see if it is not return false;
         if(root!=null && root.left == null && root.right == null) return true;
 
-      return isValid(root);
+    //   return isValid(root);
+      return validate(root,null,null);
     }
 }
