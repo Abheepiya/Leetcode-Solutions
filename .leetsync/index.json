@@ -5689,5 +5689,27 @@
    "Binary Search Tree",
    "Binary Tree"
   ]
+ },
+ "validate-binary-search-tree": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1772441699,
+    "submissionId": 1935486424,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "45.1 MB",
+    "memoryPercentile": 8.923000000000005
+   }
+  },
+  "number": "98",
+  "title": "Validate Binary Search Tree",
+  "difficulty": "Medium",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Binary Search Tree",
+   "Binary Tree"
+  ]
  }
 }
