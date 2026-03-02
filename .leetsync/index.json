@@ -5647,5 +5647,26 @@
    "Breadth-First Search",
    "Binary Tree"
   ]
+ },
+ "binary-tree-level-order-traversal": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1772438153,
+    "submissionId": 1935440532,
+    "runtime": "1 ms",
+    "runtimePercentile": 99.918,
+    "memory": "47.1 MB",
+    "memoryPercentile": 10.730299999999987
+   }
+  },
+  "number": "102",
+  "title": "Binary Tree Level Order Traversal",
+  "difficulty": "Medium",
+  "tags": [
+   "Tree",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
  }
 }
