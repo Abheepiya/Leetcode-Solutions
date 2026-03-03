@@ -5711,5 +5711,26 @@
    "Binary Search Tree",
    "Binary Tree"
   ]
+ },
+ "delete-node-in-a-bst": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1772519286,
+    "submissionId": 1936401983,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "47.5 MB",
+    "memoryPercentile": 6.6736999999999895
+   }
+  },
+  "number": "450",
+  "title": "Delete Node in a BST",
+  "difficulty": "Medium",
+  "tags": [
+   "Tree",
+   "Binary Search Tree",
+   "Binary Tree"
+  ]
  }
 }
