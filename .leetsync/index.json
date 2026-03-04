@@ -5737,12 +5737,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1772611471,
-    "submissionId": 1937502695,
-    "runtime": "1 ms",
-    "runtimePercentile": 89.735,
-    "memory": "45.3 MB",
-    "memoryPercentile": 16.40950000000001
+    "timestamp": 1772613590,
+    "submissionId": 1937527346,
+    "runtime": "5 ms",
+    "runtimePercentile": 2.6376000000000035,
+    "memory": "46.9 MB",
+    "memoryPercentile": 5.013200000000007
    }
   },
   "number": "46",
