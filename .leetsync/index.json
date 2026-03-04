@@ -5732,5 +5732,25 @@
    "Binary Search Tree",
    "Binary Tree"
   ]
+ },
+ "permutations": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1772611471,
+    "submissionId": 1937502695,
+    "runtime": "1 ms",
+    "runtimePercentile": 89.735,
+    "memory": "45.3 MB",
+    "memoryPercentile": 16.40950000000001
+   }
+  },
+  "number": "46",
+  "title": "Permutations",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Backtracking"
+  ]
  }
 }
