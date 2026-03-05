@@ -5796,5 +5796,27 @@
    "Breadth-First Search",
    "Binary Tree"
   ]
+ },
+ "symmetric-tree": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1772694968,
+    "submissionId": 1938489471,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "43.7 MB",
+    "memoryPercentile": 5.805799999999985
+   }
+  },
+  "number": "101",
+  "title": "Symmetric Tree",
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
  }
 }
