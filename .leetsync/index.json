@@ -5774,5 +5774,27 @@
    "Breadth-First Search",
    "Binary Tree"
   ]
+ },
+ "path-sum": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1772693055,
+    "submissionId": 1938457817,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "45 MB",
+    "memoryPercentile": 6.3152999999999935
+   }
+  },
+  "number": "112",
+  "title": "Path Sum",
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
  }
 }
