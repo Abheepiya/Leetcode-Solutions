@@ -5752,5 +5752,27 @@
    "Array",
    "Backtracking"
   ]
+ },
+ "minimum-depth-of-binary-tree": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1772691284,
+    "submissionId": 1938425713,
+    "runtime": "2 ms",
+    "runtimePercentile": 98.82,
+    "memory": "81.6 MB",
+    "memoryPercentile": 81.4115
+   }
+  },
+  "number": "111",
+  "title": "Minimum Depth of Binary Tree",
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
  }
 }
