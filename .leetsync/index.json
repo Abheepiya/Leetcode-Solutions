@@ -5818,5 +5818,27 @@
    "Breadth-First Search",
    "Binary Tree"
   ]
+ },
+ "average-of-levels-in-binary-tree": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1772819057,
+    "submissionId": 1940107260,
+    "runtime": "2 ms",
+    "runtimePercentile": 98.8955,
+    "memory": "48.4 MB",
+    "memoryPercentile": 8.439700000000009
+   }
+  },
+  "number": "637",
+  "title": "Average of Levels in Binary Tree",
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
  }
 }
