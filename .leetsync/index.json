@@ -5840,5 +5840,28 @@
    "Breadth-First Search",
    "Binary Tree"
   ]
+ },
+ "lowest-common-ancestor-of-a-binary-tree": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1772904735,
+    "submissionId": 1941028754,
+    "runtime": "7 ms",
+    "runtimePercentile": 100,
+    "memory": "46.4 MB",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "236",
+  "title": "Lowest Common Ancestor of a Binary Tree",
+  "difficulty": "Medium",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Binary Tree",
+   "Binary Lifting",
+   "Lowest Common Ancestor"
+  ]
  }
 }
