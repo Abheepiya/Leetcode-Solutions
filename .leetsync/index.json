@@ -5863,5 +5863,27 @@
    "Binary Lifting",
    "Lowest Common Ancestor"
   ]
+ },
+ "same-tree": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1772990044,
+    "submissionId": 1942135565,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "42.7 MB",
+    "memoryPercentile": 6.404700000000018
+   }
+  },
+  "number": "100",
+  "title": "Same Tree",
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
  }
 }
