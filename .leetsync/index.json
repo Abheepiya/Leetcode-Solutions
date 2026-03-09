@@ -5885,5 +5885,28 @@
    "Breadth-First Search",
    "Binary Tree"
   ]
+ },
+ "construct-binary-tree-from-preorder-and-inorder-traversal": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1773049921,
+    "submissionId": 1942718299,
+    "runtime": "4 ms",
+    "runtimePercentile": 16.0399,
+    "memory": "45.4 MB",
+    "memoryPercentile": 76.67539999999998
+   }
+  },
+  "number": "105",
+  "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Divide and Conquer",
+   "Tree",
+   "Binary Tree"
+  ]
  }
 }
