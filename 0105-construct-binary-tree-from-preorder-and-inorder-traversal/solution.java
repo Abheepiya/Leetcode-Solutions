@@ -34,7 +34,29 @@ class Solution {
         node.right = helper(preorder,inorder,index+1,endIdx);
         return node;
     }
+
+   private TreeNode opti(int[] preorder, HashMap<Integer,Integer> map, int left, int right){
+
+    if(left > right || preIndex >= preorder.length) return null;
+
+    int val = preorder[preIndex++];
+    TreeNode node = new TreeNode(val);
+
+    int index = map.get(val);
+
+    node.left = opti(preorder, map, left, index - 1);
+    node.right = opti(preorder, map, index + 1, right);
+
+    return node;
+}
+
     public TreeNode buildTree(int[] preorder, int[] inorder) {
-        return helper(preorder, inorder, 0, inorder.length - 1);
+        HashMap<Integer,Integer> getIndex = new HashMap<>();
+        preIndex = 0;
+        for(int i=0;i<inorder.length;i++){
+            getIndex.put(inorder[i],i);
+        }
+        // return helper(preorder, inorder, 0, inorder.length - 1);
+        return opti(preorder,getIndex,0,inorder.length-1);
     }
 }
