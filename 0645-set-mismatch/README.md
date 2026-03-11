@@ -4,7 +4,7 @@
 
 | Solution | Runtime | Memory | Solved |
 |---|---|---|---|
-| [java](./solution.java) | 2 ms (beats 97.5%) | 45.3 MB (beats 99.9%) | 2024-08-07 |
+| [java](./solution.java) | 3 ms (beats 66.0%) | 47.8 MB (beats 9.0%) | 2026-03-11 |
 
 ## Problem
 
@@ -30,3 +30,7 @@
 	<li><code>1 &lt;= nums[i] &lt;= 10<sup>4</sup></code></li>
 </ul>
 
+
+---
+
+_Problem statements belong to LeetCode and are included for personal reference. Solutions are my own. This repository is not affiliated with LeetCode._

@@ -1,7 +1,37 @@
 class Solution {
     public int[] findErrorNums(int[] arr) {
-        int n=arr.length;
-        /*
+        int n=arr.length;  
+        // for every i index there should be number in arr such that index 0 maps to 1 and so on
+        // i.e i = arr element - 1;, 0 index = 1 - 1;
+        
+        int res[] = new int[2];
+        for(int i=0;i<n;i++){
+            // if the number at arr[i] - 1 i.e at that index is already visited then it is a repeating number
+            // int index = arr[i] - 1;
+            // int val = arr[i] * -1;
+            int index = Math.abs(arr[i]) - 1;
+
+            if(arr[index]<0){
+                res[0] = Math.abs(arr[i]);
+            }
+            else 
+             arr[index] = -arr[index];
+        }
+
+        // which position is not made neg is the missing number because if there was a number with that position then that index would have been maked neg
+
+        for(int i=0;i<n;i++){
+            if(arr[i]>0){
+                res[1] = i+1; // this element because of which I am not visited since it is not there
+                break;
+            }
+        }
+
+        return res;
+    }
+}
+
+   /* S1
         //rep miss
         int r[]=new int[2];
         HashMap <Integer,Integer> map=new HashMap<>();
@@ -20,7 +50,9 @@ class Solution {
         }
         return r;
         */
-        /*
+
+
+/* S2
          long n=(long)arr.length;
          long  sumOfNatural=(long )((n*(n+1))/2);
        long sumOfSquare=(long)((n*(n+1)*(2*n+1))/6);
@@ -51,7 +83,9 @@ class Solution {
         }
         */
 
-        //find xor's of arr and n natural
+/*
+    //find xor's of arr and n natural
+        
         int xor=0;
         for(int i=0;i<n;i++){
             xor^=arr[i];
@@ -64,16 +98,16 @@ class Solution {
 
         //at some place there will be a bit with 1 i.e (0^0,1^1=0 but 0^1 is 1=>makes x and y different)
 
-        /*
-        int bitPlace=0;
-        while(true){
-            //find where xor binary is 1
-            //1000 & 0001 so on
-            if((xor&(1<<bitPlace))==1)
-            break;
-            bitPlace++;
-        }
-        */
+        
+        // int bitPlace=0;
+        // while(true){
+        //     //find where xor binary is 1
+        //     //1000 & 0001 so on
+        //     if((xor&(1<<bitPlace))==1)
+        //     break;
+        //     bitPlace++;
+        // }
+        
         int bitPlace = xor & ~(xor - 1);
         //group the element which can be x and elements which can be y
         //xor the group since repeating and missing elements appear odd times they will be left out in   each group
@@ -105,10 +139,8 @@ class Solution {
         for(int i=0;i<n;i++){
             if(arr[i]==ones) count++;
         }
-        if(count==2)
-        return new int[]{ones,zeros};
-        else
-        return new int[]{zeros,ones};
-
-    }
-}
+        // if(count==2)
+        // return new int[]{ones,zeros};
+        // else
+        // return new int[]{zeros,ones};
+    */
