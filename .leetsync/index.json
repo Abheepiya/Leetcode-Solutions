@@ -5908,5 +5908,25 @@
    "Tree",
    "Binary Tree"
   ]
+ },
+ "combination-sum-iii": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1773725034,
+    "submissionId": 1950748198,
+    "runtime": "1 ms",
+    "runtimePercentile": 33.3634,
+    "memory": "42.4 MB",
+    "memoryPercentile": 5.793500000000019
+   }
+  },
+  "number": "216",
+  "title": "Combination Sum III",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Backtracking"
+  ]
  }
 }
