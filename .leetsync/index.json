@@ -5928,5 +5928,27 @@
    "Array",
    "Backtracking"
   ]
+ },
+ "count-good-nodes-in-binary-tree": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1773728070,
+    "submissionId": 1950795938,
+    "runtime": "2 ms",
+    "runtimePercentile": 99.0342,
+    "memory": "57 MB",
+    "memoryPercentile": 7.5442000000000995
+   }
+  },
+  "number": "1448",
+  "title": "Count Good Nodes in Binary Tree",
+  "difficulty": "Medium",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
  }
 }
