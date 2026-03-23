@@ -5950,5 +5950,25 @@
    "Breadth-First Search",
    "Binary Tree"
   ]
+ },
+ "reverse-nodes-in-k-group": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1774243905,
+    "submissionId": 1956364770,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "46.3 MB",
+    "memoryPercentile": 7.538400000000047
+   }
+  },
+  "number": "25",
+  "title": "Reverse Nodes in k-Group",
+  "difficulty": "Hard",
+  "tags": [
+   "Linked List",
+   "Recursion"
+  ]
  }
 }
