@@ -5970,5 +5970,24 @@
    "Linked List",
    "Recursion"
   ]
+ },
+ "check-if-strings-can-be-made-equal-with-operations-i": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1774955689,
+    "submissionId": 1964774823,
+    "runtime": "1 ms",
+    "runtimePercentile": 100,
+    "memory": "43.9 MB",
+    "memoryPercentile": 58.119700000000016
+   }
+  },
+  "number": "2839",
+  "title": "Check if Strings Can be Made Equal With Operations I",
+  "difficulty": "Easy",
+  "tags": [
+   "String"
+  ]
  }
 }
