@@ -5989,5 +5989,27 @@
   "tags": [
    "String"
   ]
+ },
+ "diameter-of-binary-tree": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1784026560,
+    "submissionId": 2067263399,
+    "runtime": "1 ms",
+    "runtimePercentile": 99.9801,
+    "memory": "47 MB",
+    "memoryPercentile": 75.98839999999996
+   }
+  },
+  "number": "543",
+  "title": "Diameter of Binary Tree",
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Binary Tree",
+   "DP on Trees"
+  ]
  }
 }
