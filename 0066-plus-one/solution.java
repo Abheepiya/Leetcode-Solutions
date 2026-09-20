@@ -35,8 +35,31 @@ class Solution {
             }
             digits[i] = 0;
         }
+        // came here then it needs left most place
         int res[] = new int[n+1];
         res[0] = 1;
         return res;
+        // int l =digits.length;
+
+        // int num = 0;
+        // for(int i=0;i<l;i++){
+        //     num += digits[i];
+
+        //     if(i!=l-1){
+        //         num*=10;
+        //     }
+        // }
+        // int s = digits[l-1] == 9? l+1 : l;
+        // int ans[] = new int[s];
+
+        // num+=1;
+        // int in = s-1;
+        // while(num>0 && in>=0){
+        //     int d = num%10;
+        //     ans[in--] = d;
+        //     num/=10;
+        // }
+
+        // return ans;
     }
 }
