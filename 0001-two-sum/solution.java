@@ -20,7 +20,24 @@ class Solution {
                 result[1]=map.get(target-nums[i]);
                 break;
             }
-        }                 
+        }    
+
+        //to check not for this 
+        // Arrays.sort(nums);
+        // int left=0,right=nums.length-1,sum=0;
+        // while(left<=right){
+        //     sum=nums[left]+nums[right];
+        //     if(sum==target){
+        //         System.out.println("Present");
+        //         break;
+        //     }
+        //     else if(sum<target){
+        //         left++;
+        //     }
+        //     else{
+        //         right--;
+        //     }
+        // }    
          return result;
     }
 

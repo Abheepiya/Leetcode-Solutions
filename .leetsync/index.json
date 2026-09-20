@@ -62,12 +62,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1719334933,
-    "submissionId": 1300057441,
+    "timestamp": 1789893807,
+    "submissionId": 2147500834,
     "runtime": "4 ms",
     "runtimePercentile": 49.24540000000001,
-    "memory": "44.6 MB",
-    "memoryPercentile": 99.96749999999996
+    "memory": "46.5 MB",
+    "memoryPercentile": 71.84369999999996
    },
    "c": {
     "file": "solution.c",

@@ -4,7 +4,7 @@
 
 | Solution | Runtime | Memory | Solved |
 |---|---|---|---|
-| [java](./solution.java) | 4 ms (beats 49.2%) | 44.6 MB (beats 100.0%) | 2024-06-25 |
+| [java](./solution.java) | 4 ms (beats 49.2%) | 46.5 MB (beats 71.8%) | 2026-09-20 |
 | [c](./solution.c) | 113 ms (beats 7.5%) | 6.1 MB (beats 100.0%) | 2024-02-17 |
 
 ## Problem
@@ -58,3 +58,7 @@
 
 <p>&nbsp;</p>
 <strong>Follow-up:&nbsp;</strong>Can you come up with an algorithm that is less than <code>O(n<sup>2</sup>)</code><font face="monospace">&nbsp;</font>time complexity?
+
+---
+
+_Problem statements belong to LeetCode and are included for personal reference. Solutions are my own. This repository is not affiliated with LeetCode._
