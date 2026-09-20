@@ -6032,5 +6032,25 @@
    "Matrix",
    "Simulation"
   ]
+ },
+ "matrix-diagonal-sum": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1789890849,
+    "submissionId": 2147466477,
+    "runtime": "1 ms",
+    "runtimePercentile": 34.2713,
+    "memory": "46.6 MB",
+    "memoryPercentile": 6.099800000000014
+   }
+  },
+  "number": "1572",
+  "title": "Matrix Diagonal Sum",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Matrix"
+  ]
  }
 }
