@@ -6037,11 +6037,11 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1789890849,
-    "submissionId": 2147466477,
-    "runtime": "1 ms",
-    "runtimePercentile": 34.2713,
-    "memory": "46.6 MB",
+    "timestamp": 1789891293,
+    "submissionId": 2147471815,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "46.4 MB",
     "memoryPercentile": 6.099800000000014
    }
   },
