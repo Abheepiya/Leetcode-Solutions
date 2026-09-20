@@ -6011,5 +6011,26 @@
    "Binary Tree",
    "DP on Trees"
   ]
+ },
+ "transpose-matrix": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1789889967,
+    "submissionId": 2147455721,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "46.6 MB",
+    "memoryPercentile": 12.807600000000027
+   }
+  },
+  "number": "867",
+  "title": "Transpose Matrix",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Matrix",
+   "Simulation"
+  ]
  }
 }
