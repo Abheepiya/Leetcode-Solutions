@@ -6072,5 +6072,27 @@
    "Array",
    "Prefix Sum"
   ]
+ },
+ "how-many-numbers-are-smaller-than-the-current-number": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1789894032,
+    "submissionId": 2147503531,
+    "runtime": "15 ms",
+    "runtimePercentile": 8.098999999999997,
+    "memory": "47.1 MB",
+    "memoryPercentile": 5.416400000000008
+   }
+  },
+  "number": "1365",
+  "title": "How Many Numbers Are Smaller Than the Current Number",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sorting",
+   "Counting Sort"
+  ]
  }
 }
