@@ -1,0 +1,27 @@
+class Solution {
+    public String makeGood(String s) {
+        // two way i have to check i think
+        // current one is Caps of prev or Small of prev have to check
+
+        if (s.length()==1) return s;
+
+        Stack<Character> st = new Stack<>();
+
+        for(char c: s.toCharArray()){
+            if(st.isEmpty()){
+                st.push(c);
+                continue;
+            }
+            char top = st.peek();
+            // they should be same and cross compare
+            if((Character.toLowerCase(top)==Character.toLowerCase(c)) && ((Character.isUpperCase(top) && Character.isLowerCase(c)) || (Character.isLowerCase(top) && Character.isUpperCase(c)))){
+                // pop prev one
+                st.pop();
+            } else {
+                st.push(c);
+            }
+        }
+
+        return st.stream().map(Object::toString).collect(java.util.stream.Collectors.joining(""));
+    }
+}
