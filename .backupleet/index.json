@@ -6136,5 +6136,25 @@
    "Stack",
    "Simulation"
   ]
+ },
+ "convert-binary-number-in-a-linked-list-to-integer": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1790069107,
+    "submissionId": 2149549393,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "42.7 MB",
+    "memoryPercentile": 6.740199999999989
+   }
+  },
+  "number": "1290",
+  "title": "Convert Binary Number in a Linked List to Integer",
+  "difficulty": "Easy",
+  "tags": [
+   "Linked List",
+   "Math"
+  ]
  }
 }
