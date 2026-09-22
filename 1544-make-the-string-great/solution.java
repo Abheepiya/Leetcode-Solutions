@@ -5,23 +5,43 @@ class Solution {
 
         if (s.length()==1) return s;
 
-        Stack<Character> st = new Stack<>();
+        // Stack<Character> st = new Stack<>();
+
+        // for(char c: s.toCharArray()){
+        //     if(st.isEmpty()){
+        //         st.push(c);
+        //         continue;
+        //     }
+        //     char top = st.peek();
+        //     // they should be same and cross compare
+        //     if((Character.toLowerCase(top)==Character.toLowerCase(c)) && ((Character.isUpperCase(top) && Character.isLowerCase(c)) || (Character.isLowerCase(top) && Character.isUpperCase(c)))){
+        //         // pop prev one
+        //         st.pop();
+        //     } else {
+        //         st.push(c);
+        //     }
+        // }
+
+        // return st.stream().map(Object::toString).collect(java.util.stream.Collectors.joining(""));
+
+        StringBuilder sb = new StringBuilder();
 
         for(char c: s.toCharArray()){
-            if(st.isEmpty()){
-                st.push(c);
+            if(sb.length() == 0){
+                sb.append(c);
                 continue;
             }
-            char top = st.peek();
+            char top = sb.charAt(sb.length()-1);
             // they should be same and cross compare
             if((Character.toLowerCase(top)==Character.toLowerCase(c)) && ((Character.isUpperCase(top) && Character.isLowerCase(c)) || (Character.isLowerCase(top) && Character.isUpperCase(c)))){
                 // pop prev one
-                st.pop();
+                sb.deleteCharAt(sb.length() - 1); 
             } else {
-                st.push(c);
+                sb.append(c);
             }
-        }
 
-        return st.stream().map(Object::toString).collect(java.util.stream.Collectors.joining(""));
+        }
+        
+        return sb.toString();
     }
 }

@@ -6099,12 +6099,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1790063800,
-    "submissionId": 2149477571,
-    "runtime": "7 ms",
-    "runtimePercentile": 4.7535999999999925,
-    "memory": "44.4 MB",
-    "memoryPercentile": 7.21739999999998
+    "timestamp": 1790064566,
+    "submissionId": 2149486337,
+    "runtime": "2 ms",
+    "runtimePercentile": 95.628,
+    "memory": "43.4 MB",
+    "memoryPercentile": 34.48999999999998
    }
   },
   "number": "1544",
