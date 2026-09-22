@@ -6114,5 +6114,27 @@
    "String",
    "Stack"
   ]
+ },
+ "backspace-string-compare": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1790066472,
+    "submissionId": 2149510277,
+    "runtime": "1 ms",
+    "runtimePercentile": 92.2539,
+    "memory": "43 MB",
+    "memoryPercentile": 13.480599999999988
+   }
+  },
+  "number": "844",
+  "title": "Backspace String Compare",
+  "difficulty": "Easy",
+  "tags": [
+   "Two Pointers",
+   "String",
+   "Stack",
+   "Simulation"
+  ]
  }
 }
