@@ -6156,5 +6156,24 @@
    "Linked List",
    "Math"
   ]
+ },
+ "find-center-of-star-graph": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1790160574,
+    "submissionId": 2150786469,
+    "runtime": "36 ms",
+    "runtimePercentile": 5.787200000000002,
+    "memory": "122 MB",
+    "memoryPercentile": 13.38079999999996
+   }
+  },
+  "number": "1791",
+  "title": "Find Center of Star Graph",
+  "difficulty": "Easy",
+  "tags": [
+   "Graph Theory"
+  ]
  }
 }
