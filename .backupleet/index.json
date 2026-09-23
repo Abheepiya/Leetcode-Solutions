@@ -6161,12 +6161,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1790160574,
-    "submissionId": 2150786469,
-    "runtime": "36 ms",
-    "runtimePercentile": 5.787200000000002,
-    "memory": "122 MB",
-    "memoryPercentile": 13.38079999999996
+    "timestamp": 1790161130,
+    "submissionId": 2150794234,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "111.1 MB",
+    "memoryPercentile": 21.34139999999995
    }
   },
   "number": "1791",
