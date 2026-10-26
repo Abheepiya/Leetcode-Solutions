@@ -6194,5 +6194,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "customers-who-never-order": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1792994821,
+    "submissionId": 2181957342,
+    "runtime": "681 ms",
+    "runtimePercentile": 27.089899999999837,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "183",
+  "title": "Customers Who Never Order",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
