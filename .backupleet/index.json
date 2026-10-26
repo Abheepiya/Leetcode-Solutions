@@ -6175,5 +6175,24 @@
   "tags": [
    "Graph Theory"
   ]
+ },
+ "combine-two-tables": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1792993320,
+    "submissionId": 2181939852,
+    "runtime": "659 ms",
+    "runtimePercentile": 8.210500000000033,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "175",
+  "title": "Combine Two Tables",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
