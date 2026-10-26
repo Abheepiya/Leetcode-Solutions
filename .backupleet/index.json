@@ -6213,5 +6213,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "trips-and-users": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1792998074,
+    "submissionId": 2181996929,
+    "runtime": "1182 ms",
+    "runtimePercentile": 5.0040999999998865,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "262",
+  "title": "Trips and Users",
+  "difficulty": "Hard",
+  "tags": [
+   "Database"
+  ]
  }
 }
