@@ -6237,12 +6237,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1794556991,
-    "submissionId": 2195145564,
-    "runtime": "20 ms",
-    "runtimePercentile": 68.07799999999997,
-    "memory": "46.9 MB",
-    "memoryPercentile": 31.88339999999999
+    "timestamp": 1794557322,
+    "submissionId": 2195148125,
+    "runtime": "12 ms",
+    "runtimePercentile": 87.8163,
+    "memory": "46.7 MB",
+    "memoryPercentile": 40.54469999999999
    }
   },
   "number": "1047",
