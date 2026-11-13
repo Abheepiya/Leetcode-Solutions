@@ -106,7 +106,7 @@ Synced with [BackupLeet](https://github.com/Abheeshta-P/BackupLeet-ext).
 | 876 | [Middle of the Linked List](./0876-middle-of-the-linked-list/) | java |
 | 997 | [Find the Town Judge](./0997-find-the-town-judge/) | java |
 | 1021 | [Remove Outermost Parentheses](./1021-remove-outermost-parentheses/) | java |
-| 1047 | [Remove All Adjacent Duplicates In String](./1047-remove-all-adjacent-duplicates-in-string/) | java |
+| 1047 | [Remove All Adjacent Duplicates In String](./1047-remove-all-adjacent-duplicates-in-string/) | java, python |
 | 1068 | [Product Sales Analysis I](./1068-product-sales-analysis-i/) | mysql |
 | 1075 | [Project Employees I](./1075-project-employees-i/) | mysql |
 | 1141 | [User Activity for the Past 30 Days I](./1141-user-activity-for-the-past-30-days-i/) | mysql |
