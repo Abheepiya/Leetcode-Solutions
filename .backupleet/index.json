@@ -6261,5 +6261,27 @@
    "String",
    "Stack"
   ]
+ },
+ "number-of-students-unable-to-eat-lunch": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1794567567,
+    "submissionId": 2195231064,
+    "runtime": "2 ms",
+    "runtimePercentile": 52.5678,
+    "memory": "42.5 MB",
+    "memoryPercentile": 89.8441
+   }
+  },
+  "number": "1700",
+  "title": "Number of Students Unable to Eat Lunch",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Stack",
+   "Queue",
+   "Simulation"
+  ]
  }
 }
