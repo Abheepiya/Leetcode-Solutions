@@ -9,8 +9,9 @@ class Solution {
         // two loops is fine outer is sandwiches inner is student, after comming back of that loop ate?
 
         int n = students.length;
-        int count = 0;
-        for(int sa=0;sa<n;sa++){
+        // int count = 0;
+        int sa=0;
+        for(;sa<n;sa++){
             boolean ate = false;
             for(int st=0;st<n;st++){
                 if(students[st] == -1) continue;
@@ -22,9 +23,10 @@ class Solution {
             }
             if(!ate) break;
         }
-        for(int i=0;i<n;i++) {
-            if(students[i]!=-1) count++;
-        }
-        return count;
+        // for(int i=0;i<n;i++) {
+        //     if(students[i]!=-1) count++;
+        // }
+        // return count;
+        return n-sa;
     }
 }

@@ -6266,12 +6266,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1794567567,
-    "submissionId": 2195231064,
+    "timestamp": 1794567762,
+    "submissionId": 2195232568,
     "runtime": "2 ms",
     "runtimePercentile": 52.5678,
-    "memory": "42.5 MB",
-    "memoryPercentile": 89.8441
+    "memory": "43.1 MB",
+    "memoryPercentile": 12.377399999999998
    }
   },
   "number": "1700",
