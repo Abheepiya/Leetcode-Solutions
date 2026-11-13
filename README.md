@@ -139,7 +139,7 @@ Synced with [BackupLeet](https://github.com/Abheeshta-P/BackupLeet-ext).
 | 1661 | [Average Time of Process per Machine](./1661-average-time-of-process-per-machine/) | mysql |
 | 1667 | [Fix Names in a Table](./1667-fix-names-in-a-table/) | mysql |
 | 1683 | [Invalid Tweets](./1683-invalid-tweets/) | mysql |
-| 1700 | [Number of Students Unable to Eat Lunch](./1700-number-of-students-unable-to-eat-lunch/) | java |
+| 1700 | [Number of Students Unable to Eat Lunch](./1700-number-of-students-unable-to-eat-lunch/) | java, python |
 | 1729 | [Find Followers Count](./1729-find-followers-count/) | mysql |
 | 1731 | [The Number of Employees Which Report to Each Employee](./1731-the-number-of-employees-which-report-to-each-employee/) | mysql |
 | 1732 | [Find the Highest Altitude](./1732-find-the-highest-altitude/) | java |
