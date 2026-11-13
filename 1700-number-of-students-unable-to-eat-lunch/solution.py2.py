@@ -6,13 +6,25 @@ class Solution(object):
         :type sandwiches: List[int]
         :rtype: int
         """
-        studCount = Counter(students)
-        n = len(sandwiches)
-        for i in range (n):
-            if(studCount[sandwiches[i]] == 0): break
-            studCount[sandwiches[i]]-=1
-        else:
-            i = n
+        # studCount = Counter(students)
+        # n = len(sandwiches)
+        # for i in range (n):
+        #     if(studCount[sandwiches[i]] == 0): break
+        #     studCount[sandwiches[i]]-=1
+        # else:
+        #     i = n
         
-        return n - i
+        # return n - i
+
+        stud = [0, 0]
+
+        for st in students: stud[st]+=1
+
+        for sa in sandwiches:
+            if stud[sa] == 0: break
+            stud[sa] -= 1
+
+        return stud[0] + stud[1]
+        
+
         

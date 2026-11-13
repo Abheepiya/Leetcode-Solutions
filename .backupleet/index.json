@@ -6275,10 +6275,10 @@
    },
    "python": {
     "file": "solution.py2.py",
-    "timestamp": 1794568871,
-    "submissionId": 2195241094,
-    "runtime": "1 ms",
-    "runtimePercentile": 42.2939,
+    "timestamp": 1794569554,
+    "submissionId": 2195246242,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
     "memory": "12.2 MB",
     "memoryPercentile": 48.20790000000001
    }
