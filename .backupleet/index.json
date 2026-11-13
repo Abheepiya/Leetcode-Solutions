@@ -6232,5 +6232,25 @@
   "tags": [
    "Database"
   ]
+ },
+ "remove-all-adjacent-duplicates-in-string": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1794556991,
+    "submissionId": 2195145564,
+    "runtime": "20 ms",
+    "runtimePercentile": 68.07799999999997,
+    "memory": "46.9 MB",
+    "memoryPercentile": 31.88339999999999
+   }
+  },
+  "number": "1047",
+  "title": "Remove All Adjacent Duplicates In String",
+  "difficulty": "Easy",
+  "tags": [
+   "String",
+   "Stack"
+  ]
  }
 }
