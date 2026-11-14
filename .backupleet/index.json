@@ -6292,5 +6292,26 @@
    "Queue",
    "Simulation"
   ]
+ },
+ "number-of-recent-calls": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1794638421,
+    "submissionId": 2195749827,
+    "runtime": "25 ms",
+    "runtimePercentile": 10.080999999999992,
+    "memory": "61.6 MB",
+    "memoryPercentile": 6.877099999999844
+   }
+  },
+  "number": "933",
+  "title": "Number of Recent Calls",
+  "difficulty": "Easy",
+  "tags": [
+   "Design",
+   "Queue",
+   "Data Stream"
+  ]
  }
 }
