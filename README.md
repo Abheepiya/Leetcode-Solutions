@@ -104,7 +104,7 @@ Synced with [BackupLeet](https://github.com/Abheeshta-P/BackupLeet-ext).
 | 860 | [Lemonade Change](./0860-lemonade-change/) | java |
 | 867 | [Transpose Matrix](./0867-transpose-matrix/) | java |
 | 876 | [Middle of the Linked List](./0876-middle-of-the-linked-list/) | java |
-| 933 | [Number of Recent Calls](./0933-number-of-recent-calls/) | java |
+| 933 | [Number of Recent Calls](./0933-number-of-recent-calls/) | java, python |
 | 997 | [Find the Town Judge](./0997-find-the-town-judge/) | java |
 | 1021 | [Remove Outermost Parentheses](./1021-remove-outermost-parentheses/) | java |
 | 1047 | [Remove All Adjacent Duplicates In String](./1047-remove-all-adjacent-duplicates-in-string/) | java, python |
