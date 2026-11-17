@@ -10,15 +10,20 @@ class Solution(object):
         :type head: ListNode
         :rtype: bool
         """
-        if not head or not head.next: 
+        # if not head or not head.next: 
+        if not head:
             return False
         slow = head
-        fast = head.next.next
-        while(fast):
+        # fast = head.next.next
+        fast = head
+        # while(fast):
+        while(fast and fast.next):
+            slow = slow.next
+            fast = fast.next.next
             if slow is fast:
                 return True
-            slow = slow.next
-            if not fast.next: return False
-            fast = fast.next.next
+            # slow = slow.next
+            # if not fast.next: return False
+            # fast = fast.next.next
         return False
         
