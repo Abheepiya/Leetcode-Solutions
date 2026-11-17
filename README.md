@@ -36,7 +36,7 @@ Synced with [BackupLeet](https://github.com/Abheeshta-P/BackupLeet-ext).
 | 121 | [Best Time to Buy and Sell Stock](./0121-best-time-to-buy-and-sell-stock/) | java |
 | 125 | [Valid Palindrome](./0125-valid-palindrome/) | java, cpp |
 | 136 | [Single Number](./0136-single-number/) | java |
-| 141 | [Linked List Cycle](./0141-linked-list-cycle/) | java |
+| 141 | [Linked List Cycle](./0141-linked-list-cycle/) | java, python |
 | 144 | [Binary Tree Preorder Traversal](./0144-binary-tree-preorder-traversal/) | java |
 | 145 | [Binary Tree Postorder Traversal](./0145-binary-tree-postorder-traversal/) | java |
 | 160 | [Intersection of Two Linked Lists](./0160-intersection-of-two-linked-lists/) | java |
