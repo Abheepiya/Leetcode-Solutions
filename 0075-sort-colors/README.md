@@ -5,6 +5,7 @@
 | Solution | Runtime | Memory | Solved |
 |---|---|---|---|
 | [java](./solution.java) | 0 ms (beats 100.0%) | 41.6 MB (beats 100.0%) | 2024-06-30 |
+| [python](./solution.py2.py) | 4 ms (beats 12.9%) | 12.2 MB (beats 51.5%) | 2026-11-17 |
 
 ## Problem
 
@@ -51,3 +52,7 @@
 <p>&nbsp;</p>
 <p><strong>Follow up:</strong>&nbsp;Could you come up with a one-pass algorithm using only&nbsp;constant extra space?</p>
 
+
+---
+
+_Problem statements belong to LeetCode and are included for personal reference. Solutions are my own. This repository is not affiliated with LeetCode._

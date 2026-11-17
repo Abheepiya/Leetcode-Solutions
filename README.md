@@ -210,7 +210,7 @@ Synced with [BackupLeet](https://github.com/Abheeshta-P/BackupLeet-ext).
 | 67 | [Add Binary](./0067-add-binary/) | java |
 | 73 | [Set Matrix Zeroes](./0073-set-matrix-zeroes/) | java |
 | 74 | [Search a 2D Matrix](./0074-search-a-2d-matrix/) | java |
-| 75 | [Sort Colors](./0075-sort-colors/) | java |
+| 75 | [Sort Colors](./0075-sort-colors/) | java, python |
 | 78 | [Subsets](./0078-subsets/) | java |
 | 81 | [Search in Rotated Sorted Array II](./0081-search-in-rotated-sorted-array-ii/) | java |
 | 90 | [Subsets II](./0090-subsets-ii/) | java |
