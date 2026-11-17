@@ -69,7 +69,7 @@ Synced with [BackupLeet](https://github.com/Abheeshta-P/BackupLeet-ext).
 | 342 | [Power of Four](./0342-power-of-four/) | java |
 | 344 | [Reverse String](./0344-reverse-string/) | java |
 | 345 | [Reverse Vowels of a String](./0345-reverse-vowels-of-a-string/) | java |
-| 349 | [Intersection of Two Arrays](./0349-intersection-of-two-arrays/) | java |
+| 349 | [Intersection of Two Arrays](./0349-intersection-of-two-arrays/) | java, python |
 | 350 | [Intersection of Two Arrays II](./0350-intersection-of-two-arrays-ii/) | java |
 | 367 | [Valid Perfect Square](./0367-valid-perfect-square/) | java |
 | 387 | [First Unique Character in a String](./0387-first-unique-character-in-a-string/) | java |
