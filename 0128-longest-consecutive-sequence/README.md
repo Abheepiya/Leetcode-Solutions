@@ -5,6 +5,7 @@
 | Solution | Runtime | Memory | Solved |
 |---|---|---|---|
 | [java](./solution.java) | 1124 ms (beats 5.3%) | 62 MB (beats 100.0%) | 2024-06-06 |
+| [python](./solution.py2.py) | 79 ms (beats 17.6%) | 20.4 MB (beats 99.5%) | 2026-11-20 |
 
 ## Problem
 
@@ -43,3 +44,7 @@
 	<li><code>-10<sup>9</sup> &lt;= nums[i] &lt;= 10<sup>9</sup></code></li>
 </ul>
 
+
+---
+
+_Problem statements belong to LeetCode and are included for personal reference. Solutions are my own. This repository is not affiliated with LeetCode._

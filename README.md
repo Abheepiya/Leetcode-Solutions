@@ -218,7 +218,7 @@ Synced with [BackupLeet](https://github.com/Abheeshta-P/BackupLeet-ext).
 | 98 | [Validate Binary Search Tree](./0098-validate-binary-search-tree/) | java |
 | 102 | [Binary Tree Level Order Traversal](./0102-binary-tree-level-order-traversal/) | java |
 | 105 | [Construct Binary Tree from Preorder and Inorder Traversal](./0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | java |
-| 128 | [Longest Consecutive Sequence](./0128-longest-consecutive-sequence/) | java |
+| 128 | [Longest Consecutive Sequence](./0128-longest-consecutive-sequence/) | java, python |
 | 134 | [Gas Station](./0134-gas-station/) | java |
 | 142 | [Linked List Cycle II](./0142-linked-list-cycle-ii/) | java |
 | 146 | [LRU Cache](./0146-lru-cache/) | java |
