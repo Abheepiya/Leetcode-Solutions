@@ -201,7 +201,7 @@ Synced with [BackupLeet](https://github.com/Abheeshta-P/BackupLeet-ext).
 | 48 | [Rotate Image](./0048-rotate-image/) | java |
 | 49 | [Group Anagrams](./0049-group-anagrams/) | java |
 | 50 | [Pow(x, n)](./0050-powx-n/) | java |
-| 53 | [Maximum Subarray](./0053-maximum-subarray/) | java |
+| 53 | [Maximum Subarray](./0053-maximum-subarray/) | java, python |
 | 54 | [Spiral Matrix](./0054-spiral-matrix/) | java |
 | 55 | [Jump Game](./0055-jump-game/) | java |
 | 56 | [Merge Intervals](./0056-merge-intervals/) | java |

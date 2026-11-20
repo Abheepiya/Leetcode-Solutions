@@ -5,6 +5,7 @@
 | Solution | Runtime | Memory | Solved |
 |---|---|---|---|
 | [java](./solution.java) | 1 ms (beats 100.0%) | 57 MB (beats 100.0%) | 2024-06-30 |
+| [python](./solution.py2.py) | 55 ms (beats 82.0%) | 22 MB (beats 8.0%) | 2026-11-20 |
 
 ## Problem
 
@@ -46,3 +47,7 @@
 <p>&nbsp;</p>
 <p><strong>Follow up:</strong> If you have figured out the <code>O(n)</code> solution, try coding another solution using the <strong>divide and conquer</strong> approach, which is more subtle.</p>
 
+
+---
+
+_Problem statements belong to LeetCode and are included for personal reference. Solutions are my own. This repository is not affiliated with LeetCode._
