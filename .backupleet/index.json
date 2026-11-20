@@ -6349,5 +6349,26 @@
    "Queue",
    "Data Stream"
   ]
+ },
+ "count-complete-substrings": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1795156326,
+    "submissionId": 2199799196,
+    "runtime": "402 ms",
+    "runtimePercentile": 17.543300000000013,
+    "memory": "47.5 MB",
+    "memoryPercentile": 28.0702
+   }
+  },
+  "number": "2953",
+  "title": "Count Complete Substrings",
+  "difficulty": "Hard",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Sliding Window"
+  ]
  }
 }
