@@ -6388,5 +6388,26 @@
    "String",
    "Sliding Window"
   ]
+ },
+ "wiggle-subsequence": {
+  "solutions": {
+   "python": {
+    "file": "solution.py2.py",
+    "timestamp": 1795332421,
+    "submissionId": 2201118790,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "12.1 MB",
+    "memoryPercentile": 76.4493
+   }
+  },
+  "number": "376",
+  "title": "Wiggle Subsequence",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Greedy"
+  ]
  }
 }
