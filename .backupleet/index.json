@@ -6428,5 +6428,28 @@
   "tags": [
    "String"
   ]
+ },
+ "product-of-the-last-k-numbers": {
+  "solutions": {
+   "python": {
+    "file": "solution.py2.py",
+    "timestamp": 1795416476,
+    "submissionId": 2201732686,
+    "runtime": "162 ms",
+    "runtimePercentile": 63.82510000000006,
+    "memory": "28.7 MB",
+    "memoryPercentile": 42.7278
+   }
+  },
+  "number": "1352",
+  "title": "Product of the Last K Numbers",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Design",
+   "Data Stream",
+   "Prefix Sum"
+  ]
  }
 }
