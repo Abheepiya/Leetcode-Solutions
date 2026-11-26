@@ -6451,5 +6451,28 @@
    "Data Stream",
    "Prefix Sum"
   ]
+ },
+ "maximum-sum-circular-subarray": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1795693233,
+    "submissionId": 2203864203,
+    "runtime": "6 ms",
+    "runtimePercentile": 85.59360000000001,
+    "memory": "50.2 MB",
+    "memoryPercentile": 92.03469999999999
+   }
+  },
+  "number": "918",
+  "title": "Maximum Sum Circular Subarray",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Divide and Conquer",
+   "Dynamic Programming",
+   "Queue",
+   "Monotonic Queue"
+  ]
  }
 }
