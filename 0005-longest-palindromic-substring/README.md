@@ -6,6 +6,7 @@
 |---|---|---|---|
 | [java](./solution.java) | 15 ms (beats 66.2%) | 42.1 MB (beats 99.8%) | 2025-01-08 |
 | [python](./solution.py2.py) | 444 ms (beats 47.1%) | 12.2 MB (beats 50.1%) | 2026-12-03 |
+| [python3](./solution.py) | 324 ms (beats 44.7%) | 19.3 MB (beats 17.0%) | 2026-12-03 |
 
 ## Problem
 

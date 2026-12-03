@@ -181,7 +181,7 @@ Synced with [BackupLeet](https://github.com/Abheeshta-P/BackupLeet-ext).
 |---|---|---|
 | 2 | [Add Two Numbers](./0002-add-two-numbers/) | java |
 | 3 | [Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/) | java |
-| 5 | [Longest Palindromic Substring](./0005-longest-palindromic-substring/) | java, python |
+| 5 | [Longest Palindromic Substring](./0005-longest-palindromic-substring/) | java, python, python3 |
 | 6 | [Zigzag Conversion](./0006-zigzag-conversion/) | java |
 | 7 | [Reverse Integer](./0007-reverse-integer/) | java, cpp |
 | 8 | [String to Integer (atoi)](./0008-string-to-integer-atoi/) | java |
