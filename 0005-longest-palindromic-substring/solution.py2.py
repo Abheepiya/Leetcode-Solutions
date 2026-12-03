@@ -6,7 +6,7 @@ class Solution(object):
         """
         start = 0
         end = 0
-
+        
         for i in range(len(s)):
             # disperse from middle, both as even and odd
 

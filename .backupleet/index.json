@@ -2582,12 +2582,12 @@
    },
    "python": {
     "file": "solution.py2.py",
-    "timestamp": 1796302999,
-    "submissionId": 2208634376,
-    "runtime": "412 ms",
-    "runtimePercentile": 55.16329999999988,
-    "memory": "12.3 MB",
-    "memoryPercentile": 26.366299999999995
+    "timestamp": 1796303320,
+    "submissionId": 2208637558,
+    "runtime": "444 ms",
+    "runtimePercentile": 47.1208999999999,
+    "memory": "12.2 MB",
+    "memoryPercentile": 50.125299999999996
    }
   },
   "number": "5",
