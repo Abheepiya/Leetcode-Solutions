@@ -5,7 +5,7 @@
 | Solution | Runtime | Memory | Solved |
 |---|---|---|---|
 | [oraclesql](./solution.oracle.sql) | 472 ms (beats 56.7%) | 0B (beats 100.0%) | 2026-12-03 |
-| [mysql](./solution.sql) | 1314 ms (beats 5.0%) | 0B (beats 100.0%) | 2026-12-03 |
+| [mysql](./solution.sql) | 1064 ms (beats 5.0%) | 0B (beats 100.0%) | 2026-12-03 |
 
 ## Problem
 
