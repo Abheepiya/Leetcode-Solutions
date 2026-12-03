@@ -42,7 +42,7 @@ Synced with [BackupLeet](https://github.com/Abheeshta-P/BackupLeet-ext).
 | 160 | [Intersection of Two Linked Lists](./0160-intersection-of-two-linked-lists/) | java |
 | 169 | [Majority Element](./0169-majority-element/) | java |
 | 175 | [Combine Two Tables](./0175-combine-two-tables/) | mysql |
-| 181 | [Employees Earning More Than Their Managers](./0181-employees-earning-more-than-their-managers/) | oraclesql |
+| 181 | [Employees Earning More Than Their Managers](./0181-employees-earning-more-than-their-managers/) | oraclesql, mysql |
 | 182 | [Duplicate Emails](./0182-duplicate-emails/) | mysql |
 | 183 | [Customers Who Never Order](./0183-customers-who-never-order/) | mysql |
 | 196 | [Delete Duplicate Emails](./0196-delete-duplicate-emails/) | mysql |

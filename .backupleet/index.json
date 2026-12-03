@@ -6485,6 +6485,15 @@
     "runtimePercentile": 56.704000000000015,
     "memory": "0B",
     "memoryPercentile": 100
+   },
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1796291030,
+    "submissionId": 2208534600,
+    "runtime": "1314 ms",
+    "runtimePercentile": 5.009200000000034,
+    "memory": "0B",
+    "memoryPercentile": 100
    }
   },
   "number": "181",

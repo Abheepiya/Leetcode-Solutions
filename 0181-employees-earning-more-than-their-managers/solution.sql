@@ -1,0 +1,10 @@
+# Write your MySQL query statement below
+-- every one is employee, including manger --> self join/innerjoin
+
+SELECT e1.name as Employee
+FROM Employee e1 
+WHERE e1.salary > (
+    SELECT e2.salary
+    FROM Employee e2
+    WHERE e1.managerId = e2.id
+)
