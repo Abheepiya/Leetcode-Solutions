@@ -6488,10 +6488,10 @@
    },
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1796291238,
-    "submissionId": 2208536531,
-    "runtime": "402 ms",
-    "runtimePercentile": 43.449399999999976,
+    "timestamp": 1796291320,
+    "submissionId": 2208537301,
+    "runtime": "384 ms",
+    "runtimePercentile": 47.87029999999999,
     "memory": "0B",
     "memoryPercentile": 100
    }
