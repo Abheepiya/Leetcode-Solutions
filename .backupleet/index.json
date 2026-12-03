@@ -6474,5 +6474,24 @@
    "Queue",
    "Monotonic Queue"
   ]
+ },
+ "employees-earning-more-than-their-managers": {
+  "solutions": {
+   "oraclesql": {
+    "file": "solution.oracle.sql",
+    "timestamp": 1796290830,
+    "submissionId": 2208532833,
+    "runtime": "472 ms",
+    "runtimePercentile": 56.704000000000015,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "181",
+  "title": "Employees Earning More Than Their Managers",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
