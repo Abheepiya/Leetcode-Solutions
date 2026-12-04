@@ -6520,5 +6520,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "rank-scores": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1796367206,
+    "submissionId": 2209144576,
+    "runtime": "274 ms",
+    "runtimePercentile": 68.86100000000003,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "178",
+  "title": "Rank Scores",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
