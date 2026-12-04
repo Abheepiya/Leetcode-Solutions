@@ -6539,5 +6539,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "nth-highest-salary": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1796368858,
+    "submissionId": 2209162854,
+    "runtime": "375 ms",
+    "runtimePercentile": 79.03330000000001,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "177",
+  "title": "Nth Highest Salary",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
