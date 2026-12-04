@@ -225,7 +225,7 @@ Synced with [BackupLeet](https://github.com/Abheeshta-P/BackupLeet-ext).
 | 142 | [Linked List Cycle II](./0142-linked-list-cycle-ii/) | java |
 | 146 | [LRU Cache](./0146-lru-cache/) | java |
 | 148 | [Sort List](./0148-sort-list/) | java |
-| 151 | [Reverse Words in a String](./0151-reverse-words-in-a-string/) | java |
+| 151 | [Reverse Words in a String](./0151-reverse-words-in-a-string/) | java, python3 |
 | 152 | [Maximum Product Subarray](./0152-maximum-product-subarray/) | java |
 | 153 | [Find Minimum in Rotated Sorted Array](./0153-find-minimum-in-rotated-sorted-array/) | java |
 | 155 | [Min Stack](./0155-min-stack/) | java |

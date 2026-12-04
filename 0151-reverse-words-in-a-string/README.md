@@ -5,6 +5,7 @@
 | Solution | Runtime | Memory | Solved |
 |---|---|---|---|
 | [java](./solution.java) | 7 ms (beats 73.9%) | 42.7 MB (beats 99.7%) | 2024-11-21 |
+| [python3](./solution.py) | 1 ms (beats 45.1%) | 19.3 MB (beats 37.9%) | 2026-12-04 |
 
 ## Problem
 
@@ -52,3 +53,7 @@
 <p>&nbsp;</p>
 <p><b data-stringify-type="bold">Follow-up:&nbsp;</b>If the string data type is mutable in your language, can&nbsp;you solve it&nbsp;<b data-stringify-type="bold">in-place</b>&nbsp;with&nbsp;<code data-stringify-type="code">O(1)</code>&nbsp;extra space?</p>
 
+
+---
+
+_Problem statements belong to LeetCode and are included for personal reference. Solutions are my own. This repository is not affiliated with LeetCode._
