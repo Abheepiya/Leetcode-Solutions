@@ -13,9 +13,20 @@
 --     LIMIT 1 OFFSET 1
 -- ) AS SecondHighestSalary;
 
-SELECT MAX(salary) AS SecondHighestSalary
-FROM Employee
-WHERE salary<(
-    SELECT MAX(salary)
-    FROM Employee
-);
+-- SELECT MAX(salary) AS SecondHighestSalary
+-- FROM Employee
+-- WHERE salary<(
+--     SELECT MAX(salary)
+--     FROM Employee
+-- );
+
+SELECT (
+    SELECT salary
+    FROM (
+        SELECT DISTINCT salary, DENSE_RANK() OVER(
+            ORDER BY salary DESC
+        ) as rnk
+        FROM Employee
+    ) as t
+    WHERE rnk = 2
+) AS SecondHighestSalary
