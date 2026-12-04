@@ -2247,12 +2247,12 @@
    },
    "python3": {
     "file": "solution.py",
-    "timestamp": 1796393556,
-    "submissionId": 2209383089,
-    "runtime": "1 ms",
-    "runtimePercentile": 45.0616,
-    "memory": "19.3 MB",
-    "memoryPercentile": 37.8631
+    "timestamp": 1796394388,
+    "submissionId": 2209391358,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "19.1 MB",
+    "memoryPercentile": 89.9179
    }
   },
   "number": "151",
