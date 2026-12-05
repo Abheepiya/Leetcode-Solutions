@@ -6567,5 +6567,29 @@
   "tags": [
    "Database"
   ]
+ },
+ "sliding-window-maximum": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1796453405,
+    "submissionId": 2209797347,
+    "runtime": "28 ms",
+    "runtimePercentile": 90.86549999999997,
+    "memory": "142.8 MB",
+    "memoryPercentile": 85.43229999999987
+   }
+  },
+  "number": "239",
+  "title": "Sliding Window Maximum",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Queue",
+   "Sliding Window",
+   "Heap (Priority Queue)",
+   "Monotonic Queue",
+   "Range Minimum/Maximum Query"
+  ]
  }
 }
