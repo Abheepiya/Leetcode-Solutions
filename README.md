@@ -322,7 +322,7 @@ Synced with [BackupLeet](https://github.com/Abheeshta-P/BackupLeet-ext).
 | 84 | [Largest Rectangle in Histogram](./0084-largest-rectangle-in-histogram/) | java |
 | 135 | [Candy](./0135-candy/) | java |
 | 185 | [Department Top Three Salaries](./0185-department-top-three-salaries/) | mysql |
-| 239 | [Sliding Window Maximum](./0239-sliding-window-maximum/) | java |
+| 239 | [Sliding Window Maximum](./0239-sliding-window-maximum/) | java, python3 |
 | 262 | [Trips and Users](./0262-trips-and-users/) | mysql |
 | 410 | [Split Array Largest Sum](./0410-split-array-largest-sum/) | java |
 | 493 | [Reverse Pairs](./0493-reverse-pairs/) | java |

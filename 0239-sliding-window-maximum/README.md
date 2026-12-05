@@ -5,6 +5,7 @@
 | Solution | Runtime | Memory | Solved |
 |---|---|---|---|
 | [java](./solution.java) | 28 ms (beats 90.9%) | 142.8 MB (beats 85.4%) | 2026-12-05 |
+| [python3](./solution.py) | 166 ms (beats 89.7%) | 34.6 MB (beats 78.1%) | 2026-12-05 |
 
 ## Problem
 
