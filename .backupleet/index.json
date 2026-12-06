@@ -4076,10 +4076,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1796555627,
-    "submissionId": 2210720473,
-    "runtime": "528 ms",
-    "runtimePercentile": 72.7499,
+    "timestamp": 1796555747,
+    "submissionId": 2210721502,
+    "runtime": "532 ms",
+    "runtimePercentile": 71.07679999999999,
     "memory": "0B",
     "memoryPercentile": 100
    }

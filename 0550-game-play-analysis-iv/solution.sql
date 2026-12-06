@@ -28,13 +28,13 @@
 
 
 -- SELECT ROUND(COUNT(*) / COUNT(player_id), 2.0) AS fraction  
-SELECT ROUND(COUNT(DISTINCT player_id) / (SELECT COUNT(DISTINCT player_id) FROM Activity), 2.0) AS fraction  
-FROM (
-    -- SELECT event_date as cur_date_login, MIN(event_date) OVER(partition by player_id order by event_date) min_date, LEAD(event_date) OVER(partition by player_id order by event_date) next_date_login, player_id
-    SELECT event_date as cur_date_login, MIN(event_date) OVER(partition by player_id) min_date, LEAD(event_date) OVER(partition by player_id order by event_date) next_date_login, player_id    
-    from Activity
-) as t
-WHERE min_date = cur_date_login AND DATEDIFF(next_date_login, cur_date_login) = 1
+-- SELECT ROUND(COUNT(DISTINCT player_id) / (SELECT COUNT(DISTINCT player_id) FROM Activity), 2.0) AS fraction  
+-- FROM (
+--     -- SELECT event_date as cur_date_login, MIN(event_date) OVER(partition by player_id order by event_date) min_date, LEAD(event_date) OVER(partition by player_id order by event_date) next_date_login, player_id
+--     SELECT event_date as cur_date_login, MIN(event_date) OVER(partition by player_id) min_date, LEAD(event_date) OVER(partition by player_id order by event_date) next_date_login, player_id    
+--     from Activity
+-- ) as t
+-- WHERE min_date = cur_date_login AND DATEDIFF(next_date_login, cur_date_login) = 1
 
 
 -- SELECT ROUND(success_query/COUNT(*),2) AS fraction  
@@ -59,3 +59,15 @@ right join(
 ) as M
 on(A.player_id = M.player_id and datediff(event_date, m_date) = 1)
 */
+
+
+
+
+WITH first_login AS (
+    SELECT event_date as cur_date_login, MIN(event_date) OVER(partition by player_id) min_date, LEAD(event_date) OVER(partition by player_id order by event_date) next_date_login, player_id    
+    FROM Activity
+)
+
+SELECT ROUND(COUNT(DISTINCT player_id) / (SELECT COUNT(DISTINCT player_id) FROM Activity), 2.0) AS fraction  
+FROM first_login
+WHERE min_date = cur_date_login AND DATEDIFF(next_date_login, cur_date_login) = 1
