@@ -3466,10 +3466,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1743780511,
-    "submissionId": 1596674418,
-    "runtime": "577 ms",
-    "runtimePercentile": 25.839099999999956,
+    "timestamp": 1796551225,
+    "submissionId": 2210685165,
+    "runtime": "338 ms",
+    "runtimePercentile": 93.5325,
     "memory": "0B",
     "memoryPercentile": 100
    }
