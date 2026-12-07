@@ -4457,12 +4457,12 @@
    },
    "python3": {
     "file": "solution.py",
-    "timestamp": 1796628907,
-    "submissionId": 2211303229,
+    "timestamp": 1796630043,
+    "submissionId": 2211313878,
     "runtime": "0 ms",
     "runtimePercentile": 100,
-    "memory": "19.2 MB",
-    "memoryPercentile": 58.30720000000001
+    "memory": "19 MB",
+    "memoryPercentile": 83.1466
    }
   },
   "number": "119",

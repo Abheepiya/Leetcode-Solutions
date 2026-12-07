@@ -17,5 +17,17 @@ class Solution:
     def getRow(self, rowIndex: int) -> list[int]:
         # row index row in pt have to return
 
-        return self.helper(rowIndex)
+        # return self.helper(rowIndex)
+
+        final = [1]
+        # row
+        for r in range (1, rowIndex + 1):
+            temp = [1] * (r+1) # for each row +1 times the 1 comes
+
+            for c in range(1, r):
+                temp[c] = final[c-1]+final[c]
+            
+            final = temp
+
+        return final
         
