@@ -19,15 +19,22 @@ class Solution:
 
         # return self.helper(rowIndex)
 
-        final = [1]
+        # final = [1]
         # row
-        for r in range (1, rowIndex + 1):
-            temp = [1] * (r+1) # for each row +1 times the 1 comes
+        # for r in range (1, rowIndex + 1):
+        #     temp = [1] * (r+1) # for each row +1 times the 1 comes
 
-            for c in range(1, r):
-                temp[c] = final[c-1]+final[c]
+        #     for c in range(1, r):
+        #         temp[c] = final[c-1]+final[c]
             
-            final = temp
+        #     final = temp
+
+
+        final = [1] * (rowIndex + 1)
+        for r in range(1,rowIndex+1):
+            # we want prev value so shouldnt be overriden hence come from back
+            for c in range(r-1, 0, -1):
+                final[c] += final[c-1]
 
         return final
         
