@@ -6618,5 +6618,24 @@
    "Monotonic Queue",
    "Range Minimum/Maximum Query"
   ]
+ },
+ "department-highest-salary": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1796646209,
+    "submissionId": 2211487560,
+    "runtime": "896 ms",
+    "runtimePercentile": 34.40799999999996,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "184",
+  "title": "Department Highest Salary",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
