@@ -1,0 +1,21 @@
+class Solution:
+    def helper(self, r):
+        if r == 0:
+            return [1]
+        elif r == 1:
+            return [1,1]
+
+        prev_row = self.helper(r-1)
+        new_row = []
+        for i in range (r+1):
+            if i == 0 or i == r:
+                new_row.append(1)
+            else:
+                new_row.append(prev_row[i-1] + prev_row[i])
+        return new_row
+
+    def getRow(self, rowIndex: int) -> list[int]:
+        # row index row in pt have to return
+
+        return self.helper(rowIndex)
+        
