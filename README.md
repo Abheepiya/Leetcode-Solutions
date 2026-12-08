@@ -8,7 +8,7 @@ Synced with [BackupLeet](https://github.com/Abheeshta-P/BackupLeet-ext).
 
 | # | Title | Languages |
 |---|---|---|
-| 1 | [Two Sum](./0001-two-sum/) | java, c |
+| 1 | [Two Sum](./0001-two-sum/) | java, c, python3 |
 | 9 | [Palindrome Number](./0009-palindrome-number/) | c, java |
 | 13 | [Roman to Integer](./0013-roman-to-integer/) | java |
 | 14 | [Longest Common Prefix](./0014-longest-common-prefix/) | java |
