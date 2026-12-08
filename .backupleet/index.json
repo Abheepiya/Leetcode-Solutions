@@ -6637,5 +6637,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "game-play-analysis-i": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1796707147,
+    "submissionId": 2212015700,
+    "runtime": "421 ms",
+    "runtimePercentile": 94.73719999999996,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "511",
+  "title": "Game Play Analysis I",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
