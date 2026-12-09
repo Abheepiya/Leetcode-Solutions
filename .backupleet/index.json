@@ -6665,5 +6665,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "human-traffic-of-stadium": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1796798630,
+    "submissionId": 2212924758,
+    "runtime": "311 ms",
+    "runtimePercentile": 83.93909999999994,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "601",
+  "title": "Human Traffic of Stadium",
+  "difficulty": "Hard",
+  "tags": [
+   "Database"
+  ]
  }
 }
