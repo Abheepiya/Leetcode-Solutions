@@ -24,15 +24,23 @@ WITH more_than_100_rank AS (
     SELECT id, visit_date, people, id - ROW_NUMBER() OVER(ORDER BY id) as grp
     FROM Stadium
     WHERE people>=100
-)
-
-SELECT id, visit_date, people
-FROM more_than_100_rank
-WHERE grp IN (
+), valid_grp AS (
     SELECT grp
     FROM more_than_100_rank
     GROUP BY grp
     HAVING COUNT(*)>=3
 )
 
+-- SELECT id, visit_date, people
+-- FROM more_than_100_rank
+-- WHERE grp IN (
+--     SELECT grp
+--     FROM more_than_100_rank
+--     GROUP BY grp
+--     HAVING COUNT(*)>=3
+-- )
+
 -- or can join
+SELECT id, visit_date, people
+FROM more_than_100_rank m JOIN valid_grp v ON m.grp = v.grp 
+ORDER BY visit_date ASC

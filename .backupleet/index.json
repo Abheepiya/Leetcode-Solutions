@@ -6670,10 +6670,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1796801756,
-    "submissionId": 2212962102,
-    "runtime": "331 ms",
-    "runtimePercentile": 68.86609999999995,
+    "timestamp": 1796802035,
+    "submissionId": 2212964766,
+    "runtime": "340 ms",
+    "runtimePercentile": 62.750299999999946,
     "memory": "0B",
     "memoryPercentile": 100
    }
