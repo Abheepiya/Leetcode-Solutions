@@ -6684,5 +6684,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "customer-placing-the-largest-number-of-orders": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1796884272,
+    "submissionId": 2213710242,
+    "runtime": "512 ms",
+    "runtimePercentile": 39.45929999999994,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "586",
+  "title": "Customer Placing the Largest Number of Orders",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
