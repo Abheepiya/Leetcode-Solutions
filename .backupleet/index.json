@@ -6689,10 +6689,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1796884272,
-    "submissionId": 2213710242,
-    "runtime": "512 ms",
-    "runtimePercentile": 39.45929999999994,
+    "timestamp": 1796885904,
+    "submissionId": 2213734130,
+    "runtime": "411 ms",
+    "runtimePercentile": 74.98729999999992,
     "memory": "0B",
     "memoryPercentile": 100
    }
