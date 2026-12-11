@@ -28,13 +28,19 @@
 --     FROM red_sales
 -- )
 
+-- SELECT name
+-- FROM SalesPerson
+-- WHERE sales_id NOT IN (
+--     SELECT sales_id
+--     FROM Orders INNER JOIN Company USING(com_id) 
+--     WHERE name = "RED"
+-- )
+
 SELECT name
-FROM SalesPerson
-WHERE sales_id NOT IN (
-    SELECT sales_id
-    FROM Orders INNER JOIN Company USING(com_id) 
-    WHERE name = "RED"
+FROM SalesPerson s
+WHERE NOT EXISTS (
+    SELECT 1
+    FROM Orders o INNER JOIN Company USING(com_id) 
+    WHERE o.sales_id = s.sales_id AND name = "RED" 
 )
-
-
 
