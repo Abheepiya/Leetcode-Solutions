@@ -6703,5 +6703,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "sales-person": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1796996197,
+    "submissionId": 2214762226,
+    "runtime": "1799 ms",
+    "runtimePercentile": 29.44220000000023,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "607",
+  "title": "Sales Person",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
