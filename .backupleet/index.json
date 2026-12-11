@@ -6708,10 +6708,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1796996197,
-    "submissionId": 2214762226,
-    "runtime": "1799 ms",
-    "runtimePercentile": 29.44220000000023,
+    "timestamp": 1796997161,
+    "submissionId": 2214772286,
+    "runtime": "1650 ms",
+    "runtimePercentile": 38.29350000000027,
     "memory": "0B",
     "memoryPercentile": 100
    }

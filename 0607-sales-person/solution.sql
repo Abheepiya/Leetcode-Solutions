@@ -12,23 +12,29 @@
 -- )
 -- )
 
-WITH red_sales AS (
-    SELECT sales_id
-    FROM Orders
-    WHERE com_id = (
-        SELECT com_id
-        FROM Company 
-        WHERE name = 'RED'
-))
+-- WITH red_sales AS (
+--     SELECT sales_id
+--     FROM Orders
+--     WHERE com_id = (
+--         SELECT com_id
+--         FROM Company 
+--         WHERE name = 'RED'
+-- ))
+
+-- SELECT name
+-- FROM SalesPerson
+-- WHERE sales_id NOT IN (
+--     SELECT sales_id
+--     FROM red_sales
+-- )
 
 SELECT name
 FROM SalesPerson
 WHERE sales_id NOT IN (
     SELECT sales_id
-    FROM red_sales
+    FROM Orders INNER JOIN Company USING(com_id) 
+    WHERE name = "RED"
 )
-
-
 
 
 
