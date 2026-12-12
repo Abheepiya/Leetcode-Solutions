@@ -6722,5 +6722,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "tree-node": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1797077567,
+    "submissionId": 2215396808,
+    "runtime": "579 ms",
+    "runtimePercentile": 32.07380000000001,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "608",
+  "title": "Tree Node",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
