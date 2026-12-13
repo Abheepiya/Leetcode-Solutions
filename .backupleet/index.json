@@ -6741,5 +6741,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "swap-sex-of-employees": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1797138969,
+    "submissionId": 2215908320,
+    "runtime": "192 ms",
+    "runtimePercentile": 98.27000000000001,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "627",
+  "title": "Swap Sex of Employees",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
