@@ -6802,10 +6802,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1797247007,
-    "submissionId": 2216830318,
-    "runtime": "839 ms",
-    "runtimePercentile": 9.79649999999998,
+    "timestamp": 1797247022,
+    "submissionId": 2216830465,
+    "runtime": "500 ms",
+    "runtimePercentile": 64.30879999999992,
     "memory": "0B",
     "memoryPercentile": 100
    }
