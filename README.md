@@ -11,7 +11,7 @@ Synced with [BackupLeet](https://github.com/Abheeshta-P/BackupLeet-ext).
 | 1 | [Two Sum](./0001-two-sum/) | java, c, python3 |
 | 9 | [Palindrome Number](./0009-palindrome-number/) | c, java |
 | 13 | [Roman to Integer](./0013-roman-to-integer/) | java |
-| 14 | [Longest Common Prefix](./0014-longest-common-prefix/) | java, python3 |
+| 14 | [Longest Common Prefix](./0014-longest-common-prefix/) | java, python3, python |
 | 20 | [Valid Parentheses](./0020-valid-parentheses/) | java |
 | 21 | [Merge Two Sorted Lists](./0021-merge-two-sorted-lists/) | java |
 | 26 | [Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/) | cpp, java |
