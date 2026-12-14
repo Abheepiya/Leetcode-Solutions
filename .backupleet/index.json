@@ -6797,5 +6797,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "reformat-department-table": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1797246370,
+    "submissionId": 2216824963,
+    "runtime": "992 ms",
+    "runtimePercentile": 5.53229999999999,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1179",
+  "title": "Reformat Department Table",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
