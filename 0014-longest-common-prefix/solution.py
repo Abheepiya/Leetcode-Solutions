@@ -8,7 +8,7 @@ class Solution:
         last = strings[-1]
 
         for i in range(len(first)):
-            if first[i] != last[i]:
+            if i>=len(last) or first[i] != last[i]:
                 # return first.substring(0,i)
                 return first[:i]
 
