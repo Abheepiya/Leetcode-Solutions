@@ -6760,5 +6760,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "actors-and-directors-who-cooperated-at-least-three-times": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1797228538,
+    "submissionId": 2216620641,
+    "runtime": "382 ms",
+    "runtimePercentile": 46.17929999999994,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1050",
+  "title": "Actors and Directors Who Cooperated At Least Three Times",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
