@@ -6840,10 +6840,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1797406031,
-    "submissionId": 2218224610,
-    "runtime": "934 ms",
-    "runtimePercentile": 44.909699999999994,
+    "timestamp": 1797406735,
+    "submissionId": 2218230954,
+    "runtime": "1100 ms",
+    "runtimePercentile": 27.877500000000083,
     "memory": "0B",
     "memoryPercentile": 100
    }
