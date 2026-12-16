@@ -6835,5 +6835,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "top-travellers": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1797406031,
+    "submissionId": 2218224610,
+    "runtime": "934 ms",
+    "runtimePercentile": 44.909699999999994,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1407",
+  "title": "Top Travellers",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
