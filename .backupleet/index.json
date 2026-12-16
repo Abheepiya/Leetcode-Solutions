@@ -6816,5 +6816,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "capital-gainloss": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1797403933,
+    "submissionId": 2218201498,
+    "runtime": "701 ms",
+    "runtimePercentile": 21.32370000000009,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1393",
+  "title": "Capital Gain/Loss",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
