@@ -6873,5 +6873,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "daily-leads-and-partners": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1797673202,
+    "submissionId": 2220375930,
+    "runtime": "545 ms",
+    "runtimePercentile": 51.774500000000074,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1693",
+  "title": "Daily Leads and Partners",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
