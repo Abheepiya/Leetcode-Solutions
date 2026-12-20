@@ -6892,5 +6892,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "find-total-time-spent-by-each-employee": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1797788995,
+    "submissionId": 2221371212,
+    "runtime": "507 ms",
+    "runtimePercentile": 58.2072,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1741",
+  "title": "Find Total Time Spent by Each Employee",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
