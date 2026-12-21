@@ -6911,5 +6911,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "rearrange-products-table": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1797842198,
+    "submissionId": 2221702377,
+    "runtime": "507 ms",
+    "runtimePercentile": 56.5348,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1795",
+  "title": "Rearrange Products Table",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
