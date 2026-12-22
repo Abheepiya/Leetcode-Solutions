@@ -6935,10 +6935,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1797950534,
-    "submissionId": 2222663692,
-    "runtime": "1417 ms",
-    "runtimePercentile": 35.1825999999998,
+    "timestamp": 1797951655,
+    "submissionId": 2222676452,
+    "runtime": "1126 ms",
+    "runtimePercentile": 71.99859999999987,
     "memory": "0B",
     "memoryPercentile": 100
    }
