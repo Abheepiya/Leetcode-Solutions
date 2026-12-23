@@ -2,7 +2,8 @@
 
 -- SELECT buyer_id, join_date, COUNT(*) AS orders_in_2019
 -- HAVING YEAR(order_date) = 2019
-SELECT user_id AS buyer_id, join_date, CASE WHEN orders_in_2019 THEN orders_in_2019 ELSE 0 END AS orders_in_2019
+-- SELECT user_id AS buyer_id, join_date, CASE WHEN orders_in_2019 THEN orders_in_2019 ELSE 0 END AS orders_in_2019
+SELECT user_id AS buyer_id, join_date, COALESCE(orders_in_2019,0) AS orders_in_2019
 FROM (
     SELECT buyer_id, COUNT(*) AS orders_in_2019
     FROM Orders 
