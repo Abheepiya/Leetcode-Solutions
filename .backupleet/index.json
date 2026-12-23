@@ -6949,5 +6949,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "market-analysis-i": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1798011877,
+    "submissionId": 2223134507,
+    "runtime": "1068 ms",
+    "runtimePercentile": 84.77039999999974,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1158",
+  "title": "Market Analysis I",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
