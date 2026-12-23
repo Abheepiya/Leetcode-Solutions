@@ -6954,10 +6954,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1798011965,
-    "submissionId": 2223135217,
-    "runtime": "1316 ms",
-    "runtimePercentile": 52.867699999999616,
+    "timestamp": 1798012278,
+    "submissionId": 2223137875,
+    "runtime": "1089 ms",
+    "runtimePercentile": 81.38059999999972,
     "memory": "0B",
     "memoryPercentile": 100
    }
