@@ -6973,10 +6973,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1798096140,
-    "submissionId": 2223802284,
-    "runtime": "558 ms",
-    "runtimePercentile": 67.9206999999999,
+    "timestamp": 1798096311,
+    "submissionId": 2223804249,
+    "runtime": "674 ms",
+    "runtimePercentile": 44.397599999999905,
     "memory": "0B",
     "memoryPercentile": 100
    }
