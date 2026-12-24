@@ -6968,5 +6968,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "calculate-special-bonus": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1798096140,
+    "submissionId": 2223802284,
+    "runtime": "558 ms",
+    "runtimePercentile": 67.9206999999999,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1873",
+  "title": "Calculate Special Bonus",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
