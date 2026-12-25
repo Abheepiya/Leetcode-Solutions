@@ -6987,5 +6987,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "the-latest-login-in-2020": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1798200901,
+    "submissionId": 2224539857,
+    "runtime": "655 ms",
+    "runtimePercentile": 50.532999999999944,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "1890",
+  "title": "The Latest Login in 2020",
+  "difficulty": "Easy",
+  "tags": [
+   "Database"
+  ]
  }
 }
