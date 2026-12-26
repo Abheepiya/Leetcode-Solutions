@@ -7011,10 +7011,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1798269568,
-    "submissionId": 2225003518,
-    "runtime": "498 ms",
-    "runtimePercentile": 73.36110000000002,
+    "timestamp": 1798269600,
+    "submissionId": 2225003813,
+    "runtime": "561 ms",
+    "runtimePercentile": 54.01980000000009,
     "memory": "0B",
     "memoryPercentile": 100
    }
