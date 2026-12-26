@@ -189,7 +189,7 @@ Synced with [BackupLeet](https://github.com/Abheeshta-P/BackupLeet-ext).
 | 2974 | [Minimum Number Game](./2974-minimum-number-game/) | java |
 | 3174 | [Clear Digits](./3174-clear-digits/) | java |
 | 3232 | [Find if Digit Game Can Be Won](./3232-find-if-digit-game-can-be-won/) | java |
-| 3842 | [Toggle Light Bulbs](./3842-toggle-light-bulbs/) | python |
+| 3842 | [Toggle Light Bulbs](./3842-toggle-light-bulbs/) | python, python3 |
 
 ## Medium
 
