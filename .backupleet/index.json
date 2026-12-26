@@ -7048,12 +7048,12 @@
    },
    "java": {
     "file": "solution.java",
-    "timestamp": 1798271641,
-    "submissionId": 2225022948,
-    "runtime": "14 ms",
+    "timestamp": 1798271883,
+    "submissionId": 2225025031,
+    "runtime": "11 ms",
     "runtimePercentile": 5.274100000000001,
-    "memory": "46 MB",
-    "memoryPercentile": 76.44380000000001
+    "memory": "46.5 MB",
+    "memoryPercentile": 17.179300000000012
    }
   },
   "number": "3842",
