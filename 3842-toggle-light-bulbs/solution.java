@@ -11,6 +11,7 @@ class Solution {
         }
 
         // return s.stream().sorted().toList();
-        return s.stream().toList();
+        // return s.stream().toList();
+        return new ArrayList(s);
     }
 }
