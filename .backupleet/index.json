@@ -7025,5 +7025,27 @@
   "tags": [
    "Database"
   ]
+ },
+ "toggle-light-bulbs": {
+  "solutions": {
+   "python": {
+    "file": "solution.py2.py",
+    "timestamp": 1798270381,
+    "submissionId": 2225011230,
+    "runtime": "7 ms",
+    "runtimePercentile": 37.196899999999985,
+    "memory": "12.3 MB",
+    "memoryPercentile": 20.970100000000002
+   }
+  },
+  "number": "3842",
+  "title": "Toggle Light Bulbs",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sorting",
+   "Simulation"
+  ]
  }
 }
