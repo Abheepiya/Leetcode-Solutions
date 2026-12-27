@@ -1,11 +1,19 @@
 class Solution {
     public String trafficSignal(int timer) {
-        return switch (timer) {
-            case 0 -> "Green";
-            case 30 -> "Orange";
-            case Integer val when val>30 && val<=90 -> "Red";
-            default -> "Invalid";
-        };
+        if (timer == 0)
+            return "Green";
+        else if (timer == 30)
+            return "Orange";
+        else if (timer>30 && timer<=90)
+            return "Red";
+        else
+            return "Invalid";
+        // return switch (timer) {
+        //     case 0 -> "Green";
+        //     case 30 -> "Orange";
+        //     case Integer val when val>30 && val<=90 -> "Red";
+        //     default -> "Invalid";
+        // };
     }
 }
 /*

@@ -7098,12 +7098,12 @@
    },
    "java": {
     "file": "solution.java",
-    "timestamp": 1798353298,
-    "submissionId": 2225719193,
-    "runtime": "6 ms",
-    "runtimePercentile": 0.48389999999999866,
-    "memory": "43.3 MB",
-    "memoryPercentile": 5.200099999999997
+    "timestamp": 1798353534,
+    "submissionId": 2225721792,
+    "runtime": "1 ms",
+    "runtimePercentile": 100,
+    "memory": "42.9 MB",
+    "memoryPercentile": 50.032799999999995
    }
   },
   "number": "3894",
