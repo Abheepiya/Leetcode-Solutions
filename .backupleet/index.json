@@ -7065,5 +7065,24 @@
    "Sorting",
    "Simulation"
   ]
+ },
+ "odd-and-even-transactions": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1798352140,
+    "submissionId": 2225706325,
+    "runtime": "218 ms",
+    "runtimePercentile": 99.0848,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "3220",
+  "title": "Odd and Even Transactions",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
