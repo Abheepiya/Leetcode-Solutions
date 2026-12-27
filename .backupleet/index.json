@@ -7084,5 +7084,26 @@
   "tags": [
    "Database"
   ]
+ },
+ "traffic-signal-color": {
+  "solutions": {
+   "python3": {
+    "file": "solution.py",
+    "timestamp": 1798352587,
+    "submissionId": 2225711383,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "19.2 MB",
+    "memoryPercentile": 49.18629999999999
+   }
+  },
+  "number": "3894",
+  "title": "Traffic Signal Color",
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "String",
+   "Simulation"
+  ]
  }
 }
