@@ -7114,5 +7114,24 @@
    "String",
    "Simulation"
   ]
+ },
+ "find-students-who-improved": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1798439440,
+    "submissionId": 2226394656,
+    "runtime": "317 ms",
+    "runtimePercentile": 56.258199999999874,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "3421",
+  "title": "Find Students Who Improved",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
