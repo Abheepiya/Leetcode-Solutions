@@ -437,4 +437,4 @@ Synced with [BackupLeet](https://github.com/Abheeshta-P/BackupLeet-ext).
 
 ---
 
-_Problem statements belong to LeetCode and are included for personal reference. Solutions are my own. This repository is not affiliated with LeetCode._
+_Solutions are my own. This repository is not affiliated with LeetCode._

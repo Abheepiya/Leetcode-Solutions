@@ -7157,12 +7157,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1798536542,
-    "submissionId": 2227287162,
-    "runtime": "1 ms",
-    "runtimePercentile": 23.370500000000007,
-    "memory": "45.1 MB",
-    "memoryPercentile": 28.994000000000003
+    "timestamp": 1798536772,
+    "submissionId": 2227289802,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "45 MB",
+    "memoryPercentile": 46.7702
    }
   },
   "number": "83",
