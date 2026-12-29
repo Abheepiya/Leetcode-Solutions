@@ -22,7 +22,7 @@ Synced with [BackupLeet](https://github.com/Abheeshta-P/BackupLeet-ext).
 | 66 | [Plus One](./0066-plus-one/) | java |
 | 69 | [Sqrt(x)](./0069-sqrtx/) | java |
 | 70 | [Climbing Stairs](./0070-climbing-stairs/) | java |
-| 83 | [Remove Duplicates from Sorted List](./0083-remove-duplicates-from-sorted-list/) | java |
+| 83 | [Remove Duplicates from Sorted List](./0083-remove-duplicates-from-sorted-list/) | java, python3 |
 | 88 | [Merge Sorted Array](./0088-merge-sorted-array/) | java |
 | 94 | [Binary Tree Inorder Traversal](./0094-binary-tree-inorder-traversal/) | java |
 | 100 | [Same Tree](./0100-same-tree/) | java |
@@ -437,4 +437,4 @@ Synced with [BackupLeet](https://github.com/Abheeshta-P/BackupLeet-ext).
 
 ---
 
-_Solutions are my own. This repository is not affiliated with LeetCode._
+_Problem statements belong to LeetCode and are included for personal reference. Solutions are my own. This repository is not affiliated with LeetCode._
