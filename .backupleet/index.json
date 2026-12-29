@@ -7166,12 +7166,12 @@
    },
    "python3": {
     "file": "solution.py",
-    "timestamp": 1798537433,
-    "submissionId": 2227297375,
+    "timestamp": 1798537786,
+    "submissionId": 2227301515,
     "runtime": "0 ms",
     "runtimePercentile": 100,
-    "memory": "19.1 MB",
-    "memoryPercentile": 86.45230000000001
+    "memory": "19.2 MB",
+    "memoryPercentile": 62.743700000000004
    }
   },
   "number": "83",
