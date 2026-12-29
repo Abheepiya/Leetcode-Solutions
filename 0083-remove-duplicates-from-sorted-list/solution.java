@@ -12,6 +12,7 @@ class Solution {
     public ListNode deleteDuplicates(ListNode head) {
         if(head == null || head.next == null) return head;
 
+/*
         ListNode prev = head;
         ListNode cur = head.next;
 
@@ -23,6 +24,17 @@ class Solution {
                 prev.next = null;
             }
             cur = cur.next;
+        }
+*/
+        ListNode cur = head;
+        while(cur!=null && cur.next!=null){
+            if(cur.val == cur.next.val){
+                // it is repeated
+                cur.next = cur.next.next;
+            } else {
+                // it is in proper order hence keep it
+                cur = cur.next;
+            }
         }
         return head;
     }
