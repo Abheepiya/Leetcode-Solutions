@@ -7133,5 +7133,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "find-consistently-improving-employees": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1798526814,
+    "submissionId": 2227179597,
+    "runtime": "457 ms",
+    "runtimePercentile": 94.49090000000004,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "3580",
+  "title": "Find Consistently Improving Employees",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
