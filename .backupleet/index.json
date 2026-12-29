@@ -7152,5 +7152,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "remove-duplicates-from-sorted-list": {
+  "solutions": {
+   "java": {
+    "file": "solution.java",
+    "timestamp": 1798535958,
+    "submissionId": 2227280285,
+    "runtime": "0 ms",
+    "runtimePercentile": 100,
+    "memory": "45.1 MB",
+    "memoryPercentile": 28.994000000000003
+   }
+  },
+  "number": "83",
+  "title": "Remove Duplicates from Sorted List",
+  "difficulty": "Easy",
+  "tags": [
+   "Linked List"
+  ]
  }
 }
