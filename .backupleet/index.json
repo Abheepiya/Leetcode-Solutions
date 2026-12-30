@@ -7180,5 +7180,24 @@
   "tags": [
    "Linked List"
   ]
+ },
+ "find-covid-recovery-patients": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1798627290,
+    "submissionId": 2228089207,
+    "runtime": "432 ms",
+    "runtimePercentile": 92.30310000000003,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "3586",
+  "title": "Find COVID Recovery Patients",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
