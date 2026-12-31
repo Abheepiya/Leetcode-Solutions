@@ -7223,10 +7223,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1798702459,
-    "submissionId": 2228705232,
-    "runtime": "511 ms",
-    "runtimePercentile": 69.08049999999976,
+    "timestamp": 1798702950,
+    "submissionId": 2228710337,
+    "runtime": "493 ms",
+    "runtimePercentile": 74.8574999999998,
     "memory": "0B",
     "memoryPercentile": 100
    }

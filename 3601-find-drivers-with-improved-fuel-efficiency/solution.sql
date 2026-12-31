@@ -49,7 +49,8 @@ WITH valid_avg_efficiency AS (
     AVG(CASE WHEN MONTH(trip_date) >= 7 THEN distance_km/fuel_consumed END) second_half_avg
     FROM trips
     GROUP BY driver_id
-    HAVING first_half_avg < second_half_avg
+    HAVING first_half_avg < second_half_avg -- usually in SQL SELECT runs after HAVING, next do
+    -- In SQL's three-valued logic (TRUE, FALSE, UNKNOWN), NULL < 14.02 (or NULL < NULL) does not return TRUE—it returns UNKNOWN. IF any avg is NULL i.e doesnt have any trips in that half
 )
 
 SELECT v.driver_id, d.driver_name, 
