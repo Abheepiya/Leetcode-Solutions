@@ -11,6 +11,7 @@
 4. if first < 2nd then do effiency
 */
 
+/*
 WITH fuel_efficiency_table AS
 (
     SELECT *, distance_km/fuel_consumed AS fuel_eff
@@ -39,4 +40,21 @@ ROUND(v.second_half_avg, 2) AS second_half_avg,
 ROUND(v.second_half_avg - v.first_half_avg, 2) AS efficiency_improvement
 FROM valid_avg_efficiency v JOIN drivers d ON v.driver_id = d.driver_id
 WHERE v.first_half_avg < v.second_half_avg
+ORDER BY efficiency_improvement DESC, d.driver_name ASC;
+*/
+
+WITH valid_avg_efficiency AS (
+    SELECT driver_id, 
+    AVG(CASE WHEN MONTH(trip_date) <= 6 THEN distance_km/fuel_consumed END) first_half_avg,
+    AVG(CASE WHEN MONTH(trip_date) >= 7 THEN distance_km/fuel_consumed END) second_half_avg
+    FROM trips
+    GROUP BY driver_id
+    HAVING first_half_avg < second_half_avg
+)
+
+SELECT v.driver_id, d.driver_name, 
+ROUND(v.first_half_avg, 2) AS first_half_avg, 
+ROUND(v.second_half_avg, 2) AS second_half_avg,
+ROUND(v.second_half_avg - v.first_half_avg, 2) AS efficiency_improvement
+FROM valid_avg_efficiency v JOIN drivers d ON v.driver_id = d.driver_id
 ORDER BY efficiency_improvement DESC, d.driver_name ASC;
