@@ -7218,5 +7218,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "find-drivers-with-improved-fuel-efficiency": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1798701756,
+    "submissionId": 2228697800,
+    "runtime": "485 ms",
+    "runtimePercentile": 78.68179999999981,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "3601",
+  "title": "Find Drivers with Improved Fuel Efficiency",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
