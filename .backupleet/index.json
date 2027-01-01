@@ -7237,5 +7237,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "seasonal-sales-analysis": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1798790163,
+    "submissionId": 2229309862,
+    "runtime": "522 ms",
+    "runtimePercentile": 53.71180000000001,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "3564",
+  "title": "Seasonal Sales Analysis",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
