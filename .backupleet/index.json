@@ -1824,6 +1824,15 @@
     "runtimePercentile": 5.315399999999998,
     "memory": "40.5 MB",
     "memoryPercentile": 99.9307
+   },
+   "python3": {
+    "file": "solution.py",
+    "timestamp": 1798798031,
+    "submissionId": 2229374234,
+    "runtime": "42 ms",
+    "runtimePercentile": 89.17420000000001,
+    "memory": "19.2 MB",
+    "memoryPercentile": 19.762699999999988
    }
   },
   "number": "278",

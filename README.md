@@ -63,7 +63,7 @@ Synced with [BackupLeet](https://github.com/Abheeshta-P/BackupLeet-ext).
 | 242 | [Valid Anagram](./0242-valid-anagram/) | java |
 | 257 | [Binary Tree Paths](./0257-binary-tree-paths/) | java |
 | 268 | [Missing Number](./0268-missing-number/) | java |
-| 278 | [First Bad Version](./0278-first-bad-version/) | java |
+| 278 | [First Bad Version](./0278-first-bad-version/) | java, python3 |
 | 283 | [Move Zeroes](./0283-move-zeroes/) | java, cpp |
 | 290 | [Word Pattern](./0290-word-pattern/) | java |
 | 303 | [Range Sum Query - Immutable](./0303-range-sum-query-immutable/) | java |
