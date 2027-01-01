@@ -7242,10 +7242,10 @@
   "solutions": {
    "mysql": {
     "file": "solution.sql",
-    "timestamp": 1798790163,
-    "submissionId": 2229309862,
-    "runtime": "522 ms",
-    "runtimePercentile": 53.71180000000001,
+    "timestamp": 1798791640,
+    "submissionId": 2229321532,
+    "runtime": "457 ms",
+    "runtimePercentile": 80.6772,
     "memory": "0B",
     "memoryPercentile": 100
    }

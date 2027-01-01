@@ -31,6 +31,7 @@ sales_per_season_category AS (
 SELECT season, category, total_quantity, total_revenue
 FROM sales_per_season_category
 WHERE rnk = 1
+ORDER BY season;
 
 -- WITH sale_cat_table AS (
 --     SELECT *
