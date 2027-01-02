@@ -163,7 +163,7 @@ Synced with [BackupLeet](https://github.com/Abheeshta-P/BackupLeet-ext).
 | 1789 | [Primary Department for Each Employee](./1789-primary-department-for-each-employee/) | mysql |
 | 1791 | [Find Center of Star Graph](./1791-find-center-of-star-graph/) | java |
 | 1795 | [Rearrange Products Table](./1795-rearrange-products-table/) | mysql |
-| 1796 | [Second Largest Digit in a String](./1796-second-largest-digit-in-a-string/) | java |
+| 1796 | [Second Largest Digit in a String](./1796-second-largest-digit-in-a-string/) | java, python3 |
 | 1800 | [Maximum Ascending Subarray Sum](./1800-maximum-ascending-subarray-sum/) | java |
 | 1873 | [Calculate Special Bonus](./1873-calculate-special-bonus/) | mysql |
 | 1890 | [The Latest Login in 2020](./1890-the-latest-login-in-2020/) | mysql |
