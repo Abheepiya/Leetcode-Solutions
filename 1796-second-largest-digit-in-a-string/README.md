@@ -4,7 +4,7 @@
 
 | Solution | Runtime | Memory | Solved |
 |---|---|---|---|
-| [java](./solution.java) | 4 ms (beats 18.3%) | 42.2 MB (beats 99.3%) | 2024-12-03 |
+| [java](./solution.java) | 2 ms (beats 82.6%) | 43.4 MB (beats 12.6%) | 2027-01-02 |
 | [python3](./solution.py) | 6 ms (beats 6.7%) | 19.2 MB (beats 75.2%) | 2027-01-02 |
 
 ---

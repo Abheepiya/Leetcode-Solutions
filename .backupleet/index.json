@@ -2306,12 +2306,12 @@
   "solutions": {
    "java": {
     "file": "solution.java",
-    "timestamp": 1733239504,
-    "submissionId": 1469347003,
-    "runtime": "4 ms",
-    "runtimePercentile": 18.344500000000004,
-    "memory": "42.2 MB",
-    "memoryPercentile": 99.32879999999999
+    "timestamp": 1798870132,
+    "submissionId": 2229978191,
+    "runtime": "2 ms",
+    "runtimePercentile": 82.6409,
+    "memory": "43.4 MB",
+    "memoryPercentile": 12.611299999999986
    },
    "python3": {
     "file": "solution.py",
