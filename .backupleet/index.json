@@ -7265,5 +7265,24 @@
   "tags": [
    "Database"
   ]
+ },
+ "analyze-subscription-conversion": {
+  "solutions": {
+   "mysql": {
+    "file": "solution.sql",
+    "timestamp": 1798868614,
+    "submissionId": 2229959654,
+    "runtime": "308 ms",
+    "runtimePercentile": 67.56309999999998,
+    "memory": "0B",
+    "memoryPercentile": 100
+   }
+  },
+  "number": "3497",
+  "title": "Analyze Subscription Conversion ",
+  "difficulty": "Medium",
+  "tags": [
+   "Database"
+  ]
  }
 }
